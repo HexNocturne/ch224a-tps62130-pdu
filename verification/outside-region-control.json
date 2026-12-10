@@ -1,0 +1,57 @@
+{
+  "probes": [
+    "d6346fdea848cc77",
+    "1e7e822e305344d5"
+  ],
+  "violations": [
+    {
+      "ruleName": "otherClearance",
+      "errorType": "Other Spacing",
+      "layerIds": [
+        12
+      ],
+      "position": {
+        "x": 2566.9291,
+        "y": 118.1102
+      },
+      "obj1": "d6346fdea848cc77",
+      "obj1Type": "Hole",
+      "obj2": "1e7e822e305344d5",
+      "obj2Type": "Hole",
+      "explanation": "otherClearance",
+      "minDistance": 0.787399999999991,
+      "clearance": 1.1811,
+      "globalIndex": "err2"
+    },
+    {
+      "ruleName": "viaSize",
+      "errorType": "Via Size",
+      "layerIds": [
+        12
+      ],
+      "position": {
+        "x": 2559.0551,
+        "y": 118.1102
+      },
+      "obj1": "d6346fdea848cc77",
+      "obj1Type": "",
+      "explanation": "viaSize",
+      "globalIndex": "err0"
+    },
+    {
+      "ruleName": "viaSize",
+      "errorType": "Via Size",
+      "layerIds": [
+        12
+      ],
+      "position": {
+        "x": 2574.8031,
+        "y": 118.1102
+      },
+      "obj1": "1e7e822e305344d5",
+      "obj1Type": "",
+      "explanation": "viaSize",
+      "globalIndex": "err1"
+    }
+  ]
+}

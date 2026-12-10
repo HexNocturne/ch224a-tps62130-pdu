@@ -1,0 +1,34 @@
+[
+  {
+    "fault": "open permanent ladder",
+    "detected": "R3 series ladder connectivity"
+  },
+  {
+    "fault": "request 20 V by resistor",
+    "detected": "invalid transition resistance"
+  },
+  {
+    "fault": "external SCL bypass",
+    "detected": "external SCL"
+  },
+  {
+    "fault": "underspecified PVIN capacitor",
+    "detected": "C22: input capacitor below 25 V or unknown"
+  },
+  {
+    "fault": "low-frequency mode",
+    "detected": "U2 grounds, FSW and input"
+  },
+  {
+    "fault": "reversed PG sequencing",
+    "detected": "power good sequencing"
+  },
+  {
+    "fault": "5 V output programmed high",
+    "detected": "U2 output voltage"
+  },
+  {
+    "fault": "raw rail bypasses protection",
+    "detected": "power good sequencing"
+  }
+]

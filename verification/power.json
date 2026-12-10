@@ -1,0 +1,51 @@
+{
+  "dipStates": [
+    {
+      "positions": [
+        0,
+        0
+      ],
+      "ohms": 6800.0,
+      "volts": 9
+    },
+    {
+      "positions": [
+        0,
+        1
+      ],
+      "ohms": 6800.0,
+      "volts": 9
+    },
+    {
+      "positions": [
+        1,
+        0
+      ],
+      "ohms": 24000.0,
+      "volts": 12
+    },
+    {
+      "positions": [
+        1,
+        1
+      ],
+      "ohms": 56000.0,
+      "volts": 15
+    }
+  ],
+  "maximumBreakResistanceOhms": 56000.0,
+  "outputsVolts": [
+    5.0,
+    3.3
+  ],
+  "checkedCapacitorsVolts": {
+    "C1": 50.0,
+    "C41": 50.0,
+    "C11": 50.0,
+    "C12": 35.0,
+    "C13": 50.0,
+    "C21": 50.0,
+    "C22": 35.0,
+    "C23": 50.0
+  }
+}

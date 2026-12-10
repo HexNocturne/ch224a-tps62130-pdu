@@ -1,0 +1,98 @@
+{
+  "bindings": [
+    {
+      "type": "region",
+      "name": "414c9c5822b4e799",
+      "constraintName": "THERM_EP_U3",
+      "Safe Spacing": null,
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Other Spacing": "epHole",
+      "Track": null,
+      "Differential Pair": null,
+      "Via Size": "epVia",
+      "Plane Zone": null,
+      "Copper Zone": null,
+      "Creepage Distance": null,
+      "Height": null
+    },
+    {
+      "type": "region",
+      "name": "e37f031ad899854c",
+      "constraintName": "THERM_EP_U2",
+      "Safe Spacing": null,
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Other Spacing": "epHole",
+      "Track": null,
+      "Differential Pair": null,
+      "Via Size": "epVia",
+      "Plane Zone": null,
+      "Copper Zone": null,
+      "Creepage Distance": null,
+      "Height": null
+    },
+    {
+      "type": "region",
+      "name": "c322f247d83cb54e",
+      "constraintName": "THERM_EP_U1",
+      "Safe Spacing": null,
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Other Spacing": "epHole",
+      "Track": null,
+      "Differential Pair": null,
+      "Via Size": "epVia",
+      "Plane Zone": null,
+      "Copper Zone": null,
+      "Creepage Distance": null,
+      "Height": null
+    }
+  ],
+  "via": {
+    "editName": "epVia",
+    "unit": "mm",
+    "isSetDefault": false,
+    "form": {
+      "viaOuterdiameterMin": 0.35999928,
+      "viaOuterdiameterMax": 10.00000032,
+      "viaOuterdiameterDefault": 0.61000132,
+      "viaInnerdiameterMin": 0.19999959999999997,
+      "viaInnerdiameterMax": 5.99999816,
+      "viaInnerdiameterDefault": 0.30499812
+    }
+  },
+  "defaultVia": {
+    "editName": "viaSize",
+    "unit": "mm",
+    "isSetDefault": true,
+    "form": {
+      "viaOuterdiameterMin": 0.49999899999999997,
+      "viaOuterdiameterMax": 10.00000032,
+      "viaOuterdiameterDefault": 0.61000132,
+      "viaInnerdiameterMin": 0.29999939999999997,
+      "viaInnerdiameterMax": 5.99999816,
+      "viaInnerdiameterDefault": 0.30499812
+    }
+  },
+  "holes": {
+    "editName": "epHole",
+    "unit": "mm",
+    "isSetDefault": false,
+    "form": {
+      "device2device": 0,
+      "thru2Smd": 0,
+      "hole2Hole": 0.19999959999999997
+    }
+  },
+  "defaultSpacing": {
+    "editName": "otherClearance",
+    "unit": "mm",
+    "isSetDefault": true,
+    "form": {
+      "device2device": 0,
+      "thru2Smd": 0,
+      "hole2Hole": 0.29999939999999997
+    }
+  }
+}

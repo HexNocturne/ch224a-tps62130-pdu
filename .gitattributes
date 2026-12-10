@@ -1,0 +1,6 @@
+*.esch2 -text
+*.epcb2 -text
+*.ecfg -text
+*.eprj3 -text
+*.hex -text -whitespace
+*.356 -text -whitespace

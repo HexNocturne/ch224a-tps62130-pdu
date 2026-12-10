@@ -1,0 +1,56 @@
+{
+  "name": "PDU",
+  "uuid": "d6b86c605247fb94",
+  "format": "folder",
+  "boards": [],
+  "config": {
+    "defaultSheet": "99075b1877b1ef07",
+    "settings": {}
+  },
+  "default_sheet": "99075b1877b1ef07",
+  "profile": {
+    "boards": {
+      "6b177c40e0f83276": {
+        "uuid": "6b177c40e0f83276",
+        "title": "PDU",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "509ff608e3feeec9": {
+        "uuid": "509ff608e3feeec9",
+        "name": "Control",
+        "board": "6b177c40e0f83276",
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "sheets": {
+      "99075b1877b1ef07": {
+        "uuid": "99075b1877b1ef07",
+        "title": "Control",
+        "schematic_uuid": "509ff608e3feeec9",
+        "zIndex": 1,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "pcbs": {
+      "9839221e0e4b2664": {
+        "uuid": "9839221e0e4b2664",
+        "title": "PDU",
+        "board": "6b177c40e0f83276",
+        "source": "",
+        "version": "1796892314507",
+        "updateTime": 1796892314507
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "pd_V": 9,
+    "contract_A": 3,
+    "required_A": 3.0741,
+    "rawRailAllowance_A": 0,
+    "margin_A": -0.0741,
+    "withinContract": false
+  },
+  {
+    "pd_V": 12,
+    "contract_A": 3,
+    "required_A": 2.3056,
+    "rawRailAllowance_A": 0.6944,
+    "margin_A": 0.6944,
+    "withinContract": true
+  },
+  {
+    "pd_V": 15,
+    "contract_A": 3,
+    "required_A": 1.8444,
+    "rawRailAllowance_A": 1.1556,
+    "margin_A": 1.1556,
+    "withinContract": true
+  }
+]
