@@ -1,0 +1,15 @@
+{
+  "boardOnly": ["TP1"],
+  "switch": {
+    "ref": "SW1",
+    "source": "https://grayhill.com/wp-content/uploads/media/76-78-datasheet.pdf"
+  },
+  "catalog": {
+    "U1": {"rotation": -90, "offset": [0,0], "exclude": ["0"]},
+    "U2": {"rotation": -90, "offset": [0,0]},
+    "U3": {"rotation": -90, "offset": [0,0]},
+    "U4": {"rotation": 0, "offset": [0,0]},
+    "L1": {"rotation": 0, "offset": [0,0]},
+    "L2": {"rotation": 0, "offset": [0,0]}
+  }
+}

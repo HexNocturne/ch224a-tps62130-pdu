@@ -1,0 +1,1545 @@
+{
+  "documentUuid": "9839221e0e4b2664",
+  "sourceSha256": {
+    "BOM.tsv": "df73cb41ce51d6182d0d83134202349f3a9dc95308c970920c635a1d98a1867f",
+    "CPL.tsv": "0e3ca3d8f238ffaebe211efb4b3ab76459b87ac6858605d22300a1f92487133f",
+    "gerber.zip": "2ddb345d32b77ed91749e90b5b0e4ccb69c90ecb2b0182e81ef7232a4910a7a4",
+    "board.356": "8ea05358146ba3ed33e2a831cd4489ef6ab832459c8add4629351a365b7dbbf5"
+  },
+  "placementMount": {
+    "smd": [
+      "C1",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C30",
+      "C40",
+      "C41",
+      "C42",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "L1",
+      "L2",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "R1",
+      "R11",
+      "R12",
+      "R2",
+      "R21",
+      "R22",
+      "R3",
+      "R30",
+      "R31",
+      "R32",
+      "R33",
+      "R34",
+      "R35",
+      "R36",
+      "R37",
+      "R4",
+      "R40",
+      "R41",
+      "R42",
+      "R43",
+      "R5",
+      "R50",
+      "R51",
+      "R52",
+      "R53",
+      "R54",
+      "R55",
+      "R56",
+      "R57",
+      "R58",
+      "R59",
+      "R6",
+      "R7",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9"
+    ],
+    "mixedMount": [
+      "J1"
+    ],
+    "throughHole": [
+      "J2",
+      "J3",
+      "SW1"
+    ],
+    "boardOnly": [
+      "TP1"
+    ]
+  },
+  "nativeAnchorsChecked": 80,
+  "platedSlots": 4,
+  "placedModels": 79,
+  "components": {
+    "R22": {
+      "reference": "R22",
+      "code": "C861325",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        63.25,
+        25.5
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001542,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001542
+    },
+    "R21": {
+      "reference": "R21",
+      "code": "C122538",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        61.25,
+        24.8
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001148,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001148
+    },
+    "L2": {
+      "reference": "L2",
+      "code": "C920280",
+      "footprint": "L_Coilcraft_XAL5030-XXX",
+      "cplOriginMm": [
+        57.73,
+        22.15
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000888,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "IND-SMD_L5.5-W5.3_XAL5030-102MEC",
+      "source": "https://modules.easyeda.com/3dmodel/46fb69feeab04e01b8f6695fc2321424",
+      "sha256": "c269e3d9ce3bcfbb68dc4d73542921b673f1f2dbe393aa0e73402c75a6d35326",
+      "packageSource": "https://easyeda.com/api/products/C920280/components?version=6.4.19.5",
+      "modelRotationDeg": 0,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -1.6550640000000194,
+        0.0
+      ],
+      "extentMm": [
+        5.48,
+        5.481,
+        3.1
+      ],
+      "terminalToMaskMm": {
+        "2": 0,
+        "1": 0
+      },
+      "catalogPinOneErrorMm": 0.000899
+    },
+    "C26": {
+      "reference": "C26",
+      "code": "C162241",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        61.3,
+        27.75
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000828,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000828
+    },
+    "C23": {
+      "reference": "C23",
+      "code": "C1591",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        60.3,
+        29.65
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000589,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000909
+    },
+    "C22": {
+      "reference": "C22",
+      "code": "C97973",
+      "footprint": "C_1210_3225Metric",
+      "cplOriginMm": [
+        57.15,
+        31.95
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000992,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_1210_3225Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000992
+    },
+    "C21": {
+      "reference": "C21",
+      "code": "C1591",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        57.15,
+        29.05
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000301,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000301
+    },
+    "U3": {
+      "reference": "U3",
+      "code": "C337502",
+      "footprint": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+      "cplOriginMm": [
+        58.0,
+        27.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000954,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "VQFN-16_L3.0-W3.0-P0.50-BL-EP1.7",
+      "source": "https://modules.easyeda.com/3dmodel/37ef10450bfb4a448c033cf71cc95b98",
+      "sha256": "24dd317a9d4e7210dc9c89c7cb598c12a30636146aa73353b431ef3ab6985792",
+      "packageSource": "https://easyeda.com/api/products/C337502/components?version=6.4.19.5",
+      "modelRotationDeg": -90,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -1.4999970000000045,
+        0.749173
+      ],
+      "extentMm": [
+        3.02,
+        3.02,
+        0.93
+      ],
+      "terminalToMaskMm": {
+        "8": 0,
+        "11": 0,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "10": 0,
+        "14": 0,
+        "9": 0,
+        "13": 0,
+        "16": 0,
+        "1": 0,
+        "6": 0,
+        "12": 0,
+        "5": 0,
+        "15": 0,
+        "7": 0,
+        "17": 0
+      },
+      "catalogPinOneErrorMm": 0.037199
+    },
+    "R12": {
+      "reference": "R12",
+      "code": "C723637",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        37.5,
+        22.75
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000782,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001316
+    },
+    "R11": {
+      "reference": "R11",
+      "code": "C861072",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        36.8,
+        24.75
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000241,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001009
+    },
+    "L1": {
+      "reference": "L1",
+      "code": "C920280",
+      "footprint": "L_Coilcraft_XAL5030-XXX",
+      "cplOriginMm": [
+        34.15,
+        28.27
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001177,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "IND-SMD_L5.5-W5.3_XAL5030-102MEC",
+      "source": "https://modules.easyeda.com/3dmodel/46fb69feeab04e01b8f6695fc2321424",
+      "sha256": "c269e3d9ce3bcfbb68dc4d73542921b673f1f2dbe393aa0e73402c75a6d35326",
+      "packageSource": "https://easyeda.com/api/products/C920280/components?version=6.4.19.5",
+      "modelRotationDeg": 0,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -1.6550640000000194,
+        0.0
+      ],
+      "extentMm": [
+        5.48,
+        5.481,
+        3.1
+      ],
+      "terminalToMaskMm": {
+        "2": 0,
+        "1": 0
+      },
+      "catalogPinOneErrorMm": 0.00124
+    },
+    "C16": {
+      "reference": "C16",
+      "code": "C162241",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        39.75,
+        24.7
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001562,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001562
+    },
+    "C13": {
+      "reference": "C13",
+      "code": "C1591",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        41.65,
+        25.7
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001088,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001088
+    },
+    "C12": {
+      "reference": "C12",
+      "code": "C97973",
+      "footprint": "C_1210_3225Metric",
+      "cplOriginMm": [
+        43.95,
+        28.85
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001183,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_1210_3225Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001183
+    },
+    "C11": {
+      "reference": "C11",
+      "code": "C1591",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        41.05,
+        28.85
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001126,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001444
+    },
+    "U2": {
+      "reference": "U2",
+      "code": "C337502",
+      "footprint": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+      "cplOriginMm": [
+        39.0,
+        28.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000709,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "VQFN-16_L3.0-W3.0-P0.50-BL-EP1.7",
+      "source": "https://modules.easyeda.com/3dmodel/37ef10450bfb4a448c033cf71cc95b98",
+      "sha256": "24dd317a9d4e7210dc9c89c7cb598c12a30636146aa73353b431ef3ab6985792",
+      "packageSource": "https://easyeda.com/api/products/C337502/components?version=6.4.19.5",
+      "modelRotationDeg": -90,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -1.4999970000000045,
+        0.749173
+      ],
+      "extentMm": [
+        3.02,
+        3.02,
+        0.93
+      ],
+      "terminalToMaskMm": {
+        "14": 0,
+        "17": 0,
+        "16": 0,
+        "11": 0,
+        "10": 0,
+        "8": 0,
+        "4": 0,
+        "13": 0,
+        "5": 0,
+        "3": 0,
+        "9": 0,
+        "15": 0,
+        "6": 0,
+        "1": 0,
+        "12": 0,
+        "7": 0,
+        "2": 0
+      },
+      "catalogPinOneErrorMm": 0.038672
+    },
+    "C30": {
+      "reference": "C30",
+      "code": "C77036",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        31.5,
+        7.6
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001203,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001203
+    },
+    "R37": {
+      "reference": "R37",
+      "code": "C25803",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        19.0,
+        9.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001493,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001493
+    },
+    "R36": {
+      "reference": "R36",
+      "code": "C22833",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        22.0,
+        14.8
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001139,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001139
+    },
+    "R35": {
+      "reference": "R35",
+      "code": "C25804",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        24.0,
+        6.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000522,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001092
+    },
+    "R34": {
+      "reference": "R34",
+      "code": "C23196",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        25.0,
+        15.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001434,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001487
+    },
+    "R33": {
+      "reference": "R33",
+      "code": "C95204",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        29.0,
+        13.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001132,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001132
+    },
+    "R32": {
+      "reference": "R32",
+      "code": "C705722",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        29.0,
+        10.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000971,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000971
+    },
+    "R31": {
+      "reference": "R31",
+      "code": "C25804",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        19.0,
+        12.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001281,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001281
+    },
+    "R30": {
+      "reference": "R30",
+      "code": "C23196",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        22.0,
+        12.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001457,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001457
+    },
+    "U4": {
+      "reference": "U4",
+      "code": "C3662807",
+      "footprint": "TPS259474_RPW0010A",
+      "cplOriginMm": [
+        25.0,
+        11.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000482,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "VQFN-10_L2.0-W2.0-P0.45-TL",
+      "source": "https://modules.easyeda.com/3dmodel/262834a5342148ebb2da8f3848ec58ce",
+      "sha256": "906e299ffa34a390c458b5664c2ac7e88431eb1c7f51fc33e0b5053284d4f138",
+      "packageSource": "https://easyeda.com/api/products/C3662807/components?version=6.4.19.5",
+      "modelRotationDeg": 0,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -0.9149079999999649,
+        0.8999220000000305
+      ],
+      "extentMm": [
+        2.01,
+        2.0,
+        1.0
+      ],
+      "terminalToMaskMm": {
+        "10": 0,
+        "5": 0,
+        "1": 0,
+        "7": 0,
+        "6": 0,
+        "3": 0,
+        "4": 0,
+        "8": 0,
+        "9": 0,
+        "2": 0
+      },
+      "catalogPinOneErrorMm": 0.150575
+    },
+    "C42": {
+      "reference": "C42",
+      "code": "C28234",
+      "footprint": "C_0805_2012Metric",
+      "cplOriginMm": [
+        29.0,
+        41.5
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001316,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001365
+    },
+    "C41": {
+      "reference": "C41",
+      "code": "C28323",
+      "footprint": "C_0805_2012Metric",
+      "cplOriginMm": [
+        32.0,
+        38.3
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001287,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001287
+    },
+    "U6": {
+      "reference": "U6",
+      "code": "C5127748",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        29.0,
+        38.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001406,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.001417
+    },
+    "R43": {
+      "reference": "R43",
+      "code": "C23162",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        25.7,
+        43.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000851,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000851
+    },
+    "R41": {
+      "reference": "R41",
+      "code": "C23162",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        24.1,
+        37.2
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000588,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001292
+    },
+    "Q3": {
+      "reference": "Q3",
+      "code": "C193019",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        25.5,
+        40.4
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001217,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.001712
+    },
+    "R42": {
+      "reference": "R42",
+      "code": "C23162",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        12.2,
+        43.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000943,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000943
+    },
+    "R40": {
+      "reference": "R40",
+      "code": "C23162",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        14.4,
+        37.2
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000814,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.00141
+    },
+    "Q2": {
+      "reference": "Q2",
+      "code": "C193019",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        14.0,
+        40.4
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001711,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.001451
+    },
+    "TP1": {
+      "reference": "TP1",
+      "code": null,
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "cplOriginMm": [
+        25.05,
+        34.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000681,
+      "provider": "PCB copper, no mounted part"
+    },
+    "C40": {
+      "reference": "C40",
+      "code": "C1590",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        19.3,
+        41.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001035,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001345
+    },
+    "U5": {
+      "reference": "U5",
+      "code": "C1339884",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "cplOriginMm": [
+        19.5,
+        36.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000849,
+      "provider": "KiCad package model",
+      "model": "Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "libraryAnchors": 8,
+      "maxLibraryIpcAnchorErrorMm": 0.001226
+    },
+    "J3": {
+      "reference": "J3",
+      "code": "C5443561",
+      "footprint": "TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+      "cplOriginMm": [
+        43.0,
+        5.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001305,
+      "provider": "KiCad package model",
+      "model": "TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal.step",
+      "libraryAnchors": 4,
+      "maxLibraryIpcAnchorErrorMm": 0.001305
+    },
+    "J2": {
+      "reference": "J2",
+      "code": "C3335811",
+      "footprint": "PinHeader_1x03_P2.54mm_Vertical",
+      "cplOriginMm": [
+        6.0,
+        40.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000526,
+      "provider": "KiCad package model",
+      "model": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.000526
+    },
+    "R7": {
+      "reference": "R7",
+      "code": "C25804",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        50.6,
+        20.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000853,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000853
+    },
+    "R6": {
+      "reference": "R6",
+      "code": "C4216",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        24.5,
+        22.0
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001291,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001291
+    },
+    "R5": {
+      "reference": "R5",
+      "code": "C25803",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        22.2,
+        17.5
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001082,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001082
+    },
+    "R4": {
+      "reference": "R4",
+      "code": "C25819",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        18.4,
+        18.9
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000433,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000684
+    },
+    "Q1": {
+      "reference": "Q1",
+      "code": "C53444",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        21.0,
+        21.0
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.00076,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.0012
+    },
+    "R3": {
+      "reference": "R3",
+      "code": "C861325",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        15.0,
+        29.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001105,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001146
+    },
+    "R2": {
+      "reference": "R2",
+      "code": "C861162",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        15.0,
+        32.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001309,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001344
+    },
+    "R1": {
+      "reference": "R1",
+      "code": "C861539",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        12.0,
+        37.75
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001127,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001127
+    },
+    "SW1": {
+      "reference": "SW1",
+      "code": null,
+      "footprint": "Grayhill_76SC02T",
+      "cplOriginMm": [
+        8.0,
+        32.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001472,
+      "provider": "Dimensional approximation",
+      "source": "https://grayhill.com/wp-content/uploads/media/76-78-datasheet.pdf"
+    },
+    "C1": {
+      "reference": "C1",
+      "code": "C28323",
+      "footprint": "C_0805_2012Metric",
+      "cplOriginMm": [
+        9.6,
+        18.5
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001712,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001712
+    },
+    "U1": {
+      "reference": "U1",
+      "code": "C42459160",
+      "footprint": "CH224A_ESSOP10",
+      "cplOriginMm": [
+        13.0,
+        15.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000221,
+      "provider": "EasyEDA SKU-linked model",
+      "model": "ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP",
+      "source": "https://modules.easyeda.com/3dmodel/c37139ac11be40009679f32869d9459d",
+      "sha256": "9fceace97b3056c9b525486645e2f69ac9290eee319061ac743edf3570fb6296",
+      "packageSource": "https://easyeda.com/api/products/C42459160/components?version=6.4.19.5",
+      "modelRotationDeg": -90,
+      "modelOffsetMm": [
+        0,
+        0
+      ],
+      "catalogPinOneLocalMm": [
+        -3.000120999999948,
+        1.999919800000025
+      ],
+      "extentMm": [
+        6.0,
+        4.9,
+        1.54
+      ],
+      "terminalToMaskMm": {
+        "4": 0,
+        "10": 0,
+        "1": 0,
+        "2": 0,
+        "8": 0,
+        "9": 0,
+        "3": 0,
+        "5": 0,
+        "7": 0,
+        "6": 0
+      },
+      "catalogPinOneErrorMm": 0.000317
+    },
+    "J1": {
+      "reference": "J1",
+      "code": "C3151650",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "cplOriginMm": [
+        10.0,
+        3.4
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "A12",
+      "cplIpcPadErrorMm": 0.000923,
+      "provider": "KiCad package model",
+      "model": "Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.step",
+      "libraryAnchors": 10,
+      "maxLibraryIpcAnchorErrorMm": 0.001192
+    },
+    "C14": {
+      "reference": "C14",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        28.9,
+        30.3
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.00044,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.00044
+    },
+    "C15": {
+      "reference": "C15",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        28.9,
+        24.35
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001019,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001019
+    },
+    "C17": {
+      "reference": "C17",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        20.15,
+        25.45
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.0008,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000869
+    },
+    "C18": {
+      "reference": "C18",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        20.45,
+        30.8
+      ],
+      "cplRotationDeg": 180.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000303,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000621
+    },
+    "C24": {
+      "reference": "C24",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        54.7,
+        16.9
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001643,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001643
+    },
+    "C25": {
+      "reference": "C25",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        60.3,
+        16.9
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001284,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001284
+    },
+    "C27": {
+      "reference": "C27",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        66.8,
+        24.65
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001015,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001015
+    },
+    "C28": {
+      "reference": "C28",
+      "code": "C2181925",
+      "footprint": "C_2220_5750Metric",
+      "cplOriginMm": [
+        66.65,
+        16.9
+      ],
+      "cplRotationDeg": 270.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001284,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001284
+    },
+    "C50": {
+      "reference": "C50",
+      "code": "C1590",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        36.95,
+        21.05
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001069,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001374
+    },
+    "C51": {
+      "reference": "C51",
+      "code": "C1590",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        39.9,
+        21.7
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001398,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001398
+    },
+    "C52": {
+      "reference": "C52",
+      "code": "C1590",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        35.8,
+        10.55
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001493,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001532
+    },
+    "C53": {
+      "reference": "C53",
+      "code": "C426117",
+      "footprint": "C_1206_3216Metric",
+      "cplOriginMm": [
+        43.9,
+        16.5
+      ],
+      "cplRotationDeg": 90.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001484,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001484
+    },
+    "C54": {
+      "reference": "C54",
+      "code": "C77026",
+      "footprint": "C_0603_1608Metric",
+      "cplOriginMm": [
+        18.9,
+        4.45
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000447,
+      "provider": "KiCad package model",
+      "model": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000447
+    },
+    "Q4": {
+      "reference": "Q4",
+      "code": "C20917",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        29.5,
+        4.95
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000516,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.000821
+    },
+    "Q5": {
+      "reference": "Q5",
+      "code": "C114458",
+      "footprint": "SOT-23",
+      "cplOriginMm": [
+        20.9,
+        6.1
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001049,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "libraryAnchors": 3,
+      "maxLibraryIpcAnchorErrorMm": 0.001556
+    },
+    "R50": {
+      "reference": "R50",
+      "code": "C22935",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        30.6,
+        21.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001331,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001331
+    },
+    "R51": {
+      "reference": "R51",
+      "code": "C25803",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        31.3,
+        17.35
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000744,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001181
+    },
+    "R52": {
+      "reference": "R52",
+      "code": "C23254",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        35.6,
+        17.45
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000244,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001157
+    },
+    "R53": {
+      "reference": "R53",
+      "code": "C25804",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        37.55,
+        19.65
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001026,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001026
+    },
+    "R54": {
+      "reference": "R54",
+      "code": "C22821",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        43.7,
+        19.4
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000557,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001308
+    },
+    "R55": {
+      "reference": "R55",
+      "code": "C22775",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        34.75,
+        8.85
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000994,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000994
+    },
+    "R56": {
+      "reference": "R56",
+      "code": "C25803",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        36.1,
+        7.9
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000794,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001183
+    },
+    "R57": {
+      "reference": "R57",
+      "code": "C21190",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        21.75,
+        4.0
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000693,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.000721
+    },
+    "R58": {
+      "reference": "R58",
+      "code": "C25803",
+      "footprint": "R_0603_1608Metric",
+      "cplOriginMm": [
+        16.85,
+        5.75
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000577,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.001026
+    },
+    "R59": {
+      "reference": "R59",
+      "code": "C513643",
+      "footprint": "R_2512_6332Metric",
+      "cplOriginMm": [
+        29.9,
+        2.45
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001703,
+      "provider": "KiCad package model",
+      "model": "Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "libraryAnchors": 2,
+      "maxLibraryIpcAnchorErrorMm": 0.00136
+    },
+    "U7": {
+      "reference": "U7",
+      "code": "C702117",
+      "footprint": "SOT-23-5",
+      "cplOriginMm": [
+        33.8,
+        19.9
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001428,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "libraryAnchors": 5,
+      "maxLibraryIpcAnchorErrorMm": 0.001137
+    },
+    "U9": {
+      "reference": "U9",
+      "code": "C10096",
+      "footprint": "SOT-23-5",
+      "cplOriginMm": [
+        33.8,
+        13.4
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.001516,
+      "provider": "KiCad package model",
+      "model": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "libraryAnchors": 5,
+      "maxLibraryIpcAnchorErrorMm": 0.001255
+    },
+    "U8": {
+      "reference": "U8",
+      "code": "C352969",
+      "footprint": "VSSOP-8_2.3x2mm_P0.5mm",
+      "cplOriginMm": [
+        40.8,
+        17.65
+      ],
+      "cplRotationDeg": 0.0,
+      "cplPad": "1",
+      "cplIpcPadErrorMm": 0.000537,
+      "provider": "KiCad package model",
+      "model": "Package_SO.3dshapes/VSSOP-8_2.3x2mm_P0.5mm.step",
+      "libraryAnchors": 8,
+      "maxLibraryIpcAnchorErrorMm": 0.001255
+    }
+  }
+}

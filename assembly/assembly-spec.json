@@ -1,0 +1,10 @@
+{
+  "boardOnly": ["TP1"],
+  "mixedMount": ["J1"],
+  "anchors": {
+    "J1": {"xyMm": [10,3.4], "rotationDeg": 0, "layerId": 1},
+    "J2": {"xyMm": [6,40], "rotationDeg": 90, "layerId": 1},
+    "J3": {"xyMm": [43,5], "rotationDeg": 0, "layerId": 1},
+    "SW1": {"xyMm": [8,32], "rotationDeg": 0, "layerId": 1}
+  }
+}

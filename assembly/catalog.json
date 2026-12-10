@@ -1,0 +1,1327 @@
+[
+  {
+    "references": [
+      "C1",
+      "C41"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "1u 50V X7R",
+    "boardFootprint": "C_0805_2012Metric",
+    "code": "C28323",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL21B105KBFNNNE",
+    "footprint": "C0805",
+    "deviceUuid": "89c7d63b9d074e6dae4b7baf00fed93b",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "1ba041120af144c991958decab20d241",
+    "model": "C0805_L2.0-W1.3-H1.3",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html",
+    "query": "CL21B105KBFNNNE",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0805",
+      "Tolerance": "±10%",
+      "Voltage Rating": "50V",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C28323.html"
+  },
+  {
+    "references": [
+      "C11",
+      "C13",
+      "C21",
+      "C23"
+    ],
+    "quantity": 4,
+    "mount": "smd",
+    "boardValue": "100n 50V X7R",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C1591",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10B104KB8NNNC",
+    "footprint": "C0603",
+    "deviceUuid": "ac7072e4a0764739a31216c96ed3c9cc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "ac125912035d415993ca9572d50418b1",
+    "model": "C0603_L1.6-W0.8-H0.8",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html",
+    "query": "CL10B104KB8NNNC",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±10%",
+      "Voltage Rating": "50V",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C1591.html"
+  },
+  {
+    "references": [
+      "C12",
+      "C22"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "10u 35V X7R",
+    "boardFootprint": "C_1210_3225Metric",
+    "code": "C97973",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM32ER7YA106KA12L",
+    "footprint": "C1210",
+    "deviceUuid": "f1b3da8e42684c09918ce3befa11e672",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "833068e7fe044595a6eec77c56179455",
+    "model": "C1210_L3.2-W2.5-H2.5",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180327/C97973_613472FEA986C2BF7E4C1309F0648957.pdf",
+    "query": "GRM32ER7YA106KA12L",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "1210",
+      "Tolerance": "±10%",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C97973.html"
+  },
+  {
+    "references": [
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C24",
+      "C25",
+      "C27",
+      "C28"
+    ],
+    "quantity": 8,
+    "mount": "smd",
+    "boardValue": "47u 16V X7R",
+    "boardFootprint": "C_2220_5750Metric",
+    "code": "C2181925",
+    "manufacturer": "TDK",
+    "mpn": "C5750X7R1C476M230KB",
+    "footprint": "C2220",
+    "deviceUuid": "7ecb4bdef03f4bce89a08aa1d5358905",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "aef37b34bd544401b4dd4383b253a5d0",
+    "model": "C2220_L5.6-W5.0-H3.0",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210430/12912E3792F621391F28022904E5A4A4.pdf",
+    "query": "C5750X7R1C476M230KB",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "2220",
+      "Tolerance": "±20%",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C2181925.html",
+    "note": "47 µF、16 V、X7R、2220。采购需记录实际 DC 偏压容值和全载降额。"
+  },
+  {
+    "references": [
+      "C16",
+      "C26"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "6.8n 25V C0G",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C162241",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM1885C1H682JA01D",
+    "footprint": "0603",
+    "deviceUuid": "8295ab9825ce4adf8c512b10ee88ddfb",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "ac125912035d415993ca9572d50418b1",
+    "model": "C0603_L1.6-W0.8-H0.8",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H682JA01D/173622.html",
+    "query": "C162241",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±5%",
+      "Voltage Rating": "50V",
+      "Temperature Coefficient": "C0G"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C162241.html",
+    "note": "50 V C0G，替代原始 25 V 额定值"
+  },
+  {
+    "references": [
+      "C30"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "3.3n 25V C0G",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C77036",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM1885C1H332JA01D",
+    "footprint": "0603",
+    "deviceUuid": "d8391e537b2047b186cf8c9d13ecf384",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "ac125912035d415993ca9572d50418b1",
+    "model": "C0603_L1.6-W0.8-H0.8",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/GRM1885C1H332JA01D/78163.html",
+    "query": "C77036",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±5%",
+      "Voltage Rating": "50V",
+      "Temperature Coefficient": "C0G"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C77036.html",
+    "note": "50 V C0G，替代原始 25 V 额定值"
+  },
+  {
+    "references": [
+      "C40",
+      "C50",
+      "C51",
+      "C52"
+    ],
+    "quantity": 4,
+    "mount": "smd",
+    "boardValue": "100n 25V X7R",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C1590",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10B104KA8NNNC",
+    "footprint": "C0603",
+    "deviceUuid": "a1f92d7d9ec64592be8467a6f8b4dad0",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "ac125912035d415993ca9572d50418b1",
+    "model": "C0603_L1.6-W0.8-H0.8",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/CL10B104KA8NNNC/1942.html",
+    "query": "CL10B104KA8NNNC",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±10%",
+      "Voltage Rating": "25V",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C1590.html"
+  },
+  {
+    "references": [
+      "C42"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "2.2u 16V X7R",
+    "boardFootprint": "C_0805_2012Metric",
+    "code": "C28234",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL21B225KOFNNNE",
+    "footprint": "C0805",
+    "deviceUuid": "b868d3e0685a4130b577bd3582f4ecf4",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "1ba041120af144c991958decab20d241",
+    "model": "C0805_L2.0-W1.3-H1.3",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+    "query": "CL21B225KOFNNNE",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0805",
+      "Tolerance": "±10%",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C28234.html"
+  },
+  {
+    "references": [
+      "C53"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "100n 25V C0G",
+    "boardFootprint": "C_1206_3216Metric",
+    "code": "C426117",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM31C5C1E104JA01L",
+    "footprint": "1206",
+    "deviceUuid": "1d753de4ebfb48e8a5ecc6b4ef6f1f6d",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "e4be705b945545a48e666415e3682bd8",
+    "model": "C1206_L3.2-W1.6-H1.3",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/GRM31C5C1E104JA01L/419791.html",
+    "query": "C426117",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "1206",
+      "Tolerance": "±5%",
+      "Voltage Rating": "25V",
+      "Temperature Coefficient": "C0G"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C426117.html"
+  },
+  {
+    "references": [
+      "C54"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "1n 25V C0G",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C77026",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM1885C1H102JA01D",
+    "footprint": "0603",
+    "deviceUuid": "230833b8d5c34ef6ad479034195157e9",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "ac125912035d415993ca9572d50418b1",
+    "model": "C0603_L1.6-W0.8-H0.8",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C490387_23319AE8C154DEB24C505E6C82A8106A.pdf",
+    "query": "C77026",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±5%",
+      "Temperature Coefficient": "C0G"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C77026.html",
+    "note": "50 V C0G，替代原始 25 V 额定值"
+  },
+  {
+    "references": [
+      "J1"
+    ],
+    "quantity": 1,
+    "mount": "mixedMount",
+    "boardValue": "USB4125-GF-A",
+    "boardFootprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+    "code": "C3151650",
+    "manufacturer": "GCT",
+    "mpn": "USB4125-GF-A",
+    "footprint": "USB-C-SMD_TYPE-C-6P",
+    "deviceUuid": "671748b41678471592169d30557a286e",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fb1418f8b16e47cdb24a4fea470b26a0",
+    "model": "USB-C-SMD_TYPE-C-6P",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/USB4125-GF-A/3712352.html",
+    "query": "USB4125-GF-A",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SMD",
+      "Voltage Rating": "48V"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C3151650.html",
+    "note": "有贴片信号脚和四个金属化槽壳脚。核对混合装配安排。"
+  },
+  {
+    "references": [
+      "J2"
+    ],
+    "quantity": 1,
+    "mount": "throughHole",
+    "boardValue": "I2C 3V3 open-drain",
+    "boardFootprint": "PinHeader_1x03_P2.54mm_Vertical",
+    "code": "C3335811",
+    "manufacturer": "SAMTEC",
+    "mpn": "TSW-103-07-G-S",
+    "footprint": "HDR-TH_3P-P2.54-V-M",
+    "deviceUuid": "753ffc14771c49d3b4df237be64e1b17",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "bb473b6d38ff42a99216a4fcdbdcc4cb",
+    "model": "HDR-TH_3P-P2.54-M-LI-1X3P",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/TSW-103-07-G-S/3900409.html",
+    "query": "TSW-103-07-G-S",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "插件,P=2.54mm"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C3335811.html"
+  },
+  {
+    "references": [
+      "J3"
+    ],
+    "quantity": 1,
+    "mount": "throughHole",
+    "boardValue": "MKDS 1,5/4-5,08",
+    "boardFootprint": "TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+    "code": "C5443561",
+    "manufacturer": "Phoenix Contact(菲尼克斯)",
+    "mpn": "1715747",
+    "footprint": "CONN-TH_4P-P5.08_1715747",
+    "deviceUuid": "4557299336044d079169ed679eaf1d5b",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "a8de173fb9f041818ad25652d3c30663",
+    "model": "CONN-TH_4P-P5.08_1715747",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/1715747/6332232.html",
+    "query": "1715747",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "P=5.08mm"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C5443561.html",
+    "note": "四位 5.08 mm。排除三位 1715734。"
+  },
+  {
+    "references": [
+      "L1",
+      "L2"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "XAL5030-222MEC 2.2uH",
+    "boardFootprint": "L_Coilcraft_XAL5030-XXX",
+    "code": "C920280",
+    "manufacturer": "Coilcraft(线艺)",
+    "mpn": "XAL5030-222MEC",
+    "footprint": "IND-SMD_L5.5-W5.3_XAL5030-102MEC",
+    "deviceUuid": "28d5779b2b7f43d7a02475b9b52204d0",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "46fb69feeab04e01b8f6695fc2321424",
+    "model": "IND-SMD_L5.5-W5.3_XAL5030-102MEC",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf",
+    "query": "XAL5030-222MEC",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SMD,5.4x5.2mm",
+      "Tolerance": "±20%"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C920280.html"
+  },
+  {
+    "references": [
+      "Q1"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "MMBT3906LT1G",
+    "boardFootprint": "SOT-23",
+    "code": "C53444",
+    "manufacturer": "onsemi(安森美)",
+    "mpn": "MMBT3906LT1G",
+    "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "deviceUuid": "b410c09d4214450f9e075b2a1085e658",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "c62791f0466c4ae2a892c056b845b0ca",
+    "model": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/MMBT3906LT1G/54460.html",
+    "query": "MMBT3906LT1G",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SOT-23"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C53444.html"
+  },
+  {
+    "references": [
+      "Q2",
+      "Q3"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "BSS138",
+    "boardFootprint": "SOT-23",
+    "code": "C193019",
+    "manufacturer": "AnBon(安邦)",
+    "mpn": "BSS138",
+    "footprint": "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+    "deviceUuid": "8cc24da45a2f4bfba339f1e6c7b46648",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "89cb27a44ab2466697082bb9fd73a7d0",
+    "model": "SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/BSS138/226058.html",
+    "query": "BSS138",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SOT-23"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C193019.html"
+  },
+  {
+    "references": [
+      "Q4"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "AO3400A",
+    "boardFootprint": "SOT-23",
+    "code": "C20917",
+    "manufacturer": "AOS",
+    "mpn": "AO3400A",
+    "footprint": "SOT-23",
+    "deviceUuid": "2b6cc05daeb34c16b9e00706a375fc9f",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "c62791f0466c4ae2a892c056b845b0ca",
+    "model": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/AO3400A/21629.html",
+    "query": "C20917",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "SOT-23"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C20917.html",
+    "note": "同 MPN 多品牌。保留 AOS，低栅压 RDS(on) 与温升须复核。"
+  },
+  {
+    "references": [
+      "Q5"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "2N7002K",
+    "boardFootprint": "SOT-23",
+    "code": "C114458",
+    "manufacturer": "onsemi(安森美)",
+    "mpn": "2N7002K",
+    "footprint": "SOT-23",
+    "deviceUuid": "29d047d84dd74f31bc666aa5548440c3",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "c62791f0466c4ae2a892c056b845b0ca",
+    "model": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/2N7002K/115700.html",
+    "query": "C114458",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "SOT-23"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C114458.html"
+  },
+  {
+    "references": [
+      "R1"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "6.8k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C861539",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD076K8L",
+    "footprint": "R0603",
+    "deviceUuid": "65dae936e88e4d60813f3f0283edc29a",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200610/C326738_5639A9F1B6EB6E4AE2197577D3456E7F.pdf",
+    "query": "RT0603BRD076K8L",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C861539.html"
+  },
+  {
+    "references": [
+      "R2"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "17.2k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C861162",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD07172KL",
+    "footprint": "R0603",
+    "deviceUuid": "0557d8766fba43788c191d513ed0d325",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD07172KL/921500.html",
+    "query": "RT0603BRD07172KL",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C861162.html"
+  },
+  {
+    "references": [
+      "R3",
+      "R22"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "32k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C861325",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD0732KL",
+    "footprint": "R0603",
+    "deviceUuid": "81eb9340cb6a430eb8ab0719ffcacd48",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200610/C326738_5639A9F1B6EB6E4AE2197577D3456E7F.pdf",
+    "query": "32k 0.1% 0603",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C861325.html"
+  },
+  {
+    "references": [
+      "R4"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "47k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25819",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF4702T5E",
+    "footprint": "R0603",
+    "deviceUuid": "eb537ff4734a4a4099440e2c368dc594",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF4702T5E/26562.html",
+    "query": "0603WAF4702T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C25819.html"
+  },
+  {
+    "references": [
+      "R5",
+      "R37",
+      "R51",
+      "R56",
+      "R58"
+    ],
+    "quantity": 5,
+    "mount": "smd",
+    "boardValue": "100k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25803",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1003T5E",
+    "footprint": "R0603",
+    "deviceUuid": "40ff282b3d594c33b798d1707d8406cb",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html",
+    "query": "0603WAF1003T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C25803.html"
+  },
+  {
+    "references": [
+      "R6"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "33k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C4216",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF3302T5E",
+    "footprint": "R0603",
+    "deviceUuid": "128ec712f87d452584ca1e8ee098f7b9",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF3302T5E/4623.html",
+    "query": "0603WAF3302T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C4216.html"
+  },
+  {
+    "references": [
+      "R7",
+      "R31",
+      "R35",
+      "R53"
+    ],
+    "quantity": 4,
+    "mount": "smd",
+    "boardValue": "10k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25804",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "deviceUuid": "b948db94476e4027ac8953235755ec96",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+    "query": "0603WAF1002T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C25804.html"
+  },
+  {
+    "references": [
+      "R11"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "105k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C861072",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD07105KL",
+    "footprint": "R0603",
+    "deviceUuid": "4d7a583733e74210ae1993be23d76266",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200610/C326738_5639A9F1B6EB6E4AE2197577D3456E7F.pdf",
+    "query": "105k 0.1% 0603",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C861072.html"
+  },
+  {
+    "references": [
+      "R12"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "20k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C723637",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD0720KL",
+    "footprint": "R0603",
+    "deviceUuid": "230891c12bec4037add8f1cd197631b6",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD0720KL/768328.html",
+    "query": "RT0603BRD0720KL",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C723637.html"
+  },
+  {
+    "references": [
+      "R21"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "100k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C122538",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD07100KL",
+    "footprint": "R0603",
+    "deviceUuid": "3b5957712d6943698e6319ba927b09a8",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20170721/C122538_1500619326323834092.pdf",
+    "query": "RT0603BRD07100KL",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C122538.html"
+  },
+  {
+    "references": [
+      "R30",
+      "R34"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "51k 1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23196",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF5102T5E",
+    "footprint": "R0603",
+    "deviceUuid": "21bce4d421b04b6188c3c5b1447ab9b7",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF5102T5E/23923.html",
+    "query": "0603WAF5102T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C23196.html"
+  },
+  {
+    "references": [
+      "R32"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "127k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C705722",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD07127KL",
+    "footprint": "R0603",
+    "deviceUuid": "0cc3070292014b35b9dc84195d4d6e6d",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD07127KL/742242.html",
+    "query": "127k 0.1% 0603",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C705722.html"
+  },
+  {
+    "references": [
+      "R33"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "10k 0.1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C95204",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RT0603BRD0710KL",
+    "footprint": "R0603",
+    "deviceUuid": "3840b7e554aa441f90223c083eebd79a",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD0710KL/96405.html",
+    "query": "RT0603BRD0710KL",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±0.1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±25ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C95204.html"
+  },
+  {
+    "references": [
+      "R36"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "1.13k 1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22833",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1131T5E",
+    "footprint": "R0603",
+    "deviceUuid": "0cf81dd7c9e34506837eec92e68ec189",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1131T5E/23560.html",
+    "query": "0603WAF1131T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C22833.html"
+  },
+  {
+    "references": [
+      "R40",
+      "R41",
+      "R42",
+      "R43"
+    ],
+    "quantity": 4,
+    "mount": "smd",
+    "boardValue": "4.7k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23162",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF4701T5E",
+    "footprint": "R0603",
+    "deviceUuid": "0f0661658cdd4f45888ea39caf7e9650",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+    "query": "0603WAF4701T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C23162.html"
+  },
+  {
+    "references": [
+      "R50"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "1M 1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22935",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1004T5E",
+    "footprint": "R0603",
+    "deviceUuid": "b37ebeb11cd54bebb515f79f1ed51ef5",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1004T5E/23662.html",
+    "query": "0603WAF1004T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C22935.html"
+  },
+  {
+    "references": [
+      "R52"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "82k 1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23254",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF8202T5E",
+    "footprint": "R0603",
+    "deviceUuid": "18fe11a34d174183a535ddfe14f74db7",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF8202T5E/23981.html",
+    "query": "0603WAF8202T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C23254.html"
+  },
+  {
+    "references": [
+      "R54"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "178k 1%",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22821",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1782T5E",
+    "footprint": "R0603",
+    "deviceUuid": "d7f3314d9b214534ab2b7cab71358163",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1782T5E/23548.html",
+    "query": "0603WAF1782T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C22821.html"
+  },
+  {
+    "references": [
+      "R55"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "100R",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22775",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1000T5E",
+    "footprint": "R0603",
+    "deviceUuid": "5303080f43d74b41ae76fc5142aa97e5",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+    "query": "0603WAF1000T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±200ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C22775.html"
+  },
+  {
+    "references": [
+      "R57"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "1k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C21190",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1001T5E",
+    "footprint": "R0603",
+    "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+    "query": "0603WAF1001T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C21190.html"
+  },
+  {
+    "references": [
+      "R59"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "470R 1W",
+    "boardFootprint": "R_2512_6332Metric",
+    "code": "C513643",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "RC2512FK-07470RL",
+    "footprint": "2512",
+    "deviceUuid": "1fd99e95def140c892103e25c2a5eaa9",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "954b67263d9e4f3582d8de3f8c846421",
+    "model": "R2512_L6.3-W3.2-H0.6",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/RC2512FK-07470RL/528470.html",
+    "query": "C513643",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "2512",
+      "Tolerance": "±1%",
+      "Power(Watts)": "1W",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C513643.html",
+    "note": "470 Ω、2512、1 W、±1%。须核对实际铜面积、脉冲负载及降额。"
+  },
+  {
+    "references": [
+      "SW1"
+    ],
+    "quantity": 1,
+    "mount": "throughHole",
+    "boardValue": "76SC02T",
+    "boardFootprint": "Grayhill_76SC02T",
+    "code": null,
+    "manufacturer": "Grayhill",
+    "mpn": "76SC02T",
+    "footprint": "6-pin THT SPDT ×2",
+    "method": "manufacturer datasheet",
+    "datasheet": "https://grayhill.com/wp-content/uploads/media/76-78-datasheet.pdf",
+    "note": "双路 SPDT 通孔拨码。CLI 未找到该订货号，按原厂料号采购。"
+  },
+  {
+    "references": [
+      "TP1"
+    ],
+    "quantity": 1,
+    "mount": "boardOnly",
+    "boardValue": "UPDI",
+    "boardFootprint": "TestPoint_Pad_D1.5mm",
+    "code": null,
+    "method": "board copper",
+    "note": "裸露编程焊盘，无独立物料。"
+  },
+  {
+    "references": [
+      "U1"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "CH224A",
+    "boardFootprint": "CH224A_ESSOP10",
+    "code": "C42459160",
+    "manufacturer": "WCH(沁恒)",
+    "mpn": "CH224A",
+    "footprint": "ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP",
+    "deviceUuid": "5dc78bb926494e428829ff56caa7e80c",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fa9ab07a8bf349a28ad4bf9fc4af4163",
+    "model": "ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/CH224A/44538670.html",
+    "query": "CH224A",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "ESSOP-10"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C42459160.html"
+  },
+  {
+    "references": [
+      "U2",
+      "U3"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "TPS62130ARGTR",
+    "boardFootprint": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "code": "C337502",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "TPS62130ARGTR",
+    "footprint": "VQFN-16_L3.0-W3.0-P0.50-BL-EP1.7",
+    "deviceUuid": "b6f44f31287d487383c9152afb16f4a3",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "4ea9aeff7231441c9545981e74f4cb6f",
+    "model": "VQFN-16_L3.0-W3.0-P0.50-BL-EP1.7",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/tps62132.pdf",
+    "query": "TPS62130ARGTR",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "QFN-16-EP(3x3)"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C337502.html"
+  },
+  {
+    "references": [
+      "U4"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "TPS259474ARPWR",
+    "boardFootprint": "TPS259474_RPW0010A",
+    "code": "C3662807",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "TPS259474ARPWR",
+    "footprint": "VQFN-10_L2.0-W2.0-P0.45-TL",
+    "deviceUuid": "1800965333c341c483e08865627e37dc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "c74b11dc6301497d8044a28629695f2c",
+    "model": "VQFN-10_L2.0-W2.0-P0.45-TL",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/tps25947.pdf",
+    "query": "TPS259474ARPWR",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "VQFN-10-HR(2x2)",
+      "Voltage Rating": "2.7V~23V"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C3662807.html"
+  },
+  {
+    "references": [
+      "U5"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "ATTINY402-SSN",
+    "boardFootprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+    "code": "C1339884",
+    "manufacturer": "MICROCHIP(美国微芯)",
+    "mpn": "ATTINY402-SSN",
+    "footprint": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+    "deviceUuid": "d37aeb85168d4b1e9675b1439ec4ffdb",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "a0552642c23948a584f046f4d7c959d4",
+    "model": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/ATTINY402-SSN/1430165.html",
+    "query": "ATTINY402-SSN",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SOIC-8"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C1339884.html",
+    "note": "保留 SSN 原订货号。烧录要求另见 firmware。"
+  },
+  {
+    "references": [
+      "U6"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "MCP1799T-3302H/TT",
+    "boardFootprint": "SOT-23",
+    "code": "C5127748",
+    "manufacturer": "Microchip",
+    "mpn": "MCP1799T-3302H/TT",
+    "footprint": "SOT-23-3",
+    "method": "LCSC product page",
+    "productPage": "https://www.lcsc.com/product-detail/C5127748.html"
+  },
+  {
+    "references": [
+      "U7"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "TLV7011DBVR",
+    "boardFootprint": "SOT-23-5",
+    "code": "C702117",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "TLV7011DBVR",
+    "footprint": "TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL",
+    "deviceUuid": "aa62ea675a0d43059b220a7f4a868524",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "b5108020abe84f7bb0f3c398b43b6e0b",
+    "model": "TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/tlv7021.pdf",
+    "query": "TLV7011DBVR",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SOT-23-5"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C702117.html"
+  },
+  {
+    "references": [
+      "U8"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "SN74LVC1G123DCUR",
+    "boardFootprint": "VSSOP-8_2.3x2mm_P0.5mm",
+    "code": "C352969",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "SN74LVC1G123DCUR",
+    "footprint": "VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BL",
+    "deviceUuid": "10d213caa9414001bcbb291a79ea5925",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "e6ad324e318e44b4bbc0fe09239e358c",
+    "model": "VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BR",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g123.pdf",
+    "query": "SN74LVC1G123DCUR",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "VSSOP-8-0.5mm"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C352969.html"
+  },
+  {
+    "references": [
+      "U9"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "SN74LVC1G32DBVR",
+    "boardFootprint": "SOT-23-5",
+    "code": "C10096",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "SN74LVC1G32DBVR",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "deviceUuid": "a7aefbd8031946f497bedad5f2f01cd0",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "0a2a1b8f50944f73965918ad6e5fe167",
+    "model": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+    "smtClass": "Extended Part",
+    "datasheet": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g32.pdf",
+    "query": "SN74LVC1G32DBVR",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "SOT-23-5"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C10096.html"
+  }
+]
