@@ -1,0 +1,22 @@
+{
+  "documentUuid": "9839221e0e4b2664",
+  "pcbSourceRenormalizedBeforeAcquisition": true,
+  "nativePinComparison": {
+    "status": "passed",
+    "schematicRefs": 80,
+    "pcbRefs": 80,
+    "schematicPins": 242,
+    "pcbPins": 242,
+    "errors": [],
+    "differences": []
+  },
+  "ercCount": 0,
+  "drcCount": 0,
+  "sha256": {
+    "board.356": "6b6e3e40b2a1538bee43f7146ea4b1ba272965aa92688b523e25cf0b62e5cbea",
+    "board.zip": "c34127274b69c79125551881a825fdaa891c0bf694c5bfd27a8487faf376cfd7",
+    "pcb-netlist.json": "4e1d3f8a519117e269e6aa6e6fc35e1eded7afbad15744e87ce19af648af895a",
+    "pcb.json": "935d3fccfad9f0923718d7e8dc61dec862afa7c07cd1d7b556185c1fec00862e",
+    "schematic-netlist.json": "142511b21a8a685db7f1c3c710529ee0c0ad11e5cf0cc3aa3aa22948e3c2de20"
+  }
+}

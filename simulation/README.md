@@ -1,4 +1,6 @@
-# Rev A 配电板仿真
+# 三轨配电板仿真 · Rev A
+
+本页及其相邻证据保留 Rev A 基线。当前硬件和对比结果见 [Rev B 仿真](rev-b/README.md)。
 
 模型输入取自同一次嘉立创 EDA 专业版 4.1.128 冷启动的原生工程。原理图和 PCB 共 56 个器件、180 个逻辑引脚，逐脚一致，ERC 与 DRC 均为 0。生产铜、钻孔和 IPC 在同一快照中导出。逐项核对 [采集摘要](native/acquisition.json)、[功率布局](layout.json)与[仿真回归](checks.json)。
 

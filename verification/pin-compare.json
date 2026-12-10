@@ -1,9 +1,9 @@
 {
   "status": "passed",
-  "schematicRefs": 56,
-  "pcbRefs": 56,
-  "schematicPins": 180,
-  "pcbPins": 180,
+  "schematicRefs": 80,
+  "pcbRefs": 80,
+  "schematicPins": 242,
+  "pcbPins": 242,
   "errors": [],
   "differences": []
 }

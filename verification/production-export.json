@@ -162,26 +162,21 @@
     "totalThickness": 63.78011826771653,
     "unit": "mil"
   },
-  "nativeDfm": {
-    "availability": {
-      "available": false,
-      "reason": "NOT_PRIVATE",
-      "buildType": "unknown"
-    }
-  },
   "pinCheck": {
     "status": "passed",
-    "schematicRefs": 56,
-    "pcbRefs": 56,
-    "schematicPins": 180,
-    "pcbPins": 180,
+    "schematicRefs": 80,
+    "pcbRefs": 80,
+    "schematicPins": 242,
+    "pcbPins": 242,
     "errors": [],
     "differences": []
   },
   "sha256": {
-    "gerber.zip": "cb6983237336dc540da847d6a603d0201f7d7d2c38e921a2dffc50baf6920a69",
-    "board.356": "b5c057b761e4f09b0eb3a7a41b4d0b1c6118bdface8e363070fcee36e52bd8de",
-    "pcb-netlist.json": "41ebbdd835d2e5334865d6b5c08fd9885a694e8cdf0f50727851b9861eaf2706",
-    "schematic-netlist.json": "15b0acf1c186a03feba2fbc175f136a13608bfb3a59b627de7373e6f1d650d30"
-  }
+    "board.356": "6b6e3e40b2a1538bee43f7146ea4b1ba272965aa92688b523e25cf0b62e5cbea",
+    "gerber.zip": "c34127274b69c79125551881a825fdaa891c0bf694c5bfd27a8487faf376cfd7",
+    "pcb-netlist.json": "4e1d3f8a519117e269e6aa6e6fc35e1eded7afbad15744e87ce19af648af895a",
+    "schematic-netlist.json": "142511b21a8a685db7f1c3c710529ee0c0ad11e5cf0cc3aa3aa22948e3c2de20"
+  },
+  "source": "LCEDA Pro native acquisition",
+  "dfm": "Independent production Gerber, drill and IPC comparison"
 }

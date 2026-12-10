@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "projectId": "4984ef6d0ddbc3b9ea2a36355ec35b6326301e154696fcc3afc3f9ce2d51d42b",
+  "projectId": "b579b630a9ef2dd710f7486c98dd467462c213b8872539f874e01d6f3d3a8ea5",
   "components": {
     "pdu_J1": {
       "props": {
@@ -2338,17 +2338,17 @@
         "Convert to PCB": "yes",
         "Designator": "C14",
         "Device": "a1b0306df1f581cf",
-        "Footprint": "a6ca87431ab01d2e",
+        "Footprint": "b46b636fb8dfe57c",
         "PCB Layer": "Default",
         "Symbol": "5685c4970706b1cd",
         "Unique ID": "pdu_C14",
-        "Name": "22u 16V X7R",
-        "Value": "22u 16V X7R",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
         "Group ID": "",
         "Channel ID": "$1I41",
         "Reuse Block": "",
         "DeviceName": "22u 16V X7R",
-        "FootprintName": "C_1210_3225Metric"
+        "FootprintName": "C_2220_5750Metric"
       },
       "altLibs": {
         "devices": [],
@@ -2383,17 +2383,17 @@
         "Convert to PCB": "yes",
         "Designator": "C15",
         "Device": "b131182df32e2836",
-        "Footprint": "a6ca87431ab01d2e",
+        "Footprint": "b46b636fb8dfe57c",
         "PCB Layer": "Default",
         "Symbol": "40cc61629adc6673",
         "Unique ID": "pdu_C15",
-        "Name": "22u 16V X7R",
-        "Value": "22u 16V X7R",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
         "Group ID": "",
         "Channel ID": "$1I42",
         "Reuse Block": "",
         "DeviceName": "22u 16V X7R",
-        "FootprintName": "C_1210_3225Metric"
+        "FootprintName": "C_2220_5750Metric"
       },
       "altLibs": {
         "devices": [],
@@ -2432,8 +2432,8 @@
         "PCB Layer": "Default",
         "Symbol": "7d7c4ba57da1b6ef",
         "Unique ID": "pdu_C16",
-        "Name": "3.3n 25V C0G",
-        "Value": "3.3n 25V C0G",
+        "Name": "6.8n 25V C0G",
+        "Value": "6.8n 25V C0G",
         "Group ID": "",
         "Channel ID": "$1I43",
         "Reuse Block": "",
@@ -2938,17 +2938,17 @@
         "Convert to PCB": "yes",
         "Designator": "C24",
         "Device": "202a97e8429bfa28",
-        "Footprint": "a6ca87431ab01d2e",
+        "Footprint": "b46b636fb8dfe57c",
         "PCB Layer": "Default",
         "Symbol": "3f4159671d749305",
         "Unique ID": "pdu_C24",
-        "Name": "22u 16V X7R",
-        "Value": "22u 16V X7R",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
         "Group ID": "",
         "Channel ID": "$1I51",
         "Reuse Block": "",
         "DeviceName": "22u 16V X7R",
-        "FootprintName": "C_1210_3225Metric"
+        "FootprintName": "C_2220_5750Metric"
       },
       "altLibs": {
         "devices": [],
@@ -2983,17 +2983,17 @@
         "Convert to PCB": "yes",
         "Designator": "C25",
         "Device": "0d04c7b7dbac1d57",
-        "Footprint": "a6ca87431ab01d2e",
+        "Footprint": "b46b636fb8dfe57c",
         "PCB Layer": "Default",
         "Symbol": "993569ea588fffdc",
         "Unique ID": "pdu_C25",
-        "Name": "22u 16V X7R",
-        "Value": "22u 16V X7R",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
         "Group ID": "",
         "Channel ID": "$1I52",
         "Reuse Block": "",
         "DeviceName": "22u 16V X7R",
-        "FootprintName": "C_1210_3225Metric"
+        "FootprintName": "C_2220_5750Metric"
       },
       "altLibs": {
         "devices": [],
@@ -3032,8 +3032,8 @@
         "PCB Layer": "Default",
         "Symbol": "efb483875468d867",
         "Unique ID": "pdu_C26",
-        "Name": "3.3n 25V C0G",
-        "Value": "3.3n 25V C0G",
+        "Name": "6.8n 25V C0G",
+        "Value": "6.8n 25V C0G",
         "Group ID": "",
         "Channel ID": "$1I53",
         "Reuse Block": "",
@@ -3184,6 +3184,1231 @@
           "name": "1",
           "number": "1",
           "net": "FB3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C17": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C17",
+        "Device": "d1fe468aaf7c1889",
+        "Footprint": "b46b636fb8dfe57c",
+        "PCB Layer": "Default",
+        "Symbol": "7915e1240674cd4d",
+        "Unique ID": "pdu_C17",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
+        "Manufacturer Part": "CGA9N3X7R1C476M230KB",
+        "Group ID": "",
+        "Channel ID": "$1I57",
+        "Reuse Block": "",
+        "DeviceName": "47u 16V X7R",
+        "FootprintName": "C_2220_5750Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C18": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C18",
+        "Device": "ad67917457a92d52",
+        "Footprint": "b46b636fb8dfe57c",
+        "PCB Layer": "Default",
+        "Symbol": "eb1eec6c8de00f44",
+        "Unique ID": "pdu_C18",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
+        "Manufacturer Part": "CGA9N3X7R1C476M230KB",
+        "Group ID": "",
+        "Channel ID": "$1I58",
+        "Reuse Block": "",
+        "DeviceName": "47u 16V X7R",
+        "FootprintName": "C_2220_5750Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C27": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C27",
+        "Device": "eeb8469d0852612b",
+        "Footprint": "b46b636fb8dfe57c",
+        "PCB Layer": "Default",
+        "Symbol": "d9a0260d98d7532e",
+        "Unique ID": "pdu_C27",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
+        "Manufacturer Part": "CGA9N3X7R1C476M230KB",
+        "Group ID": "",
+        "Channel ID": "$1I59",
+        "Reuse Block": "",
+        "DeviceName": "47u 16V X7R",
+        "FootprintName": "C_2220_5750Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C28": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C28",
+        "Device": "a479019a03adbdef",
+        "Footprint": "b46b636fb8dfe57c",
+        "PCB Layer": "Default",
+        "Symbol": "5206f767df5f9218",
+        "Unique ID": "pdu_C28",
+        "Name": "47u 16V X7R",
+        "Value": "47u 16V X7R",
+        "Manufacturer Part": "CGA9N3X7R1C476M230KB",
+        "Group ID": "",
+        "Channel ID": "$1I60",
+        "Reuse Block": "",
+        "DeviceName": "47u 16V X7R",
+        "FootprintName": "C_2220_5750Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_U7": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "U7",
+        "Device": "17c26f40f89fb0d6",
+        "Footprint": "0b88d07f61d8f25a",
+        "PCB Layer": "Default",
+        "Symbol": "1b6b21051c692e0a",
+        "Unique ID": "pdu_U7",
+        "Name": "TLV7011DBVR",
+        "Value": "TLV7011DBVR",
+        "Group ID": "",
+        "Channel ID": "$1I61",
+        "Reuse Block": "",
+        "DeviceName": "TLV7011DBVR",
+        "FootprintName": "SOT-23-5"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "OUT",
+          "number": "1",
+          "net": "PD_LOST",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "VEE",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "IN+",
+          "number": "3",
+          "net": "PD_REF",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "IN-",
+          "number": "4",
+          "net": "PD_SENSE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "VCC",
+          "number": "5",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        }
+      }
+    },
+    "pdu_U8": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "U8",
+        "Device": "1b48d0d629b082a2",
+        "Footprint": "1fcf5affda641aaa",
+        "PCB Layer": "Default",
+        "Symbol": "64bd0abc64bfa81a",
+        "Unique ID": "pdu_U8",
+        "Name": "SN74LVC1G123DCUR",
+        "Value": "SN74LVC1G123DCUR",
+        "Group ID": "",
+        "Channel ID": "$1I62",
+        "Reuse Block": "",
+        "DeviceName": "SN74LVC1G123DCUR",
+        "FootprintName": "VSSOP-8_2.3x2mm_P0.5mm"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "A#",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "B",
+          "number": "2",
+          "net": "PD_LOST",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "CLR#",
+          "number": "3",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "GND",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "Q",
+          "number": "5",
+          "net": "BLEED_HOLD",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "Cext",
+          "number": "6",
+          "net": "TIME_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "Rext/Cext",
+          "number": "7",
+          "net": "TIME_RC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "VCC",
+          "number": "8",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        }
+      }
+    },
+    "pdu_U9": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "U9",
+        "Device": "a8fef23619dad770",
+        "Footprint": "0b88d07f61d8f25a",
+        "PCB Layer": "Default",
+        "Symbol": "9221fcd50351251c",
+        "Unique ID": "pdu_U9",
+        "Name": "SN74LVC1G32DBVR",
+        "Value": "SN74LVC1G32DBVR",
+        "Group ID": "",
+        "Channel ID": "$1I63",
+        "Reuse Block": "",
+        "DeviceName": "SN74LVC1G32DBVR",
+        "FootprintName": "SOT-23-5"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "A",
+          "number": "1",
+          "net": "PD_LOST",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "B",
+          "number": "2",
+          "net": "BLEED_HOLD",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "GND",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "Y",
+          "number": "4",
+          "net": "BLEED_CTL",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "VCC",
+          "number": "5",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        }
+      }
+    },
+    "pdu_Q4": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "Q4",
+        "Device": "1bb39798337ba746",
+        "Footprint": "e58c6df508ca7e64",
+        "PCB Layer": "Default",
+        "Symbol": "be1e7f2714c5c4ea",
+        "Unique ID": "pdu_Q4",
+        "Name": "AO3400A",
+        "Value": "AO3400A",
+        "Group ID": "",
+        "Channel ID": "$1I64",
+        "Reuse Block": "",
+        "DeviceName": "AO3400A",
+        "FootprintName": "SOT-23"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "G",
+          "number": "1",
+          "net": "BLEED_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "S",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "D",
+          "number": "3",
+          "net": "BLEED_D",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        }
+      }
+    },
+    "pdu_Q5": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "Q5",
+        "Device": "6c7ae0d9eab5cd15",
+        "Footprint": "e58c6df508ca7e64",
+        "PCB Layer": "Default",
+        "Symbol": "9615e1f266a4f948",
+        "Unique ID": "pdu_Q5",
+        "Name": "2N7002K",
+        "Value": "2N7002K",
+        "Group ID": "",
+        "Channel ID": "$1I65",
+        "Reuse Block": "",
+        "DeviceName": "2N7002K",
+        "FootprintName": "SOT-23"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "G",
+          "number": "1",
+          "net": "INHIBIT_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "S",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "D",
+          "number": "3",
+          "net": "EF_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        }
+      }
+    },
+    "pdu_R50": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R50",
+        "Device": "6b0fc0a2263d255f",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "e31f44914126303b",
+        "Unique ID": "pdu_R50",
+        "Name": "1M 1%",
+        "Value": "1M 1%",
+        "Group ID": "",
+        "Channel ID": "$1I66",
+        "Reuse Block": "",
+        "DeviceName": "1M 1%",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "PD_OK",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "PD_SENSE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R51": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R51",
+        "Device": "78e5b7e0db46bf7b",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "2fcbcedf3a498f02",
+        "Unique ID": "pdu_R51",
+        "Name": "100k 1%",
+        "Value": "100k 1%",
+        "Group ID": "",
+        "Channel ID": "$1I67",
+        "Reuse Block": "",
+        "DeviceName": "100k 1%",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "PD_SENSE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R52": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R52",
+        "Device": "1f9e4648b292302e",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "42bc26ee0d2e36fa",
+        "Unique ID": "pdu_R52",
+        "Name": "82k 1%",
+        "Value": "82k 1%",
+        "Group ID": "",
+        "Channel ID": "$1I68",
+        "Reuse Block": "",
+        "DeviceName": "82k 1%",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "PD_REF",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R53": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R53",
+        "Device": "b359bdc7236a7cf0",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "84511a8ae5ede448",
+        "Unique ID": "pdu_R53",
+        "Name": "10k 1%",
+        "Value": "10k 1%",
+        "Group ID": "",
+        "Channel ID": "$1I69",
+        "Reuse Block": "",
+        "DeviceName": "10k 1%",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "PD_REF",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R54": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R54",
+        "Device": "fdb0d609cf77c444",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "b992f2acae4a1cf6",
+        "Unique ID": "pdu_R54",
+        "Name": "178k 1%",
+        "Value": "178k 1%",
+        "Group ID": "",
+        "Channel ID": "$1I70",
+        "Reuse Block": "",
+        "DeviceName": "178k 1%",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "TIME_RC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R55": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R55",
+        "Device": "1e75d044ec291914",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "e02659880f1d8a20",
+        "Unique ID": "pdu_R55",
+        "Name": "100R",
+        "Value": "100R",
+        "Group ID": "",
+        "Channel ID": "$1I71",
+        "Reuse Block": "",
+        "DeviceName": "100R",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "BLEED_CTL",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "BLEED_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R56": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R56",
+        "Device": "69b5066a34e03811",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "e5b751d1c6e3e45e",
+        "Unique ID": "pdu_R56",
+        "Name": "100k",
+        "Value": "100k",
+        "Group ID": "",
+        "Channel ID": "$1I72",
+        "Reuse Block": "",
+        "DeviceName": "100k",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "BLEED_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R57": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R57",
+        "Device": "d41c7cb7cfc2e114",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "69e4746f11598294",
+        "Unique ID": "pdu_R57",
+        "Name": "1k",
+        "Value": "1k",
+        "Group ID": "",
+        "Channel ID": "$1I73",
+        "Reuse Block": "",
+        "DeviceName": "1k",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "BLEED_CTL",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "INHIBIT_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R58": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R58",
+        "Device": "39e4e4aee0fcc7e8",
+        "Footprint": "50363b760619d1fc",
+        "PCB Layer": "Default",
+        "Symbol": "c42dccf7e20c760a",
+        "Unique ID": "pdu_R58",
+        "Name": "100k",
+        "Value": "100k",
+        "Group ID": "",
+        "Channel ID": "$1I74",
+        "Reuse Block": "",
+        "DeviceName": "100k",
+        "FootprintName": "R_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "INHIBIT_GATE",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_R59": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R59",
+        "Device": "06cdf723852521c1",
+        "Footprint": "5a9d157b7097f4d4",
+        "PCB Layer": "Default",
+        "Symbol": "3a6bd903d0d93679",
+        "Unique ID": "pdu_R59",
+        "Name": "470R 1W",
+        "Value": "470R 1W",
+        "Manufacturer Part": "RC2512FK-07470RL",
+        "Group ID": "",
+        "Channel ID": "$1I75",
+        "Reuse Block": "",
+        "DeviceName": "470R 1W",
+        "FootprintName": "R_2512_6332Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "BLEED_D",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C50": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C50",
+        "Device": "56743ae420e6154e",
+        "Footprint": "487a5c0554ac0b91",
+        "PCB Layer": "Default",
+        "Symbol": "e9d92e225f257305",
+        "Unique ID": "pdu_C50",
+        "Name": "100n 25V X7R",
+        "Value": "100n 25V X7R",
+        "Group ID": "",
+        "Channel ID": "$1I76",
+        "Reuse Block": "",
+        "DeviceName": "100n 25V X7R",
+        "FootprintName": "C_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C51": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C51",
+        "Device": "1ea5e75fe74a0875",
+        "Footprint": "487a5c0554ac0b91",
+        "PCB Layer": "Default",
+        "Symbol": "10d905f8885388ef",
+        "Unique ID": "pdu_C51",
+        "Name": "100n 25V X7R",
+        "Value": "100n 25V X7R",
+        "Group ID": "",
+        "Channel ID": "$1I77",
+        "Reuse Block": "",
+        "DeviceName": "100n 25V X7R",
+        "FootprintName": "C_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C52": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C52",
+        "Device": "6e2f891557e97e0b",
+        "Footprint": "487a5c0554ac0b91",
+        "PCB Layer": "Default",
+        "Symbol": "ba8c015ee95fc6ae",
+        "Unique ID": "pdu_C52",
+        "Name": "100n 25V X7R",
+        "Value": "100n 25V X7R",
+        "Group ID": "",
+        "Channel ID": "$1I78",
+        "Reuse Block": "",
+        "DeviceName": "100n 25V X7R",
+        "FootprintName": "C_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C53": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C53",
+        "Device": "cad28b1ec0542b58",
+        "Footprint": "4eded0325a12d13f",
+        "PCB Layer": "Default",
+        "Symbol": "785b912da539c740",
+        "Unique ID": "pdu_C53",
+        "Name": "100n 25V C0G",
+        "Value": "100n 25V C0G",
+        "Group ID": "",
+        "Channel ID": "$1I79",
+        "Reuse Block": "",
+        "DeviceName": "100n 25V C0G",
+        "FootprintName": "C_1206_3216Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "TIME_RC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "TIME_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "pdu_C54": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C54",
+        "Device": "040b50c37354912c",
+        "Footprint": "487a5c0554ac0b91",
+        "PCB Layer": "Default",
+        "Symbol": "95d7ba51c44c21e6",
+        "Unique ID": "pdu_C54",
+        "Name": "1n 25V C0G",
+        "Value": "1n 25V C0G",
+        "Group ID": "",
+        "Channel ID": "$1I80",
+        "Reuse Block": "",
+        "DeviceName": "1n 25V C0G",
+        "FootprintName": "C_0603_1608Metric"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "INHIBIT_GATE",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -3431,6 +4656,66 @@
       },
       "SS3V3": {
         "net": "SS3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_REF": {
+        "net": "PD_REF",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_SENSE": {
+        "net": "PD_SENSE",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_LOST": {
+        "net": "PD_LOST",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BLEED_HOLD": {
+        "net": "BLEED_HOLD",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TIME_C": {
+        "net": "TIME_C",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TIME_RC": {
+        "net": "TIME_RC",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BLEED_CTL": {
+        "net": "BLEED_CTL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BLEED_GATE": {
+        "net": "BLEED_GATE",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BLEED_D": {
+        "net": "BLEED_D",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "INHIBIT_GATE": {
+        "net": "INHIBIT_GATE",
         "ruleMap": {
           "TrackPhysics": ""
         }

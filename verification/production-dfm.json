@@ -10,25 +10,25 @@
       ".gbl"
     ],
     "viaDrills": {
-      "ipcVias": 147,
-      "verifiedVias": 147,
-      "spacingHoles": 147,
+      "ipcVias": 197,
+      "verifiedVias": 197,
+      "spacingHoles": 197,
       "excludedConflictingHits": 0,
       "minRequiredGapMm": 0.2,
       "ipcMatchToleranceMm": 0.003,
-      "uniqueRoundDrills": 160,
-      "viaSubsetHoles": 147
+      "uniqueRoundDrills": 210,
+      "viaSubsetHoles": 197
     },
-    "testPoints": 334,
-    "verifiedViaInPadProbes": 18,
+    "testPoints": 446,
+    "verifiedViaInPadProbes": 12,
     "ipcMechanicalHoles": 0,
-    "drillShapes": 311,
-    "testedNets": 34,
-    "copperIslands": 378
+    "drillShapes": 411,
+    "testedNets": 44,
+    "copperIslands": 478
   },
   "inputsSha256": {
-    "verification/cam-inputs/gerber.zip": "cb6983237336dc540da847d6a603d0201f7d7d2c38e921a2dffc50baf6920a69",
-    "verification/cam-inputs/board.356": "b5c057b761e4f09b0eb3a7a41b4d0b1c6118bdface8e363070fcee36e52bd8de"
+    "verification/cam-inputs/gerber.zip": "c34127274b69c79125551881a825fdaa891c0bf694c5bfd27a8487faf376cfd7",
+    "verification/cam-inputs/board.356": "6b6e3e40b2a1538bee43f7146ea4b1ba272965aa92688b523e25cf0b62e5cbea"
   },
   "parserNotes": [
     "<unknown>:19 \"G90\": G90 header statement found after end of header",

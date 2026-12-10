@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "checks": {
+    "revA220msDownshiftBaseline": true,
+    "revB45msNominalDownshift": true,
+    "revBShortGapHold": true,
+    "revBHoldPGKeepsOutputs": true,
+    "revBColdStartSequence": true,
+    "revBEFuseOverloadStillTrips": true,
+    "revBJointSteps": true,
+    "revBCapacitanceGuardBand": true,
+    "revBNineVoltOverloadStillDetected": true,
+    "revBHotDeratingUnderThermalTarget": true
+  },
+  "nominalDownshiftOutage_ms": {
+    "revA": [
+      218.908,
+      220.528
+    ],
+    "revB": [
+      40.398,
+      43.688
+    ]
+  },
+  "nativeA": {
+    "documentUuid": "9839221e0e4b2664",
+    "pcbSourceRenormalizedBeforeAcquisition": true,
+    "nativePinComparison": {
+      "status": "passed",
+      "schematicRefs": 56,
+      "pcbRefs": 56,
+      "schematicPins": 180,
+      "pcbPins": 180,
+      "errors": [],
+      "differences": []
+    },
+    "ercCount": 0,
+    "drcCount": 0,
+    "sha256": {
+      "board.356": "7835abbe7139994636d133b01a9782c0ec1899ee17d73b6d074351d18282b587",
+      "board.zip": "32524a2df5fef9c2a9f0e364263a6cb4ac91f7d7ca69366ec9641711f45380a6",
+      "pcb-netlist.json": "ed4a2e9844aca641107c1a7e4b6eece819d0611a59652960035a58dc41c0b4ab",
+      "pcb.json": "115684ed50cfc9d16efa4ed2eda2ffba2e6bc8fe827b61c0f82d6138dbfceaef",
+      "schematic-netlist.json": "5233aef14073ca0aca2c18bf4c97b8e5be043391f156f784d3c0bbf6ebf00ab6"
+    }
+  },
+  "nativeB": {
+    "documentUuid": "9839221e0e4b2664",
+    "pcbSourceRenormalizedBeforeAcquisition": true,
+    "nativePinComparison": {
+      "status": "passed",
+      "schematicRefs": 80,
+      "pcbRefs": 80,
+      "schematicPins": 242,
+      "pcbPins": 242,
+      "errors": [],
+      "differences": []
+    },
+    "ercCount": 0,
+    "drcCount": 0,
+    "sha256": {
+      "board.356": "6b6e3e40b2a1538bee43f7146ea4b1ba272965aa92688b523e25cf0b62e5cbea",
+      "board.zip": "c34127274b69c79125551881a825fdaa891c0bf694c5bfd27a8487faf376cfd7",
+      "pcb-netlist.json": "4e1d3f8a519117e269e6aa6e6fc35e1eded7afbad15744e87ce19af648af895a",
+      "pcb.json": "935d3fccfad9f0923718d7e8dc61dec862afa7c07cd1d7b556185c1fec00862e",
+      "schematic-netlist.json": "142511b21a8a685db7f1c3c710529ee0c0ad11e5cf0cc3aa3aa22948e3c2de20"
+    }
+  },
+  "resultsSha256": {
+    "sequence.json": "118565b4fe3c6a290d47e5f82466143daf2f32989b9a036bc164e8aa83ed032d",
+    "transient.json": "459d5ef34f756546e6cf13ba6b290f059ae2e64a70ccde9cf7ae110bc01efe9a",
+    "thermal.json": "c204191e002470835ff3b5551730d3aa683f4c6d8d0854aab999fcf27c903b29"
+  },
+  "modelNotes": [
+    "A/B netlists, copper resistance and connectivity are tied to each CLI capture.",
+    "The CH224A PD waveform, hold time coefficient, reference errors and switching control loop are modeled.",
+    "Rev B thermal targets are assumed board-level thermal resistances, pending measurement.",
+    "The 5% acceptance band is measured at J3. The raw PD terminal is unloaded."
+  ]
+}
