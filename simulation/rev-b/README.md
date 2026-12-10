@@ -60,4 +60,4 @@ Rev B 通过嘉立创 EDA 专业版原生 ERC、DRC 与网表逐脚比对。生�
 
 电阻由 Gerber 实铜、IPC、钻孔和原生层叠联合提取，包含过孔和地回流。电热模型假定降压芯片标称自热阻 35 K/W、高温 45 K/W。器件开关损耗、热阻、MLCC 偏压特性和 PD 波形通过首板校准。[铜阻矩阵](copper.json) · [热预算](thermal.json) · [十项回归](comparison.json) · [原生采集](native/acquisition.json)
 
-可用配套 skill 的 `regressions/dual-buck/rev-b.py` 从两个原生工程重新执行。[jlc-pcb-cli 543a9c3](https://github.com/HexNocturne/jlc-pcb-cli/commit/543a9c334fa5a8c4a696bd7f22aa989d61f09633)
+整组 skill 回归共 20 组，包含从随库夹具冷打开后重新计算的 Rev B 对比。可用配套 skill 的 `regressions/dual-buck/rev-b.py` 从两个原生工程重新执行。[jlc-pcb-cli 7579f4a](https://github.com/HexNocturne/jlc-pcb-cli/commit/7579f4a18e1aa91f98ab1fd5d7fd447a3baadb5c)
