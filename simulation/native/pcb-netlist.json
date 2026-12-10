@@ -1,0 +1,2724 @@
+{
+  "version": "2.0.0",
+  "projectId": "450b7bf6c169f2971f4d19467a8be2ec95cfb9bbd64aa609e7c732686136b2e2",
+  "components": {
+    "pdu_R22": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R22",
+        "Value": "32k 0.1%",
+        "Name": "32k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R22",
+        "Channel ID": "$1I56",
+        "DeviceName": "32k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "0dee9adeafd0f643",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "FB3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R21": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R21",
+        "Value": "100k 0.1%",
+        "Name": "100k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R21",
+        "Channel ID": "$1I55",
+        "DeviceName": "100k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "57986e36cf29fd64",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "FB3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_L2": {
+      "props": {
+        "Footprint": "77583fa63a9895fe",
+        "Designator": "L2",
+        "Value": "XAL5030-222MEC 2.2uH",
+        "Name": "XAL5030-222MEC 2.2uH",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_L2",
+        "Channel ID": "$1I54",
+        "DeviceName": "XAL5030-222MEC 2.2uH",
+        "FootprintName": "L_Coilcraft_XAL5030-XXX",
+        "Device": "65304fafe74a7340",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SW3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C26": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C26",
+        "Value": "3.3n 25V C0G",
+        "Name": "3.3n 25V C0G",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C26",
+        "Channel ID": "$1I53",
+        "DeviceName": "3.3n 25V C0G",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "bb03c136e73188e1",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SS3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C25": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C25",
+        "Value": "22u 16V X7R",
+        "Name": "22u 16V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C25",
+        "Channel ID": "$1I52",
+        "DeviceName": "22u 16V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "0d04c7b7dbac1d57",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C24": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C24",
+        "Value": "22u 16V X7R",
+        "Name": "22u 16V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C24",
+        "Channel ID": "$1I51",
+        "DeviceName": "22u 16V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "202a97e8429bfa28",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C23": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C23",
+        "Value": "100n 50V X7R",
+        "Name": "100n 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C23",
+        "Channel ID": "$1I50",
+        "DeviceName": "100n 50V X7R",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "856c0687b7aa18f5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C22": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C22",
+        "Value": "10u 35V X7R",
+        "Name": "10u 35V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C22",
+        "Channel ID": "$1I49",
+        "DeviceName": "10u 35V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "49dc7bf9a93f339c",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C21": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C21",
+        "Value": "100n 50V X7R",
+        "Name": "100n 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C21",
+        "Channel ID": "$1I48",
+        "DeviceName": "100n 50V X7R",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "cbf702d21c0f5b1f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U3": {
+      "props": {
+        "Footprint": "d38bc54bcd5dbaeb",
+        "Designator": "U3",
+        "Value": "TPS62130ARGTR",
+        "Name": "TPS62130ARGTR",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U3",
+        "Channel ID": "$1I47",
+        "DeviceName": "TPS62130ARGTR",
+        "FootprintName": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+        "Device": "0ce5f8f1e5efffc6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SW3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SW3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SW3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "FB3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "SS3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "EN3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R12": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R12",
+        "Value": "20k 0.1%",
+        "Name": "20k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R12",
+        "Channel ID": "$1I46",
+        "DeviceName": "20k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "733f5131412ccb03",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "FB5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R11": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R11",
+        "Value": "105k 0.1%",
+        "Name": "105k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R11",
+        "Channel ID": "$1I45",
+        "DeviceName": "105k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "99578daf0293433d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "FB5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_L1": {
+      "props": {
+        "Footprint": "77583fa63a9895fe",
+        "Designator": "L1",
+        "Value": "XAL5030-222MEC 2.2uH",
+        "Name": "XAL5030-222MEC 2.2uH",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_L1",
+        "Channel ID": "$1I44",
+        "DeviceName": "XAL5030-222MEC 2.2uH",
+        "FootprintName": "L_Coilcraft_XAL5030-XXX",
+        "Device": "ffb964df88b8c8da",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SW5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C16": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C16",
+        "Value": "3.3n 25V C0G",
+        "Name": "3.3n 25V C0G",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C16",
+        "Channel ID": "$1I43",
+        "DeviceName": "3.3n 25V C0G",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "bd67568f493776af",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SS5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C15": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C15",
+        "Value": "22u 16V X7R",
+        "Name": "22u 16V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C15",
+        "Channel ID": "$1I42",
+        "DeviceName": "22u 16V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "b131182df32e2836",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C14": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C14",
+        "Value": "22u 16V X7R",
+        "Name": "22u 16V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C14",
+        "Channel ID": "$1I41",
+        "DeviceName": "22u 16V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "a1b0306df1f581cf",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C13": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C13",
+        "Value": "100n 50V X7R",
+        "Name": "100n 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C13",
+        "Channel ID": "$1I40",
+        "DeviceName": "100n 50V X7R",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "a19dea1001c7fde9",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C12": {
+      "props": {
+        "Footprint": "a6ca87431ab01d2e",
+        "Designator": "C12",
+        "Value": "10u 35V X7R",
+        "Name": "10u 35V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C12",
+        "Channel ID": "$1I39",
+        "DeviceName": "10u 35V X7R",
+        "FootprintName": "C_1210_3225Metric",
+        "Device": "b6718fd4ace8f400",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C11": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C11",
+        "Value": "100n 50V X7R",
+        "Name": "100n 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C11",
+        "Channel ID": "$1I38",
+        "DeviceName": "100n 50V X7R",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "e21204e551bdb6e3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U2": {
+      "props": {
+        "Footprint": "d38bc54bcd5dbaeb",
+        "Designator": "U2",
+        "Value": "TPS62130ARGTR",
+        "Name": "TPS62130ARGTR",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U2",
+        "Channel ID": "$1I37",
+        "DeviceName": "TPS62130ARGTR",
+        "FootprintName": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+        "Device": "336814c28409e343",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SW5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SW5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SW5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "EN3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "FB5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "SS5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "EN5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C30": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C30",
+        "Value": "3.3n 25V C0G",
+        "Name": "3.3n 25V C0G",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C30",
+        "Channel ID": "$1I36",
+        "DeviceName": "3.3n 25V C0G",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "0cee9c872134833f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "DVDT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R37": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R37",
+        "Value": "100k 1%",
+        "Name": "100k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R37",
+        "Channel ID": "$1I35",
+        "DeviceName": "100k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "a217aea2f6f23c23",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "EN5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R36": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R36",
+        "Value": "1.13k 1%",
+        "Name": "1.13k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R36",
+        "Channel ID": "$1I34",
+        "DeviceName": "1.13k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "57bc513e6244c5ba",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ILM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R35": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R35",
+        "Value": "10k 1%",
+        "Name": "10k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R35",
+        "Channel ID": "$1I33",
+        "DeviceName": "10k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "f52216a8c973f44a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PGTH",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R34": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R34",
+        "Value": "51k 1%",
+        "Name": "51k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R34",
+        "Channel ID": "$1I32",
+        "DeviceName": "51k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "dc66bfd165ee1b7b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PGTH",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R33": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R33",
+        "Value": "10k 0.1%",
+        "Name": "10k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R33",
+        "Channel ID": "$1I31",
+        "DeviceName": "10k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "7c01ca902eee2251",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OVLO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R32": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R32",
+        "Value": "127k 0.1%",
+        "Name": "127k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R32",
+        "Channel ID": "$1I30",
+        "DeviceName": "127k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "375e7513e50661c0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OVLO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R31": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R31",
+        "Value": "10k 1%",
+        "Name": "10k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R31",
+        "Channel ID": "$1I29",
+        "DeviceName": "10k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "8d0bd251f5af630f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "EF_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R30": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R30",
+        "Value": "51k 1%",
+        "Name": "51k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R30",
+        "Channel ID": "$1I28",
+        "DeviceName": "51k 1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "6f993eb5f2765ea0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PD_OK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "EF_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U4": {
+      "props": {
+        "Footprint": "3d5a40dbe7e4f815",
+        "Designator": "U4",
+        "Value": "TPS259474ARPWR",
+        "Name": "TPS259474ARPWR",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U4",
+        "Channel ID": "$1I27",
+        "DeviceName": "TPS259474ARPWR",
+        "FootprintName": "TPS259474_RPW0010A",
+        "Device": "05b635e1f63d16a0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "EF_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OVLO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "EN5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "PGTH",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "DVDT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "ILM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C42": {
+      "props": {
+        "Footprint": "d19a820b8f52996a",
+        "Designator": "C42",
+        "Value": "2.2u 16V X7R",
+        "Name": "2.2u 16V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C42",
+        "Channel ID": "$1I26",
+        "DeviceName": "2.2u 16V X7R",
+        "FootprintName": "C_0805_2012Metric",
+        "Device": "0455c64e5cd0e4a6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C41": {
+      "props": {
+        "Footprint": "d19a820b8f52996a",
+        "Designator": "C41",
+        "Value": "1u 50V X7R",
+        "Name": "1u 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C41",
+        "Channel ID": "$1I25",
+        "DeviceName": "1u 50V X7R",
+        "FootprintName": "C_0805_2012Metric",
+        "Device": "1a352340d0a35353",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U6": {
+      "props": {
+        "Footprint": "e58c6df508ca7e64",
+        "Designator": "U6",
+        "Value": "MCP1799T-3302H/TT",
+        "Name": "MCP1799T-3302H/TT",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U6",
+        "Channel ID": "$1I24",
+        "DeviceName": "MCP1799T-3302H/TT",
+        "FootprintName": "SOT-23",
+        "Device": "34d424c93935f752",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R43": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R43",
+        "Value": "4.7k",
+        "Name": "4.7k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R43",
+        "Channel ID": "$1I23",
+        "DeviceName": "4.7k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "6c73cf31c5420bac",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SCL_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R41": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R41",
+        "Value": "4.7k",
+        "Name": "4.7k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R41",
+        "Channel ID": "$1I22",
+        "DeviceName": "4.7k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "6d2ff59d2a19dd3e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "MCU_SCL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_Q3": {
+      "props": {
+        "Footprint": "e58c6df508ca7e64",
+        "Designator": "Q3",
+        "Value": "BSS138",
+        "Name": "BSS138",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_Q3",
+        "Channel ID": "$1I21",
+        "DeviceName": "BSS138",
+        "FootprintName": "SOT-23",
+        "Device": "d2d185808af19baf",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "MCU_SCL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "PD_SCL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R42": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R42",
+        "Value": "4.7k",
+        "Name": "4.7k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R42",
+        "Channel ID": "$1I20",
+        "DeviceName": "4.7k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "d827471996ef77f2",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SDA_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R40": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R40",
+        "Value": "4.7k",
+        "Name": "4.7k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R40",
+        "Channel ID": "$1I19",
+        "DeviceName": "4.7k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "98ffac09da1fb767",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "MCU_SDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_Q2": {
+      "props": {
+        "Footprint": "e58c6df508ca7e64",
+        "Designator": "Q2",
+        "Value": "BSS138",
+        "Name": "BSS138",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_Q2",
+        "Channel ID": "$1I18",
+        "DeviceName": "BSS138",
+        "FootprintName": "SOT-23",
+        "Device": "d4824ba5109e1f32",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "MCU_SDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "PD_SDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_TP1": {
+      "props": {
+        "Footprint": "665d5d2194dc4c78",
+        "Designator": "TP1",
+        "Value": "UPDI",
+        "Name": "UPDI",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_TP1",
+        "Channel ID": "$1I17",
+        "DeviceName": "UPDI",
+        "FootprintName": "TestPoint_Pad_D1.5mm",
+        "Device": "5b27bee8cea227b5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "UPDI",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C40": {
+      "props": {
+        "Footprint": "487a5c0554ac0b91",
+        "Designator": "C40",
+        "Value": "100n 25V X7R",
+        "Name": "100n 25V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C40",
+        "Channel ID": "$1I16",
+        "DeviceName": "100n 25V X7R",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "b9ba6edcda9c6242",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U5": {
+      "props": {
+        "Footprint": "54b18c78d4db13db",
+        "Designator": "U5",
+        "Value": "ATTINY402-SSN",
+        "Name": "ATTINY402-SSN",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U5",
+        "Channel ID": "$1I15",
+        "DeviceName": "ATTINY402-SSN",
+        "FootprintName": "SOIC-8_3.9x4.9mm_P1.27mm",
+        "Device": "454e21514da7f9c5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "AUX3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "MCU_SDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "MCU_SCL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SDA_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "SCL_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "UPDI",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_J3": {
+      "props": {
+        "Footprint": "fcc6c9d363662542",
+        "Designator": "J3",
+        "Value": "MKDS 1,5/4-5,08",
+        "Name": "MKDS 1,5/4-5,08",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_J3",
+        "Channel ID": "$1I14",
+        "DeviceName": "MKDS 1,5/4-5,08",
+        "FootprintName": "TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+        "Device": "ec8182e54ecab7f4",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VPD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "VOUT3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_J2": {
+      "props": {
+        "Footprint": "bfacd455465a13d0",
+        "Designator": "J2",
+        "Value": "I2C 3V3 open-drain",
+        "Name": "I2C 3V3 open-drain",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_J2",
+        "Channel ID": "$1I13",
+        "DeviceName": "I2C 3V3 open-drain",
+        "FootprintName": "PinHeader_1x03_P2.54mm_Vertical",
+        "Device": "97562d323ccd6ca2",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SCL_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SDA_EXT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R7": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R7",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R7",
+        "Channel ID": "$1I12",
+        "DeviceName": "10k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "7e86b80293f83681",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VOUT5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "EN3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R6": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R6",
+        "Value": "33k",
+        "Name": "33k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R6",
+        "Channel ID": "$1I11",
+        "DeviceName": "33k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "c861b08ab7f20d3a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "EN5",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R5": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R5",
+        "Value": "100k",
+        "Name": "100k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R5",
+        "Channel ID": "$1I10",
+        "DeviceName": "100k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "57378b21fab93772",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PG_BASE",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R4": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R4",
+        "Value": "47k",
+        "Name": "47k",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R4",
+        "Channel ID": "$1I9",
+        "DeviceName": "47k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "6017aa0d9e0e24f6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PG_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PG_BASE",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_Q1": {
+      "props": {
+        "Footprint": "e58c6df508ca7e64",
+        "Designator": "Q1",
+        "Value": "MMBT3906LT1G",
+        "Name": "MMBT3906LT1G",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_Q1",
+        "Channel ID": "$1I8",
+        "DeviceName": "MMBT3906LT1G",
+        "FootprintName": "SOT-23",
+        "Device": "58415515bf0718e8",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PG_BASE",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "PD_OK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R3": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R3",
+        "Value": "32k 0.1%",
+        "Name": "32k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R3",
+        "Channel ID": "$1I7",
+        "DeviceName": "32k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "307ce55f6566314b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SET12",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R2": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R2",
+        "Value": "17.2k 0.1%",
+        "Name": "17.2k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R2",
+        "Channel ID": "$1I6",
+        "DeviceName": "17.2k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "9c95b52765f771b8",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SET12",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SET9",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_R1": {
+      "props": {
+        "Footprint": "50363b760619d1fc",
+        "Designator": "R1",
+        "Value": "6.8k 0.1%",
+        "Name": "6.8k 0.1%",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_R1",
+        "Channel ID": "$1I5",
+        "DeviceName": "6.8k 0.1%",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "0a457bd1833950ae",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SET9",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "CFG1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_SW1": {
+      "props": {
+        "Footprint": "21baa419658ffdec",
+        "Designator": "SW1",
+        "Value": "76SC02T",
+        "Name": "76SC02T",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_SW1",
+        "Channel ID": "$1I4",
+        "DeviceName": "76SC02T",
+        "FootprintName": "Grayhill_76SC02T",
+        "Device": "1f0d416f84891d44",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SET9",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SET12",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_C1": {
+      "props": {
+        "Footprint": "d19a820b8f52996a",
+        "Designator": "C1",
+        "Value": "1u 50V X7R",
+        "Name": "1u 50V X7R",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_C1",
+        "Channel ID": "$1I3",
+        "DeviceName": "1u 50V X7R",
+        "FootprintName": "C_0805_2012Metric",
+        "Device": "6d7bcf0b441b1829",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_U1": {
+      "props": {
+        "Footprint": "b5eb3c35272bfc23",
+        "Designator": "U1",
+        "Value": "CH224A",
+        "Name": "CH224A",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_U1",
+        "Channel ID": "$1I2",
+        "DeviceName": "CH224A",
+        "FootprintName": "CH224A_ESSOP10",
+        "Device": "8b8deca6b7bff99b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "0": {
+          "name": "",
+          "number": "0",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PD_SCL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "PD_SDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "CFG1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "PG_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "pdu_J1": {
+      "props": {
+        "Footprint": "5a7e3ea90e6f519a",
+        "Designator": "J1",
+        "Value": "USB4125-GF-A",
+        "Name": "USB4125-GF-A",
+        "Add into BOM": "yes",
+        "Unique ID": "pdu_J1",
+        "Channel ID": "$1I1",
+        "DeviceName": "USB4125-GF-A",
+        "FootprintName": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+        "Device": "ed76e15a546f45e3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "SH": {
+          "name": "",
+          "number": "SH",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B12": {
+          "name": "",
+          "number": "B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B9": {
+          "name": "",
+          "number": "B9",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B5": {
+          "name": "",
+          "number": "B5",
+          "net": "CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A12": {
+          "name": "",
+          "number": "A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A9": {
+          "name": "",
+          "number": "A9",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A5": {
+          "name": "",
+          "number": "A5",
+          "net": "CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "trackWidth": {
+        "name": "trackWidth",
+        "isDefault": true,
+        "unit": "mm",
+        "strokeValue": {
+          "1": {
+            "default": 0.254,
+            "min": 0.127,
+            "max": 2.54
+          }
+        }
+      }
+    },
+    "netRule": {
+      "SS3V3": {
+        "net": "SS3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "FB3V3": {
+        "net": "FB3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SW3V3": {
+        "net": "SW3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SS5": {
+        "net": "SS5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "FB5": {
+        "net": "FB5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SW5": {
+        "net": "SW5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ILM": {
+        "net": "ILM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OVLO": {
+        "net": "OVLO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "DVDT": {
+        "net": "DVDT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PGTH": {
+        "net": "PGTH",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "EF_EN": {
+        "net": "EF_EN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UPDI": {
+        "net": "UPDI",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MCU_SCL": {
+        "net": "MCU_SCL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MCU_SDA": {
+        "net": "MCU_SDA",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "AUX3V3": {
+        "net": "AUX3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VOUT3V3": {
+        "net": "VOUT3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VPD": {
+        "net": "VPD",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SDA_EXT": {
+        "net": "SDA_EXT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SCL_EXT": {
+        "net": "SCL_EXT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "EN3V3": {
+        "net": "EN3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VOUT5": {
+        "net": "VOUT5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "EN5": {
+        "net": "EN5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_OK": {
+        "net": "PD_OK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PG_BASE": {
+        "net": "PG_BASE",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SET12": {
+        "net": "SET12",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SET9": {
+        "net": "SET9",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_SDA": {
+        "net": "PD_SDA",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CFG1": {
+        "net": "CFG1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PD_SCL": {
+        "net": "PD_SCL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PG_N": {
+        "net": "PG_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC2": {
+        "net": "CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VBUS": {
+        "net": "VBUS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC1": {
+        "net": "CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPair": {},
+  "differentialPairGroups": {}
+}

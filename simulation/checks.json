@@ -1,0 +1,32 @@
+{
+  "regressionStatus": "passed",
+  "nativeNetlistSha256": "5233aef14073ca0aca2c18bf4c97b8e5be043391f156f784d3c0bbf6ebf00ab6",
+  "nativeDocumentUuid": "9839221e0e4b2664",
+  "inputDigests": {
+    "board.356": "7835abbe7139994636d133b01a9782c0ec1899ee17d73b6d074351d18282b587",
+    "board.zip": "32524a2df5fef9c2a9f0e364263a6cb4ac91f7d7ca69366ec9641711f45380a6",
+    "pcb-netlist.json": "ed4a2e9844aca641107c1a7e4b6eece819d0611a59652960035a58dc41c0b4ab",
+    "pcb.json": "115684ed50cfc9d16efa4ed2eda2ffba2e6bc8fe827b61c0f82d6138dbfceaef",
+    "schematic-netlist.json": "5233aef14073ca0aca2c18bf4c97b8e5be043391f156f784d3c0bbf6ebf00ab6"
+  },
+  "nativePinComparison": {
+    "status": "passed",
+    "schematicRefs": 56,
+    "pcbRefs": 56,
+    "schematicPins": 180,
+    "pcbPins": 180,
+    "errors": [],
+    "differences": []
+  },
+  "layoutReportSha256": "974ca30ae303006c0bf0186170ddf99c4f49b8a7f8f6c47b264be4cd976093f7",
+  "copperReportSha256": "d6511e2c434ca070ce6a3547fc279eb89ac3cda133ab0281d986d31575d42b9f",
+  "budgetReportSha256": "16de1f40bf92d11bd7736991dddeedad79403bc1ab86ef993e2a1bbe2f4f5aa7",
+  "sequenceReportSha256": "5bb3061794ac16838ca79602bb3eeacc194cb764f900c9b3343a34604ea260cf",
+  "transientReportSha256": "b6994deb740fcf54ff799adda6a4fc4a47709362af1725eb65a329f0492c1866",
+  "dynamicCurrentTarget_A": {
+    "9": 2.589290670873597,
+    "12": 3.0,
+    "15": 3.0
+  },
+  "interpretation": "Regression success includes deliberately failing electrical/thermal screens. Consult the individual results."
+}

@@ -1,0 +1,2105 @@
+{
+  "regressionStatus": "passed",
+  "issues": [
+    {
+      "pdo_V": 9,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "belowSourceLimit",
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "both",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "belowSourceLimit",
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "5V",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "5V",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "3V3",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "3V3",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 9,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "reduced-capacitance",
+      "flags": [
+        "belowSourceLimit",
+        "terminalWithin5Percent",
+        "loadedTerminalWithin3Percent",
+        "noInputUvLO"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "both",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "5V",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "5V",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "3V3",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "3V3",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 12,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "reduced-capacitance",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "both",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "5V",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "5V",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "3V3",
+      "phase": 0.0,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "3V3",
+      "phase": 0.5,
+      "corner": "nominal",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    },
+    {
+      "pdo_V": 15,
+      "step": "both",
+      "phase": 0.0,
+      "corner": "reduced-capacitance",
+      "flags": [
+        "terminalWithin5Percent"
+      ]
+    }
+  ],
+  "model": "fixed-frequency behavioral sampled-control synchronous buck, RK2 aligned at PWM edges",
+  "inputSha256": {
+    "netlist": "5233aef14073ca0aca2c18bf4c97b8e5be043391f156f784d3c0bbf6ebf00ab6",
+    "layout": "974ca30ae303006c0bf0186170ddf99c4f49b8a7f8f6c47b264be4cd976093f7",
+    "copper": "d6511e2c434ca070ce6a3547fc279eb89ac3cda133ab0281d986d31575d42b9f",
+    "limits": "249abd174bef2d3fc095dbd69354ccd77e83b41a24511170e56bd6ff8ecdf362"
+  },
+  "sourceVoltages_V": [
+    9,
+    12,
+    15
+  ],
+  "sourcePdoVoltsAssumedAtCableEntry": true,
+  "fsw_Hz": 2500000.0,
+  "probeBandwidth_Hz": 20000000.0,
+  "loadEdge_s": 5e-06,
+  "railModels": [
+    {
+      "ref": "U2",
+      "volts": 5.0,
+      "inductance": 2.2e-06,
+      "cin": 1.02e-05,
+      "cout": 4.4e-05,
+      "input_path_mm": 4.983423643432951,
+      "switch_path_mm": 1.8112782564807715,
+      "input_resistance": 0.0011209397049896737,
+      "output_resistance": 0.0291944056446939,
+      "switch_resistance": 0.0014869731972251671
+    },
+    {
+      "ref": "U3",
+      "volts": 3.3000000000000003,
+      "inductance": 2.2e-06,
+      "cin": 1.02e-05,
+      "cout": 4.4e-05,
+      "input_path_mm": 4.983423643432965,
+      "switch_path_mm": 1.8088456231530639,
+      "input_resistance": 0.009548360323757572,
+      "output_resistance": 0.009637810072640132,
+      "switch_resistance": 0.0014849761211028014
+    }
+  ],
+  "deviceCornerParameters": [
+    {
+      "name": "nominal",
+      "cin_fraction": 0.65,
+      "cout_fraction": 0.65,
+      "inductance_fraction": 1.0,
+      "dcr_ohm": 0.0132,
+      "high_side_ohm": 0.09,
+      "low_side_ohm": 0.04,
+      "output_esr_ohm": 0.006,
+      "edge_time_s": 8e-09,
+      "bus_resistance_ohm": 0.14,
+      "outer_bandwidth_hz": 25000,
+      "current_limit_a": 4.2,
+      "source_limit_a": 2.950442477876106
+    },
+    {
+      "name": "reduced-capacitance",
+      "cin_fraction": 0.45,
+      "cout_fraction": 0.42,
+      "inductance_fraction": 0.8,
+      "dcr_ohm": 0.018,
+      "high_side_ohm": 0.13,
+      "low_side_ohm": 0.06,
+      "output_esr_ohm": 0.012,
+      "edge_time_s": 1.2e-08,
+      "bus_resistance_ohm": 0.23,
+      "outer_bandwidth_hz": 18000,
+      "current_limit_a": 3.6,
+      "source_limit_a": 2.950442477876106
+    }
+  ],
+  "boardCommonInputResistanceOhm": 0.07538355873082746,
+  "jointLoadTargets_A": {
+    "9": 2.589290670873597,
+    "12": 3.0,
+    "15": 3.0
+  },
+  "defaultJointLoadTargets": false,
+  "explicitUnsupported": [
+    {
+      "pdo_V": 9,
+      "requested_A": [
+        3,
+        3
+      ],
+      "reason": "power/eFuse current budget; use corresponding budget report"
+    }
+  ],
+  "cases": [
+    {
+      "pdo_V": 9,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        2.589290670873597,
+        2.589290670873597
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 28.09992070771049,
+      "meanSourceCurrentDuringLoad_A": 2.7911821898079086,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.126580967692197,
+        8.130495103835399
+      ],
+      "loadedInputRipple_mVpp": [
+        30.736149938157098,
+        39.0017655671695,
+        33.99437046512688
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            4.92443251938659,
+            4.926441065497675
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.008546111085252,
+          "loadedUnfilteredRipple_mVpp": 2.080003538937447,
+          "loadedInductorRipple_App": 0.34617896823576677,
+          "preStepRange_V": [
+            4.985429707907915,
+            4.987733926313936
+          ],
+          "loadRiseMin_V": 4.71939281306965,
+          "loadRiseMax_V": 4.985429707907873,
+          "loadReleaseMin_V": 4.924432519386765,
+          "loadReleaseMax_V": 5.192624953541507,
+          "worstTerminalDeviation_mV": 280.60718693035017,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.171148276905131,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            3.2750648693083173,
+            3.277185025853669
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.1201565453519144,
+          "loadedUnfilteredRipple_mVpp": 2.1750146354824196,
+          "loadedInductorRipple_App": 0.36211067868275526,
+          "preStepRange_V": [
+            3.295201679739604,
+            3.297417426314184
+          ],
+          "loadRiseMin_V": 3.0728425951524194,
+          "loadRiseMax_V": 3.29628191186601,
+          "loadReleaseMin_V": 3.2750648693083955,
+          "loadReleaseMax_V": 3.4993016574030746,
+          "worstTerminalDeviation_mV": 227.15740484758084,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.1694151600769334,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": false,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "both",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        2.589290670873597,
+        2.589290670873597
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 28.165025079411148,
+      "meanSourceCurrentDuringLoad_A": 2.7921460152319537,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.133801845576006,
+        8.126984512181693
+      ],
+      "loadedInputRipple_mVpp": [
+        10.478528200223991,
+        27.489611034834383,
+        36.65650048645297
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            4.924473499427377,
+            4.926452408979596
+          ],
+          "loadedRippleAt20MHz_mVpp": 1.9789095522195765,
+          "loadedUnfilteredRipple_mVpp": 2.078774334397515,
+          "loadedInductorRipple_App": 0.34606261363860424,
+          "preStepRange_V": [
+            4.985425761518234,
+            4.987730053471089
+          ],
+          "loadRiseMin_V": 4.719442311192101,
+          "loadRiseMax_V": 4.985425761518192,
+          "loadReleaseMin_V": 4.924473499427474,
+          "loadReleaseMax_V": 5.192625791584636,
+          "worstTerminalDeviation_mV": 280.55768880789867,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.1712110419264787,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            3.2750617899379715,
+            3.277178986505889
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.117196567917645,
+          "loadedUnfilteredRipple_mVpp": 2.174104743569494,
+          "loadedInductorRipple_App": 0.36194775201752627,
+          "preStepRange_V": [
+            3.295197954541799,
+            3.297421080156306
+          ],
+          "loadRiseMin_V": 3.0727469292034564,
+          "loadRiseMax_V": 3.2972642861317962,
+          "loadReleaseMin_V": 3.2766501705103157,
+          "loadReleaseMax_V": 3.499361055833852,
+          "worstTerminalDeviation_mV": 227.25307079654388,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.169575180751212,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": false,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "5V",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 2.1142587247288454,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.381026835919211,
+        8.426294659450688
+      ],
+      "loadedInputRipple_mVpp": [
+        25.558372233174254,
+        40.14787915946272,
+        8.029975421496971
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.91245675905273,
+            4.914518556822488
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.0617977697581225,
+          "loadedUnfilteredRipple_mVpp": 2.1335548669796367,
+          "loadedInductorRipple_App": 0.35510501985241083,
+          "preStepRange_V": [
+            4.985429707907915,
+            4.987733926313936
+          ],
+          "loadRiseMin_V": 4.667486865190103,
+          "loadRiseMax_V": 4.985429707907863,
+          "loadReleaseMin_V": 4.912456759052768,
+          "loadReleaseMax_V": 5.2323437642913655,
+          "worstTerminalDeviation_mV": 332.5131348098971,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.667932774358626,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.295211722946481,
+            3.297318284953863
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.106562007381907,
+          "loadedUnfilteredRipple_mVpp": 2.204028672610825,
+          "loadedInductorRipple_App": 0.3670608514459819,
+          "preStepRange_V": [
+            3.295201679739604,
+            3.297417426314184
+          ],
+          "loadRiseMin_V": 3.2947615842453772,
+          "loadRiseMax_V": 3.2974174263130203,
+          "loadReleaseMin_V": 3.295147375563198,
+          "loadReleaseMax_V": 3.297869441427174,
+          "worstTerminalDeviation_mV": 5.238415754623027,
+          "quietRailStepDisturbance_mV": 0.4520151129896455,
+          "peakInductor_A": 0.8777323142025838,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "5V",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 2.114475411615426,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.382231067055729,
+        8.424281494299493
+      ],
+      "loadedInputRipple_mVpp": [
+        21.59324413357311,
+        38.03429230934441,
+        10.523305335787825
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912457182032861,
+            4.914532466834806
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.0752848019451875,
+          "loadedUnfilteredRipple_mVpp": 2.133306097324983,
+          "loadedInductorRipple_App": 0.35507946337364604,
+          "preStepRange_V": [
+            4.985425761518234,
+            4.987730053471089
+          ],
+          "loadRiseMin_V": 4.667493133098318,
+          "loadRiseMax_V": 4.985425761518183,
+          "loadReleaseMin_V": 4.912457182033055,
+          "loadReleaseMax_V": 5.2323456915428235,
+          "worstTerminalDeviation_mV": 332.50686690168243,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6679173780503738,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.2951977457854436,
+            3.297319048579689
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.1213027942454943,
+          "loadedUnfilteredRipple_mVpp": 2.203129408928639,
+          "loadedInductorRipple_App": 0.36689658473068343,
+          "preStepRange_V": [
+            3.295197954541799,
+            3.297421080156306
+          ],
+          "loadRiseMin_V": 3.2946728047654594,
+          "loadRiseMax_V": 3.2974210801054,
+          "loadReleaseMin_V": 3.295138779399125,
+          "loadReleaseMax_V": 3.2978998416707017,
+          "worstTerminalDeviation_mV": 5.327195234540838,
+          "quietRailStepDisturbance_mV": 0.5251497763394397,
+          "peakInductor_A": 0.8552412836487683,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "3V3",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.576566854522468,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.57468303686926,
+        8.53405645691504
+      ],
+      "loadedInputRipple_mVpp": [
+        20.24909868392477,
+        14.052999829242907,
+        39.7901196238859
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.9854483360691395,
+            4.9876519147346965
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.2035786655569822,
+          "loadedUnfilteredRipple_mVpp": 2.276022518095999,
+          "loadedInductorRipple_App": 0.37895276073891965,
+          "preStepRange_V": [
+            4.985429707907915,
+            4.987733926313936
+          ],
+          "loadRiseMin_V": 4.984697221323433,
+          "loadRiseMax_V": 4.987753542192521,
+          "loadReleaseMin_V": 4.985341592740316,
+          "loadReleaseMax_V": 4.988461294794821,
+          "worstTerminalDeviation_mV": 15.30277867656693,
+          "quietRailStepDisturbance_mV": 0.732486584482217,
+          "peakInductor_A": 0.8975599101073001,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.271122404391295,
+            3.273267423059062
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.1450186677669514,
+          "loadedUnfilteredRipple_mVpp": 2.2301774123105744,
+          "loadedInductorRipple_App": 0.3712856160479818,
+          "preStepRange_V": [
+            3.295201679739604,
+            3.297417426314184
+          ],
+          "loadRiseMin_V": 3.029349502555706,
+          "loadRiseMax_V": 3.2960586943016477,
+          "loadReleaseMin_V": 3.2639001755981627,
+          "loadReleaseMax_V": 3.5385771002241047,
+          "worstTerminalDeviation_mV": 270.6504974442945,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6639768021616175,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "3V3",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.576756639560189,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        8.580686988938321,
+        8.533080445202971
+      ],
+      "loadedInputRipple_mVpp": [
+        15.686724625682658,
+        4.123357072824518,
+        40.739197683455686
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.9854641171575205,
+            4.9876258763243335
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.1617591668130487,
+          "loadedUnfilteredRipple_mVpp": 2.2746437773326633,
+          "loadedInductorRipple_App": 0.3788151459033718,
+          "preStepRange_V": [
+            4.985425761518234,
+            4.987730053471089
+          ],
+          "loadRiseMin_V": 4.984745157513034,
+          "loadRiseMax_V": 4.987730053470972,
+          "loadReleaseMin_V": 4.985348068607348,
+          "loadReleaseMax_V": 4.988399986345283,
+          "worstTerminalDeviation_mV": 15.25484248696607,
+          "quietRailStepDisturbance_mV": 0.6806040051996476,
+          "peakInductor_A": 0.8977618283318625,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.271103697869335,
+            3.2732526739542416
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.1489760849067174,
+          "loadedUnfilteredRipple_mVpp": 2.2300070873555455,
+          "loadedInductorRipple_App": 0.37125362830697295,
+          "preStepRange_V": [
+            3.295197954541799,
+            3.297421080156306
+          ],
+          "loadRiseMin_V": 3.029257128440467,
+          "loadRiseMax_V": 3.297264286131792,
+          "loadReleaseMin_V": 3.263888666979728,
+          "loadReleaseMax_V": 3.5385804987265996,
+          "worstTerminalDeviation_mV": 270.7428715595332,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6641752088013906,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 9,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "reduced-capacitance",
+      "requestedTarget_A": [
+        2.589290670873597,
+        2.589290670873597
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 403.9954105703119,
+      "meanSourceCurrentDuringLoad_A": 2.9504424778761167,
+      "lowBusDisableEvents": [
+        29,
+        38
+      ],
+      "minimumPvinDuringStep_V": [
+        2.9595218029485797,
+        2.9365855542442283
+      ],
+      "loadedInputRipple_mVpp": [
+        335.87127507463197,
+        335.31597605151296,
+        336.8316702318803
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            2.195251662733035,
+            2.2481685536150815
+          ],
+          "loadedRippleAt20MHz_mVpp": null,
+          "loadedUnfilteredRipple_mVpp": null,
+          "loadedInductorRipple_App": null,
+          "preStepRange_V": [
+            4.985477612099636,
+            4.991177221102136
+          ],
+          "loadRiseMin_V": 2.6048651306291033,
+          "loadRiseMax_V": 4.986691967859473,
+          "loadReleaseMin_V": 2.2280709767148688,
+          "loadReleaseMax_V": 5.634330785429437,
+          "worstTerminalDeviation_mV": 2771.9290232851313,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.181831485228286,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 2.589290670873597,
+          "loadedProbeRange_V": [
+            2.114712020717624,
+            2.167211114785086
+          ],
+          "loadedRippleAt20MHz_mVpp": null,
+          "loadedUnfilteredRipple_mVpp": null,
+          "loadedInductorRipple_App": null,
+          "preStepRange_V": [
+            3.2952370908302338,
+            3.3007177225654654
+          ],
+          "loadRiseMin_V": 2.4635158312361085,
+          "loadRiseMax_V": 3.299112230760187,
+          "loadReleaseMin_V": 2.1466141568178454,
+          "loadReleaseMax_V": 3.481325867882098,
+          "worstTerminalDeviation_mV": 1153.3858431821548,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.195628254350509,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": false,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": false,
+      "loadedTerminalWithin3Percent": false
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 2.3741242995457377,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.313413986786653,
+        11.322528699277283
+      ],
+      "loadedInputRipple_mVpp": [
+        37.772684602085604,
+        46.89870595896828,
+        35.54930362340869
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912466458239073,
+            4.9153914547911075
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.92499655203482,
+          "loadedUnfilteredRipple_mVpp": 3.0514021724314944,
+          "loadedInductorRipple_App": 0.5079808924792877,
+          "preStepRange_V": [
+            4.985477682880897,
+            4.988477854376774
+          ],
+          "loadRiseMin_V": 4.6699607841341555,
+          "loadRiseMax_V": 4.985477682880866,
+          "loadReleaseMin_V": 4.912466458239301,
+          "loadReleaseMax_V": 5.230641430875483,
+          "worstTerminalDeviation_mV": 330.0392158658445,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7343540163642337,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711235971550088,
+            3.2736691492260057
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.545552070996937,
+          "loadedUnfilteredRipple_mVpp": 2.618455618771609,
+          "loadedInductorRipple_App": 0.43605963930964275,
+          "preStepRange_V": [
+            3.295235672555525,
+            3.2977415218284336
+          ],
+          "loadRiseMin_V": 3.030879111001029,
+          "loadRiseMax_V": 3.2967522891360974,
+          "loadReleaseMin_V": 3.2668915965535192,
+          "loadReleaseMax_V": 3.537492305680499,
+          "worstTerminalDeviation_mV": 269.12088899897134,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6895264174841693,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "both",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 2.3750692528906603,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.318339480395284,
+        11.316788325339198
+      ],
+      "loadedInputRipple_mVpp": [
+        13.952200870230413,
+        36.14076469060201,
+        35.43767341611037
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912468253172706,
+            4.915385742959728
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.9174897870216654,
+          "loadedUnfilteredRipple_mVpp": 3.050394059949113,
+          "loadedInductorRipple_App": 0.5078673302030436,
+          "preStepRange_V": [
+            4.9854644506481165,
+            4.988521237300541
+          ],
+          "loadRiseMin_V": 4.669950849501059,
+          "loadRiseMax_V": 4.985464450648075,
+          "loadReleaseMin_V": 4.912468253172757,
+          "loadReleaseMax_V": 5.230641336863889,
+          "worstTerminalDeviation_mV": 330.0491504989411,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.734311065146295,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711281895050703,
+            3.2736686554758427
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.5404659707723987,
+          "loadedUnfilteredRipple_mVpp": 2.617688452855038,
+          "loadedInductorRipple_App": 0.43593245777251655,
+          "preStepRange_V": [
+            3.2952358730602715,
+            3.2977414184136182
+          ],
+          "loadRiseMin_V": 3.030822244397426,
+          "loadRiseMax_V": 3.2974770346376228,
+          "loadReleaseMin_V": 3.2668837689285994,
+          "loadReleaseMax_V": 3.537568418583128,
+          "worstTerminalDeviation_mV": 269.1777556025743,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.68956119513759,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "5V",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.5441984524262196,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.541014663122594,
+        11.580929868356925
+      ],
+      "loadedInputRipple_mVpp": [
+        26.875646369330042,
+        41.959971906537774,
+        9.12994042134585
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.9124560389658525,
+            4.915454498741235
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.9984597753829334,
+          "loadedUnfilteredRipple_mVpp": 3.0966959718590203,
+          "loadedInductorRipple_App": 0.5155587508755515,
+          "preStepRange_V": [
+            4.985477682880897,
+            4.988477854376774
+          ],
+          "loadRiseMin_V": 4.670191895996957,
+          "loadRiseMax_V": 4.985477682880866,
+          "loadReleaseMin_V": 4.912456038966053,
+          "loadReleaseMax_V": 5.230417614367763,
+          "worstTerminalDeviation_mV": 329.8081040030434,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7382099917810296,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.295209438746891,
+            3.2977157192547297
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.506280507838632,
+          "loadedUnfilteredRipple_mVpp": 2.5909492638533926,
+          "loadedInductorRipple_App": 0.43156808020776427,
+          "preStepRange_V": [
+            3.295235672555525,
+            3.2977415218284336
+          ],
+          "loadRiseMin_V": 3.295018710958621,
+          "loadRiseMax_V": 3.297741521828164,
+          "loadReleaseMin_V": 3.2951995713267435,
+          "loadReleaseMax_V": 3.297912882037289,
+          "worstTerminalDeviation_mV": 4.981289041379178,
+          "quietRailStepDisturbance_mV": 0.21696159690387518,
+          "peakInductor_A": 0.9344671029751759,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "5V",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.5443477713296232,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.541619422389081,
+        11.579251796365169
+      ],
+      "loadedInputRipple_mVpp": [
+        23.17461761027495,
+        40.37483525853247,
+        10.48792246839092
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.9124876997519396,
+            4.915428811648992
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.941111897052373,
+          "loadedUnfilteredRipple_mVpp": 3.0965360060122293,
+          "loadedInductorRipple_App": 0.5155392432675305,
+          "preStepRange_V": [
+            4.9854644506481165,
+            4.988521237300541
+          ],
+          "loadRiseMin_V": 4.670203587200644,
+          "loadRiseMax_V": 4.985464450648075,
+          "loadReleaseMin_V": 4.91248769975212,
+          "loadReleaseMax_V": 5.230386324220897,
+          "worstTerminalDeviation_mV": 329.79641279935555,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.738195310965597,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.2952123569168146,
+            3.297715038307142
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.502681390327499,
+          "loadedUnfilteredRipple_mVpp": 2.590297756240645,
+          "loadedInductorRipple_App": 0.43145904404876645,
+          "preStepRange_V": [
+            3.2952358730602715,
+            3.2977414184136182
+          ],
+          "loadRiseMin_V": 3.295002954783079,
+          "loadRiseMax_V": 3.297741418400432,
+          "loadReleaseMin_V": 3.2951998235614828,
+          "loadReleaseMax_V": 3.2979282329905146,
+          "worstTerminalDeviation_mV": 4.9970452169212365,
+          "quietRailStepDisturbance_mV": 0.23291827719251756,
+          "peakInductor_A": 0.9048178249539047,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "3V3",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.1629527953160423,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.685818396534977,
+        11.653055333177605
+      ],
+      "loadedInputRipple_mVpp": [
+        17.77267837608676,
+        12.801753042037234,
+        34.98834337943357
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.9854654922156145,
+            4.988467118721381
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.0016265057666303,
+          "loadedUnfilteredRipple_mVpp": 3.1288780797611437,
+          "loadedInductorRipple_App": 0.5210411282991569,
+          "preStepRange_V": [
+            4.985477682880897,
+            4.988477854376774
+          ],
+          "loadRiseMin_V": 4.985159061704581,
+          "loadRiseMax_V": 4.988536988660997,
+          "loadReleaseMin_V": 4.985443173617984,
+          "loadReleaseMax_V": 4.9887931843461715,
+          "worstTerminalDeviation_mV": 14.84093829541866,
+          "quietRailStepDisturbance_mV": 0.3186211763157587,
+          "peakInductor_A": 1.0263073760796264,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711337638353655,
+            3.2736864720813807
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.5527082460152783,
+          "loadedUnfilteredRipple_mVpp": 2.647903011940844,
+          "loadedInductorRipple_App": 0.4409746685198046,
+          "preStepRange_V": [
+            3.295235672555525,
+            3.2977415218284336
+          ],
+          "loadRiseMin_V": 3.03102577959771,
+          "loadRiseMax_V": 3.2967522891363044,
+          "loadReleaseMin_V": 3.2668745243758477,
+          "loadReleaseMax_V": 3.537317754858737,
+          "worstTerminalDeviation_mV": 268.97422040229026,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6919693860218437,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "3V3",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.1630863664470459,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.6904180225748,
+        11.651935185126456
+      ],
+      "loadedInputRipple_mVpp": [
+        13.31185395908463,
+        5.335949432422993,
+        35.344813150876675
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.985475619902305,
+            4.988493400914826
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.017781012521148,
+          "loadedUnfilteredRipple_mVpp": 3.1279764046558967,
+          "loadedInductorRipple_App": 0.5209369585487543,
+          "preStepRange_V": [
+            4.9854644506481165,
+            4.988521237300541
+          ],
+          "loadRiseMin_V": 4.985198564143406,
+          "loadRiseMax_V": 4.98852123730052,
+          "loadReleaseMin_V": 4.985431538329868,
+          "loadReleaseMax_V": 4.988783530967576,
+          "worstTerminalDeviation_mV": 14.80143585659377,
+          "quietRailStepDisturbance_mV": 0.26588650471026654,
+          "peakInductor_A": 1.0264037504819097,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711336408150093,
+            3.2736864115661883
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.55277075117899,
+          "loadedUnfilteredRipple_mVpp": 2.647787235832144,
+          "loadedInductorRipple_App": 0.4409544847279063,
+          "preStepRange_V": [
+            3.2952358730602715,
+            3.2977414184136182
+          ],
+          "loadRiseMin_V": 3.030978524978415,
+          "loadRiseMax_V": 3.2974770346376228,
+          "loadReleaseMin_V": 3.2668780810925604,
+          "loadReleaseMax_V": 3.537371968377495,
+          "worstTerminalDeviation_mV": 269.02147502158516,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6920209118896303,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 12,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "reduced-capacitance",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 2.51470282069196,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        11.021823450621952,
+        11.03379576138361
+      ],
+      "loadedInputRipple_mVpp": [
+        55.49603509411227,
+        68.12956543550186,
+        51.4430053796886
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912588055721522,
+            4.9197138124358615
+          ],
+          "loadedRippleAt20MHz_mVpp": 7.12575671433946,
+          "loadedUnfilteredRipple_mVpp": 7.450736719675888,
+          "loadedInductorRipple_App": 0.6199124809004832,
+          "preStepRange_V": [
+            4.9855666035726225,
+            4.993095540621943
+          ],
+          "loadRiseMin_V": 4.390245874656945,
+          "loadRiseMax_V": 4.9892762374560204,
+          "loadReleaseMin_V": 4.912588055721676,
+          "loadReleaseMax_V": 5.5164253233024905,
+          "worstTerminalDeviation_mV": 609.7541253430547,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.681965051046138,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.271213389639772,
+            3.2774205889346297
+          ],
+          "loadedRippleAt20MHz_mVpp": 6.207199294857801,
+          "loadedUnfilteredRipple_mVpp": 6.538033697852441,
+          "loadedInductorRipple_App": 0.544218516239046,
+          "preStepRange_V": [
+            3.2952989625634235,
+            3.3015357229582913
+          ],
+          "loadRiseMin_V": 2.754165374842019,
+          "loadRiseMax_V": 3.300178481338032,
+          "loadReleaseMin_V": 3.2449853983048405,
+          "loadReleaseMax_V": 3.821223959904638,
+          "worstTerminalDeviation_mV": 545.8346251579811,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.6981574894552707,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.8710426002722094,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.456141423130559,
+        14.465726077827595
+      ],
+      "loadedInputRipple_mVpp": [
+        34.94784131826911,
+        42.96778998202733,
+        31.104355537262762
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912497868642549,
+            4.915982930518284
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.4850618757351626,
+          "loadedUnfilteredRipple_mVpp": 3.614020314448574,
+          "loadedInductorRipple_App": 0.6018015860687282,
+          "preStepRange_V": [
+            4.9854605240701995,
+            4.988981948113897
+          ],
+          "loadRiseMin_V": 4.671513669544122,
+          "loadRiseMax_V": 4.986478939598747,
+          "loadReleaseMin_V": 4.91249786864268,
+          "loadReleaseMax_V": 5.229536470402904,
+          "worstTerminalDeviation_mV": 328.4863304558776,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7755155252692565,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711453121119183,
+            3.273912289679798
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.7669775678798025,
+          "loadedUnfilteredRipple_mVpp": 2.871433349656005,
+          "loadedInductorRipple_App": 0.4782808520653452,
+          "preStepRange_V": [
+            3.2952222405291365,
+            3.297961475757025
+          ],
+          "loadRiseMin_V": 3.0318626709430445,
+          "loadRiseMax_V": 3.297160668972803,
+          "loadReleaseMin_V": 3.268614580770465,
+          "loadReleaseMax_V": 3.5796245914429656,
+          "worstTerminalDeviation_mV": 279.62459144296537,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7066641308504122,
+          "minimumOnTimeRequests": 18,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "both",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.871618126485278,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.458405004142291,
+        14.45997676266441
+      ],
+      "loadedInputRipple_mVpp": [
+        16.418132162888455,
+        35.340761875936266,
+        30.065229575003016
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912488960448543,
+            4.915966265070009
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.477304621466004,
+          "loadedUnfilteredRipple_mVpp": 3.61341047777497,
+          "loadedInductorRipple_App": 0.6017276857285716,
+          "preStepRange_V": [
+            4.98547606328749,
+            4.9889352051791835
+          ],
+          "loadRiseMin_V": 4.671500533582706,
+          "loadRiseMax_V": 4.986452359310285,
+          "loadReleaseMin_V": 4.912488960448628,
+          "loadReleaseMax_V": 5.2295064486840275,
+          "worstTerminalDeviation_mV": 328.499466417294,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7754713967109197,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.271145300134857,
+            3.273911816513632
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.766516378774675,
+          "loadedUnfilteredRipple_mVpp": 2.8709799985162654,
+          "loadedInductorRipple_App": 0.4782068769486578,
+          "preStepRange_V": [
+            3.295222261416469,
+            3.2979614129465107
+          ],
+          "loadRiseMin_V": 3.0318277963610973,
+          "loadRiseMax_V": 3.2976003743846687,
+          "loadReleaseMin_V": 3.2686010971656687,
+          "loadReleaseMax_V": 3.5793668532606,
+          "worstTerminalDeviation_mV": 279.3668532605995,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.706565867534392,
+          "minimumOnTimeRequests": 18,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "5V",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.2246550132860616,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.632524888199635,
+        14.667712430500934
+      ],
+      "loadedInputRipple_mVpp": [
+        24.898332551881452,
+        38.94752458877093,
+        8.50816566472723
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912497599317206,
+            4.915976948085988
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.479348768782309,
+          "loadedUnfilteredRipple_mVpp": 3.6356766417737774,
+          "loadedInductorRipple_App": 0.6054290103692757,
+          "preStepRange_V": [
+            4.9854605240701995,
+            4.988981948113897
+          ],
+          "loadRiseMin_V": 4.671643517689309,
+          "loadRiseMax_V": 4.986478939599276,
+          "loadReleaseMin_V": 4.912497599317353,
+          "loadReleaseMax_V": 5.229401637074126,
+          "worstTerminalDeviation_mV": 328.35648231069126,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7773217828996697,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.2952376890574646,
+            3.297948778646876
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.711089589411575,
+          "loadedUnfilteredRipple_mVpp": 2.809468020803063,
+          "loadedInductorRipple_App": 0.46801667935217844,
+          "preStepRange_V": [
+            3.2952222405291365,
+            3.297961475757025
+          ],
+          "loadRiseMin_V": 3.2951416666012183,
+          "loadRiseMax_V": 3.297961475756954,
+          "loadReleaseMin_V": 3.2952041545280877,
+          "loadReleaseMax_V": 3.298045233713476,
+          "worstTerminalDeviation_mV": 4.858333398781944,
+          "quietRailStepDisturbance_mV": 0.0837579564509916,
+          "peakInductor_A": 0.9685350171408713,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "5V",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.2247462537956175,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.632767728364486,
+        14.66616315951618
+      ],
+      "loadedInputRipple_mVpp": [
+        21.993062465140767,
+        37.8321313270682,
+        9.584569057217607
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.9124949942162495,
+            4.9159794262279375
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.484432011688021,
+          "loadedUnfilteredRipple_mVpp": 3.6355771367455603,
+          "loadedInductorRipple_App": 0.6054164731457421,
+          "preStepRange_V": [
+            4.98547606328749,
+            4.9889352051791835
+          ],
+          "loadRiseMin_V": 4.671654795521872,
+          "loadRiseMax_V": 4.986452359310292,
+          "loadReleaseMin_V": 4.912494994216408,
+          "loadReleaseMax_V": 5.229398960709848,
+          "worstTerminalDeviation_mV": 328.3452044781283,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7773125213032017,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            3.29523769924802,
+            3.2979483700838372
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.7106708358171083,
+          "loadedUnfilteredRipple_mVpp": 2.8090735542884993,
+          "loadedInductorRipple_App": 0.4679518385243204,
+          "preStepRange_V": [
+            3.295222261416469,
+            3.2979614129465107
+          ],
+          "loadRiseMin_V": 3.2951356681922737,
+          "loadRiseMax_V": 3.297961412942534,
+          "loadReleaseMin_V": 3.2952050785414393,
+          "loadReleaseMax_V": 3.2980508232958994,
+          "worstTerminalDeviation_mV": 4.864331807726607,
+          "quietRailStepDisturbance_mV": 0.08941034938869663,
+          "peakInductor_A": 0.9363569799918622,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "3V3",
+      "phaseFraction": 0.0,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 0.9271285334548584,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.749685872242315,
+        14.721783217178727
+      ],
+      "loadedInputRipple_mVpp": [
+        15.741067214689153,
+        10.836974274932132,
+        30.48812936840406
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.985465568936093,
+            4.988942330649965
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.476761713871568,
+          "loadedUnfilteredRipple_mVpp": 3.6183012392365654,
+          "loadedInductorRipple_App": 0.6026302221638031,
+          "preStepRange_V": [
+            4.9854605240701995,
+            4.988981948113897
+          ],
+          "loadRiseMin_V": 4.985311641817039,
+          "loadRiseMax_V": 4.988981948113366,
+          "loadReleaseMin_V": 4.985444122366353,
+          "loadReleaseMax_V": 4.989095323119136,
+          "worstTerminalDeviation_mV": 14.688358182961103,
+          "quietRailStepDisturbance_mV": 0.14888225316056491,
+          "peakInductor_A": 1.1036894394478665,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711328491155385,
+            3.2739270564091516
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.794207293613127,
+          "loadedUnfilteredRipple_mVpp": 2.8855700046857002,
+          "loadedInductorRipple_App": 0.4806413411909247,
+          "preStepRange_V": [
+            3.2952222405291365,
+            3.297961475757025
+          ],
+          "loadRiseMin_V": 3.031937649251428,
+          "loadRiseMax_V": 3.297160668972857,
+          "loadReleaseMin_V": 3.268612885933376,
+          "loadReleaseMax_V": 3.5909895137969943,
+          "worstTerminalDeviation_mV": 290.989513796994,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7078242367569487,
+          "minimumOnTimeRequests": 19,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "3V3",
+      "phaseFraction": 0.5,
+      "corner": "nominal",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 0.9272125176424765,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.75183977578219,
+        14.720719963971266
+      ],
+      "loadedInputRipple_mVpp": [
+        11.962990814401664,
+        6.287336088538709,
+        30.634608898381543
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 0.5,
+          "loadedProbeRange_V": [
+            4.985480723544221,
+            4.988914849076644
+          ],
+          "loadedRippleAt20MHz_mVpp": 3.43412553242306,
+          "loadedUnfilteredRipple_mVpp": 3.6177533867647327,
+          "loadedInductorRipple_App": 0.6025621316725609,
+          "preStepRange_V": [
+            4.98547606328749,
+            4.9889352051791835
+          ],
+          "loadRiseMin_V": 4.985343218758572,
+          "loadRiseMax_V": 4.988935205179173,
+          "loadReleaseMin_V": 4.985447636033445,
+          "loadReleaseMax_V": 4.989063364328674,
+          "worstTerminalDeviation_mV": 14.65678124142844,
+          "quietRailStepDisturbance_mV": 0.13284452891859644,
+          "peakInductor_A": 1.1037425278814152,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711329389629906,
+            3.273926983758478
+          ],
+          "loadedRippleAt20MHz_mVpp": 2.7940447954875047,
+          "loadedUnfilteredRipple_mVpp": 2.8855006473280653,
+          "loadedInductorRipple_App": 0.48062944105423977,
+          "preStepRange_V": [
+            3.295222261416469,
+            3.2979614129465107
+          ],
+          "loadRiseMin_V": 3.031908845274284,
+          "loadRiseMax_V": 3.2976003743846687,
+          "loadReleaseMin_V": 3.268594215633117,
+          "loadReleaseMax_V": 3.5908491907349234,
+          "worstTerminalDeviation_mV": 290.8491907349231,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7077439834845234,
+          "minimumOnTimeRequests": 19,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    },
+    {
+      "pdo_V": 15,
+      "loadStep": "both",
+      "phaseFraction": 0.0,
+      "corner": "reduced-capacitance",
+      "requestedTarget_A": [
+        3.0,
+        3.0
+      ],
+      "lowLoad_A": 0.5,
+      "sourceCeiling_A": 2.950442477876106,
+      "sourceLimitDuration_us": 0.0,
+      "meanSourceCurrentDuringLoad_A": 1.9677371220681368,
+      "lowBusDisableEvents": [
+        0,
+        0
+      ],
+      "minimumPvinDuringStep_V": [
+        14.238180711820428,
+        14.251330856656852
+      ],
+      "loadedInputRipple_mVpp": [
+        51.79656565470658,
+        62.85263706363153,
+        45.39744196481976
+      ],
+      "rails": [
+        {
+          "ref": "U2",
+          "voltage_V": 5.0,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            4.912533011919293,
+            4.921315539532673
+          ],
+          "loadedRippleAt20MHz_mVpp": 8.78252761337972,
+          "loadedUnfilteredRipple_mVpp": 8.999782349258467,
+          "loadedInductorRipple_App": 0.749049728826189,
+          "preStepRange_V": [
+            4.985539933488681,
+            4.994365311811921
+          ],
+          "loadRiseMin_V": 4.392897050185282,
+          "loadRiseMax_V": 5.025117431909923,
+          "loadReleaseMin_V": 4.912533011919314,
+          "loadReleaseMax_V": 5.514805441168834,
+          "worstTerminalDeviation_mV": 607.1029498147178,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.722247230388781,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432951
+        },
+        {
+          "ref": "U3",
+          "voltage_V": 3.3000000000000003,
+          "loadedLoad_A": 3.0,
+          "loadedProbeRange_V": [
+            3.2711705725857967,
+            3.2782101989650956
+          ],
+          "loadedRippleAt20MHz_mVpp": 7.039626379298891,
+          "loadedUnfilteredRipple_mVpp": 7.244312527209473,
+          "loadedInductorRipple_App": 0.6031655888770246,
+          "preStepRange_V": [
+            3.2952779308160527,
+            3.3020459636072643
+          ],
+          "loadRiseMin_V": 2.7554708443257026,
+          "loadRiseMax_V": 3.300979865122622,
+          "loadReleaseMin_V": 3.2494291660472383,
+          "loadReleaseMax_V": 3.82006402870928,
+          "worstTerminalDeviation_mV": 544.5291556742977,
+          "quietRailStepDisturbance_mV": null,
+          "peakInductor_A": 3.7460259063734447,
+          "minimumOnTimeRequests": 0,
+          "inputPathLengthMm": 4.983423643432965
+        }
+      ],
+      "belowSourceLimit": true,
+      "terminalWithin5Percent": false,
+      "noInputUvLO": true,
+      "loadedTerminalWithin3Percent": true
+    }
+  ],
+  "resolutionCheck": [
+    {
+      "pdo_V": 9,
+      "terminalExtremaDelta_mV": 0.0350334447185503,
+      "rippleDelta_mV": 0.04397974298253615,
+      "passed": true
+    },
+    {
+      "pdo_V": 12,
+      "terminalExtremaDelta_mV": 0.053462502733282236,
+      "rippleDelta_mV": 0.0401602248745192,
+      "passed": true
+    },
+    {
+      "pdo_V": 15,
+      "terminalExtremaDelta_mV": 0.05327176850664728,
+      "rippleDelta_mV": 0.040761755291107704,
+      "passed": true
+    }
+  ],
+  "stressResolutionCheck": [
+    {
+      "pdo_V": 9,
+      "classificationAgrees": true,
+      "terminalExtremaDelta_mV": null,
+      "lowBusDisableEventsByResolution": [
+        [
+          29,
+          38
+        ],
+        [
+          29,
+          38
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "pdo_V": 12,
+      "classificationAgrees": true,
+      "terminalExtremaDelta_mV": 0.12081740139626618,
+      "lowBusDisableEventsByResolution": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "pdo_V": 15,
+      "classificationAgrees": true,
+      "terminalExtremaDelta_mV": 0.027793735648060647,
+      "lowBusDisableEventsByResolution": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "passed": true
+    }
+  ]
+}

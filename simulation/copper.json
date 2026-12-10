@@ -1,0 +1,1241 @@
+{
+  "efuseRilmOhm": 1130.0,
+  "outputV": [
+    5.0,
+    3.3
+  ],
+  "inductance_uH": [
+    2.2,
+    2.2
+  ],
+  "documentUuid": "9839221e0e4b2664",
+  "sourceSha256": {
+    "board.356": "7835abbe7139994636d133b01a9782c0ec1899ee17d73b6d074351d18282b587",
+    "board.zip": "32524a2df5fef9c2a9f0e364263a6cb4ac91f7d7ca69366ec9641711f45380a6",
+    "pcb-netlist.json": "ed4a2e9844aca641107c1a7e4b6eece819d0611a59652960035a58dc41c0b4ab",
+    "pcb.json": "115684ed50cfc9d16efa4ed2eda2ffba2e6bc8fe827b61c0f82d6138dbfceaef",
+    "schematic-netlist.json": "5233aef14073ca0aca2c18bf4c97b8e5be043391f156f784d3c0bbf6ebf00ab6"
+  },
+  "copperTemperature_C": 20,
+  "viaPlatingMm": 0.025,
+  "layers": {
+    "1": {
+      "thicknessMm": 0.035,
+      "zMm": 0.0175
+    },
+    "15": {
+      "thicknessMm": 0.0175,
+      "zMm": 0.223749894
+    },
+    "16": {
+      "thicknessMm": 0.0175,
+      "zMm": 1.37624991
+    },
+    "2": {
+      "thicknessMm": 0.035,
+      "zMm": 1.5824998040000002
+    }
+  },
+  "commonVBUS_mOhm": 32.84217618495365,
+  "transferCopper_mOhm": 42.54138254587381,
+  "inputCopper_mOhm": [
+    43.66232225086348,
+    52.08974286963138
+  ],
+  "outputCopper_mOhm": [
+    29.194405644693898,
+    9.637810072640132
+  ],
+  "matrix": {
+    "usb": {
+      "terminals": {
+        "source": {
+          "voltageV": 5,
+          "positive": {
+            "net": "VBUS",
+            "ref": "U4",
+            "pin": "5",
+            "radiusMm": 0.12,
+            "layer": 1,
+            "x": 24.74976,
+            "y": 11.00074,
+            "padId": "7b7306668e22cc29p12"
+          },
+          "negative": {
+            "net": "GND",
+            "ref": "U4",
+            "pin": "8",
+            "radiusMm": 0.1,
+            "layer": 1,
+            "x": 25.90038,
+            "y": 10.77468,
+            "padId": "7b7306668e22cc29p10"
+          }
+        },
+        "loads": [
+          {
+            "id": "A",
+            "positive": {
+              "net": "VBUS",
+              "ref": "J1",
+              "pin": "A9",
+              "radiusMm": 0.12,
+              "layer": 1,
+              "x": 11.5189,
+              "y": 6.479539999999999,
+              "padId": "4af78deec9870c3fp22"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "J1",
+              "pin": "A12",
+              "radiusMm": 0.12,
+              "layer": 1,
+              "x": 12.7508,
+              "y": 6.479539999999999,
+              "padId": "4af78deec9870c3fp23"
+            },
+            "currentA": 0
+          },
+          {
+            "id": "B",
+            "positive": {
+              "net": "VBUS",
+              "ref": "J1",
+              "pin": "B9",
+              "radiusMm": 0.12,
+              "layer": 1,
+              "x": 8.48106,
+              "y": 6.479539999999999,
+              "padId": "4af78deec9870c3fp25"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "J1",
+              "pin": "B12",
+              "radiusMm": 0.12,
+              "layer": 1,
+              "x": 7.249159999999999,
+              "y": 6.479539999999999,
+              "padId": "4af78deec9870c3fp26"
+            },
+            "currentA": 0
+          }
+        ],
+        "temperatureC": 20,
+        "viaPlatingMm": 0.025,
+        "meshMm": 0.3
+      },
+      "transferMatrix_mOhm": [
+        [
+          34.33018802283612,
+          29.905869740328065
+        ],
+        [
+          29.90586974032996,
+          37.22677723632046
+        ]
+      ],
+      "meshSensitivity_mOhm": 0.3102599213645689,
+      "refinements": [
+        {
+          "meshMm": 0.64,
+          "matrix_mOhm": [
+            [
+              34.02360807417551,
+              29.708448035473246
+            ],
+            [
+              29.708448035471847,
+              36.91651731495589
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 55878,
+              "elements": 96010,
+              "kclResidualA": 6.956197839969036e-10
+            },
+            {
+              "nodes": 55878,
+              "elements": 96010,
+              "kclResidualA": 6.992648682313529e-10
+            }
+          ]
+        },
+        {
+          "meshMm": 0.42,
+          "matrix_mOhm": [
+            [
+              34.33018802283612,
+              29.905869740328065
+            ],
+            [
+              29.90586974032996,
+              37.22677723632046
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 85776,
+              "elements": 155163,
+              "kclResidualA": 2.391669085000103e-10
+            },
+            {
+              "nodes": 85776,
+              "elements": 155163,
+              "kclResidualA": 2.411244537370294e-10
+            }
+          ]
+        }
+      ],
+      "terminalChecks": [
+        {
+          "device": "source",
+          "side": "positive",
+          "net": "VBUS",
+          "layer": 1,
+          "x": 24.74976,
+          "y": 11.00074,
+          "contactAreaMm2": 0.04520664292387474,
+          "copperFractionOfDisk": 1.0
+        },
+        {
+          "device": "source",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 25.90038,
+          "y": 10.77468,
+          "contactAreaMm2": 0.03139350203046882,
+          "copperFractionOfDisk": 1.0
+        },
+        {
+          "device": "A",
+          "side": "positive",
+          "net": "VBUS",
+          "layer": 1,
+          "x": 11.5189,
+          "y": 6.479539999999999,
+          "contactAreaMm2": 0.04520664292387487,
+          "copperFractionOfDisk": 0.9999999999999997
+        },
+        {
+          "device": "A",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 12.7508,
+          "y": 6.479539999999999,
+          "contactAreaMm2": 0.04520664292387487,
+          "copperFractionOfDisk": 0.9999999999999997
+        },
+        {
+          "device": "B",
+          "side": "positive",
+          "net": "VBUS",
+          "layer": 1,
+          "x": 8.48106,
+          "y": 6.479539999999999,
+          "contactAreaMm2": 0.04520664292387484,
+          "copperFractionOfDisk": 0.9999999999999996
+        },
+        {
+          "device": "B",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 7.249159999999999,
+          "y": 6.479539999999999,
+          "contactAreaMm2": 0.045206642923874954,
+          "copperFractionOfDisk": 1.0
+        }
+      ],
+      "nativeCopper": [
+        {
+          "net": "VBUS",
+          "layer": 1,
+          "areaMm2": 17.51877354979331,
+          "islands": 10
+        },
+        {
+          "net": "GND",
+          "layer": 1,
+          "areaMm2": 86.25844839320345,
+          "islands": 24
+        },
+        {
+          "net": "VBUS",
+          "layer": 15,
+          "areaMm2": 12.337493983561068,
+          "islands": 6
+        },
+        {
+          "net": "GND",
+          "layer": 15,
+          "areaMm2": 2922.7786651857214,
+          "islands": 1
+        },
+        {
+          "net": "VBUS",
+          "layer": 16,
+          "areaMm2": 15.899807435718099,
+          "islands": 7
+        },
+        {
+          "net": "GND",
+          "layer": 16,
+          "areaMm2": 21.85542874169674,
+          "islands": 88
+        },
+        {
+          "net": "VBUS",
+          "layer": 2,
+          "areaMm2": 1.6928932094761253,
+          "islands": 11
+        },
+        {
+          "net": "GND",
+          "layer": 2,
+          "areaMm2": 2967.0399347324674,
+          "islands": 1
+        }
+      ],
+      "omittedGroundSlotBarrels": [
+        {
+          "net": "GND",
+          "x": 14.320000000000004,
+          "y": 2.599999999999998,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 14.319999999999991,
+          "y": 6.399999999999999,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000008,
+          "y": 2.6000000000000014,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000005,
+          "y": 6.400000000000001,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        }
+      ]
+    },
+    "input": {
+      "terminals": {
+        "source": {
+          "voltageV": 5,
+          "positive": {
+            "net": "VPD",
+            "ref": "U4",
+            "pin": "6",
+            "radiusMm": 0.12,
+            "layer": 1,
+            "x": 25.25014,
+            "y": 11.00074,
+            "padId": "7b7306668e22cc29p13"
+          },
+          "negative": {
+            "net": "GND",
+            "ref": "U4",
+            "pin": "8",
+            "radiusMm": 0.1,
+            "layer": 1,
+            "x": 25.90038,
+            "y": 10.77468,
+            "padId": "7b7306668e22cc29p10"
+          }
+        },
+        "loads": [
+          {
+            "id": "U2",
+            "positive": {
+              "net": "VPD",
+              "ref": "C12",
+              "pin": "1",
+              "radiusMm": 0.41,
+              "layer": 1,
+              "x": 43.949619999999996,
+              "y": 27.376119999999997,
+              "padId": "be583e18af6a918ep17"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "C12",
+              "pin": "2",
+              "radiusMm": 0.41,
+              "layer": 1,
+              "x": 43.949619999999996,
+              "y": 30.32506,
+              "padId": "be583e18af6a918ep18"
+            },
+            "currentA": 0
+          },
+          {
+            "id": "U3",
+            "positive": {
+              "net": "VPD",
+              "ref": "C22",
+              "pin": "1",
+              "radiusMm": 0.41,
+              "layer": 1,
+              "x": 58.62573999999999,
+              "y": 31.950660000000003,
+              "padId": "cfb8ddc826aaaf51p17"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "C22",
+              "pin": "2",
+              "radiusMm": 0.41,
+              "layer": 1,
+              "x": 55.67426,
+              "y": 31.950660000000003,
+              "padId": "cfb8ddc826aaaf51p18"
+            },
+            "currentA": 0
+          },
+          {
+            "id": "RAW",
+            "positive": {
+              "net": "VPD",
+              "ref": "J3",
+              "pin": "1",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 42.99966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p43"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "J3",
+              "pin": "2",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 48.07966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p44"
+            },
+            "currentA": 0
+          }
+        ],
+        "temperatureC": 20,
+        "viaPlatingMm": 0.025,
+        "meshMm": 0.3
+      },
+      "transferMatrix_mOhm": [
+        [
+          43.66232225086348,
+          42.54138254587381,
+          33.96332587213148
+        ],
+        [
+          42.54138254587359,
+          52.08974286963138,
+          33.99604865132063
+        ],
+        [
+          33.963325872131534,
+          33.996048651320834,
+          34.48850566890038
+        ]
+      ],
+      "meshSensitivity_mOhm": 0.3788451404140929,
+      "refinements": [
+        {
+          "meshMm": 0.64,
+          "matrix_mOhm": [
+            [
+              43.31925620903655,
+              42.23550783900994,
+              33.681143621325155
+            ],
+            [
+              42.23550783900984,
+              51.71089772921729,
+              33.71392763965137
+            ],
+            [
+              33.68114362132518,
+              33.7139276396515,
+              34.20117101790992
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 56813,
+              "elements": 97363,
+              "kclResidualA": 7.415303926450179e-10
+            },
+            {
+              "nodes": 56813,
+              "elements": 97363,
+              "kclResidualA": 7.444049821003773e-10
+            },
+            {
+              "nodes": 56813,
+              "elements": 97363,
+              "kclResidualA": 7.391749434759731e-10
+            }
+          ]
+        },
+        {
+          "meshMm": 0.42,
+          "matrix_mOhm": [
+            [
+              43.66232225086348,
+              42.54138254587381,
+              33.96332587213148
+            ],
+            [
+              42.54138254587359,
+              52.08974286963138,
+              33.99604865132063
+            ],
+            [
+              33.963325872131534,
+              33.996048651320834,
+              34.48850566890038
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 87248,
+              "elements": 157589,
+              "kclResidualA": 2.545414989896244e-10
+            },
+            {
+              "nodes": 87248,
+              "elements": 157589,
+              "kclResidualA": 2.5393420699515445e-10
+            },
+            {
+              "nodes": 87248,
+              "elements": 157589,
+              "kclResidualA": 2.532025700219265e-10
+            }
+          ]
+        }
+      ],
+      "terminalChecks": [
+        {
+          "device": "source",
+          "side": "positive",
+          "net": "VPD",
+          "layer": 1,
+          "x": 25.25014,
+          "y": 11.00074,
+          "contactAreaMm2": 0.04520664292387474,
+          "copperFractionOfDisk": 1.0
+        },
+        {
+          "device": "source",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 25.90038,
+          "y": 10.77468,
+          "contactAreaMm2": 0.03139350203046882,
+          "copperFractionOfDisk": 1.0
+        },
+        {
+          "device": "U2",
+          "side": "positive",
+          "net": "VPD",
+          "layer": 1,
+          "x": 43.949619999999996,
+          "y": 27.376119999999997,
+          "contactAreaMm2": 0.45467044006517415,
+          "copperFractionOfDisk": 0.861567367423098
+        },
+        {
+          "device": "U2",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 43.949619999999996,
+          "y": 30.32506,
+          "contactAreaMm2": 0.45467044006517426,
+          "copperFractionOfDisk": 0.8615673674230983
+        },
+        {
+          "device": "U3",
+          "side": "positive",
+          "net": "VPD",
+          "layer": 1,
+          "x": 58.62573999999999,
+          "y": 31.950660000000003,
+          "contactAreaMm2": 0.4546704400651732,
+          "copperFractionOfDisk": 0.8615673674230983
+        },
+        {
+          "device": "U3",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 55.67426,
+          "y": 31.950660000000003,
+          "contactAreaMm2": 0.4546704400651733,
+          "copperFractionOfDisk": 0.8615673674230985
+        },
+        {
+          "device": "RAW",
+          "side": "positive",
+          "net": "VPD",
+          "layer": 1,
+          "x": 42.99966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308971,
+          "copperFractionOfDisk": 0.33943852196755664
+        },
+        {
+          "device": "RAW",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 48.07966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308971,
+          "copperFractionOfDisk": 0.33943852196755664
+        }
+      ],
+      "nativeCopper": [
+        {
+          "net": "VPD",
+          "layer": 1,
+          "areaMm2": 94.61750463745237,
+          "islands": 6
+        },
+        {
+          "net": "GND",
+          "layer": 1,
+          "areaMm2": 86.25844839320345,
+          "islands": 24
+        },
+        {
+          "net": "VPD",
+          "layer": 15,
+          "areaMm2": 7.876413497262327,
+          "islands": 12
+        },
+        {
+          "net": "GND",
+          "layer": 15,
+          "areaMm2": 2922.7786651857214,
+          "islands": 1
+        },
+        {
+          "net": "VPD",
+          "layer": 16,
+          "areaMm2": 40.59258165488515,
+          "islands": 10
+        },
+        {
+          "net": "GND",
+          "layer": 16,
+          "areaMm2": 21.85542874169674,
+          "islands": 88
+        },
+        {
+          "net": "VPD",
+          "layer": 2,
+          "areaMm2": 9.117769183238941,
+          "islands": 12
+        },
+        {
+          "net": "GND",
+          "layer": 2,
+          "areaMm2": 2967.0399347324674,
+          "islands": 1
+        }
+      ],
+      "omittedGroundSlotBarrels": [
+        {
+          "net": "GND",
+          "x": 14.320000000000004,
+          "y": 2.599999999999998,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 14.319999999999991,
+          "y": 6.399999999999999,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000008,
+          "y": 2.6000000000000014,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000005,
+          "y": 6.400000000000001,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        }
+      ]
+    },
+    "VOUT5": {
+      "terminals": {
+        "source": {
+          "voltageV": 5,
+          "positive": {
+            "net": "VOUT5",
+            "ref": "C14",
+            "pin": "1",
+            "radiusMm": 0.41,
+            "layer": 1,
+            "x": 30.37586,
+            "y": 29.64942,
+            "padId": "d08b7fbd926ae7cfp17"
+          },
+          "negative": {
+            "net": "GND",
+            "ref": "C14",
+            "pin": "2",
+            "radiusMm": 0.41,
+            "layer": 1,
+            "x": 27.42438,
+            "y": 29.64942,
+            "padId": "d08b7fbd926ae7cfp18"
+          }
+        },
+        "loads": [
+          {
+            "id": "VOUT5",
+            "positive": {
+              "net": "VOUT5",
+              "ref": "J3",
+              "pin": "3",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 53.15966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p45"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "J3",
+              "pin": "2",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 48.07966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p44"
+            },
+            "currentA": 0
+          }
+        ],
+        "temperatureC": 20,
+        "viaPlatingMm": 0.025,
+        "meshMm": 0.3
+      },
+      "transferMatrix_mOhm": [
+        [
+          29.194405644693898
+        ]
+      ],
+      "meshSensitivity_mOhm": 0.12404374835143983,
+      "refinements": [
+        {
+          "meshMm": 0.64,
+          "matrix_mOhm": [
+            [
+              29.070361896342458
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 54270,
+              "elements": 93705,
+              "kclResidualA": 2.6043167622447072e-11
+            }
+          ]
+        },
+        {
+          "meshMm": 0.42,
+          "matrix_mOhm": [
+            [
+              29.194405644693898
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 84490,
+              "elements": 153516,
+              "kclResidualA": 8.947575759812739e-12
+            }
+          ]
+        }
+      ],
+      "terminalChecks": [
+        {
+          "device": "source",
+          "side": "positive",
+          "net": "VOUT5",
+          "layer": 1,
+          "x": 30.37586,
+          "y": 29.64942,
+          "contactAreaMm2": 0.4546704400651743,
+          "copperFractionOfDisk": 0.8615673674230984
+        },
+        {
+          "device": "source",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 27.42438,
+          "y": 29.64942,
+          "contactAreaMm2": 0.4546704400651743,
+          "copperFractionOfDisk": 0.8615673674230986
+        },
+        {
+          "device": "VOUT5",
+          "side": "positive",
+          "net": "VOUT5",
+          "layer": 1,
+          "x": 53.15966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308971,
+          "copperFractionOfDisk": 0.33943852196755686
+        },
+        {
+          "device": "VOUT5",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 48.07966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308971,
+          "copperFractionOfDisk": 0.33943852196755664
+        }
+      ],
+      "nativeCopper": [
+        {
+          "net": "VOUT5",
+          "layer": 1,
+          "areaMm2": 19.711724870673816,
+          "islands": 5
+        },
+        {
+          "net": "GND",
+          "layer": 1,
+          "areaMm2": 86.25844839320345,
+          "islands": 24
+        },
+        {
+          "net": "VOUT5",
+          "layer": 15,
+          "areaMm2": 8.192327745221522,
+          "islands": 6
+        },
+        {
+          "net": "GND",
+          "layer": 15,
+          "areaMm2": 2922.7786651857214,
+          "islands": 1
+        },
+        {
+          "net": "VOUT5",
+          "layer": 16,
+          "areaMm2": 81.9294121703589,
+          "islands": 2
+        },
+        {
+          "net": "GND",
+          "layer": 16,
+          "areaMm2": 21.85542874169674,
+          "islands": 88
+        },
+        {
+          "net": "VOUT5",
+          "layer": 2,
+          "areaMm2": 4.9723704818721,
+          "islands": 7
+        },
+        {
+          "net": "GND",
+          "layer": 2,
+          "areaMm2": 2967.0399347324674,
+          "islands": 1
+        }
+      ],
+      "omittedGroundSlotBarrels": [
+        {
+          "net": "GND",
+          "x": 14.320000000000004,
+          "y": 2.599999999999998,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 14.319999999999991,
+          "y": 6.399999999999999,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000008,
+          "y": 2.6000000000000014,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000005,
+          "y": 6.400000000000001,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        }
+      ]
+    },
+    "VOUT3V3": {
+      "terminals": {
+        "source": {
+          "voltageV": 5,
+          "positive": {
+            "net": "VOUT3V3",
+            "ref": "C24",
+            "pin": "1",
+            "radiusMm": 0.41,
+            "layer": 1,
+            "x": 56.3499,
+            "y": 18.37436,
+            "padId": "7e586a354819705fp17"
+          },
+          "negative": {
+            "net": "GND",
+            "ref": "C24",
+            "pin": "2",
+            "radiusMm": 0.41,
+            "layer": 1,
+            "x": 56.3499,
+            "y": 15.425419999999999,
+            "padId": "7e586a354819705fp18"
+          }
+        },
+        "loads": [
+          {
+            "id": "VOUT3V3",
+            "positive": {
+              "net": "VOUT3V3",
+              "ref": "J3",
+              "pin": "4",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 58.23966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p46"
+            },
+            "negative": {
+              "net": "GND",
+              "ref": "J3",
+              "pin": "2",
+              "radiusMm": 0.8,
+              "layer": 1,
+              "x": 48.07966,
+              "y": 5.00126,
+              "padId": "d83a7bade5ef4455p44"
+            },
+            "currentA": 0
+          }
+        ],
+        "temperatureC": 20,
+        "viaPlatingMm": 0.025,
+        "meshMm": 0.3
+      },
+      "transferMatrix_mOhm": [
+        [
+          9.637810072640132
+        ]
+      ],
+      "meshSensitivity_mOhm": 0.10357735646324251,
+      "refinements": [
+        {
+          "meshMm": 0.64,
+          "matrix_mOhm": [
+            [
+              9.53423271617689
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 53759,
+              "elements": 92789,
+              "kclResidualA": 1.8438806037579525e-11
+            }
+          ]
+        },
+        {
+          "meshMm": 0.42,
+          "matrix_mOhm": [
+            [
+              9.637810072640132
+            ]
+          ],
+          "solver": [
+            {
+              "nodes": 83684,
+              "elements": 152043,
+              "kclResidualA": 6.943778885215579e-12
+            }
+          ]
+        }
+      ],
+      "terminalChecks": [
+        {
+          "device": "source",
+          "side": "positive",
+          "net": "VOUT3V3",
+          "layer": 1,
+          "x": 56.3499,
+          "y": 18.37436,
+          "contactAreaMm2": 0.45467044006517415,
+          "copperFractionOfDisk": 0.861567367423098
+        },
+        {
+          "device": "source",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 56.3499,
+          "y": 15.425419999999999,
+          "contactAreaMm2": 0.45467044006517343,
+          "copperFractionOfDisk": 0.8615673674230981
+        },
+        {
+          "device": "VOUT3V3",
+          "side": "positive",
+          "net": "VOUT3V3",
+          "layer": 1,
+          "x": 58.23966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308973,
+          "copperFractionOfDisk": 0.33943852196755697
+        },
+        {
+          "device": "VOUT3V3",
+          "side": "negative",
+          "net": "GND",
+          "layer": 1,
+          "x": 48.07966,
+          "y": 5.00126,
+          "contactAreaMm2": 0.6819944914308971,
+          "copperFractionOfDisk": 0.33943852196755664
+        }
+      ],
+      "nativeCopper": [
+        {
+          "net": "VOUT3V3",
+          "layer": 1,
+          "areaMm2": 18.79254246248042,
+          "islands": 4
+        },
+        {
+          "net": "GND",
+          "layer": 1,
+          "areaMm2": 86.25844839320345,
+          "islands": 24
+        },
+        {
+          "net": "VOUT3V3",
+          "layer": 15,
+          "areaMm2": 4.846719391834786,
+          "islands": 6
+        },
+        {
+          "net": "GND",
+          "layer": 15,
+          "areaMm2": 2922.7786651857214,
+          "islands": 1
+        },
+        {
+          "net": "VOUT3V3",
+          "layer": 16,
+          "areaMm2": 30.66203017837134,
+          "islands": 2
+        },
+        {
+          "net": "GND",
+          "layer": 16,
+          "areaMm2": 21.85542874169674,
+          "islands": 88
+        },
+        {
+          "net": "VOUT3V3",
+          "layer": 2,
+          "areaMm2": 6.299512315834081,
+          "islands": 5
+        },
+        {
+          "net": "GND",
+          "layer": 2,
+          "areaMm2": 2967.0399347324674,
+          "islands": 1
+        }
+      ],
+      "omittedGroundSlotBarrels": [
+        {
+          "net": "GND",
+          "x": 14.320000000000004,
+          "y": 2.599999999999998,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 14.319999999999991,
+          "y": 6.399999999999999,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000008,
+          "y": 2.6000000000000014,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        },
+        {
+          "net": "GND",
+          "x": 5.680000000000005,
+          "y": 6.400000000000001,
+          "layers": [
+            1,
+            15,
+            16,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Copper-only DC resistance at 20 C from actual Gerber, drill and IPC islands.",
+    "VBUS current splits equally between the two USB contact pairs in this model.",
+    "Buck input ports are at the bulk capacitors. Output ports are at the first output capacitor to J3.",
+    "Parallel grounded USB mounting-slot barrels omitted. Circular plated via and through-hole barrels included.",
+    "Transfer matrices are within each rail/return system; the reduced model uses self resistance unless explicitly stated."
+  ],
+  "thermalGeometry": {
+    "boardThicknessMm": 1.6200150039999999,
+    "bottomGroundAreaMm2": 2967.0399347324674,
+    "viaHoleDiametersMm": {
+      "U2": [
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997
+      ],
+      "U3": [
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997,
+        0.19999959999999997
+      ]
+    }
+  }
+}

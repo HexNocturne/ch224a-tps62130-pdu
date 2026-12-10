@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "energy conservation and PCB loss aggregation across all six cases",
+    "eFuse tolerance lowers the trip threshold",
+    "nominal 9 V cannot sustain 3 A + 3 A",
+    "missing 12 V PDO remains unavailable",
+    "weak adapter does not inherit connector current limit",
+    "negative trace resistance is rejected",
+    "extracted matrix and branch fields must agree"
+  ]
+}

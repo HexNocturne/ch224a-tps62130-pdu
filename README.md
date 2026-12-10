@@ -30,6 +30,10 @@
 
 网表与铜形验证使用嘉立创 EDA 专业版 4.1.128。首板仍需实测 PD 协商、负载阶跃、温升和磁耦合。盘中热孔提交制造前应在订单中明确树脂填孔、磨平和盖铜。随库 CAM 文件用于复核此版铜与钻孔。
 
+## 双路降压仿真
+
+已从同一次 EDA 原生采集核验冷启动、六向 PD 切档、两路纹波与负载阶跃，并按实际铜阻计算持续负载和温升。12 V、15 V 在 25 °C 标称模型中可带两路各 3 A。9 V 档的持续等流上限约 2.67 A/路。PG 撤销和 VPD 保持电荷会延迟降档重启。实物验收指标见完整结果。[波形、模型和复算入口](simulation/README.md)
+
 ## 复验
 
 从工程根目录执行。readback 在工程临时副本上启动 EDA，保存原理图和 PCB 的实际网表、逐脚比对、原生 ERC/DRC 以及电源拓扑核验。DRC 有未解决项目时它返回非零。主机策略回归的构建命令见固件说明。
@@ -41,4 +45,6 @@ python3 tests/readback.py --skill "$skill_dir" --cli "$eda_cli" \
   --probe-thermal-rules --out rerun-001
 ~~~
 
-本版由 [jlc-pcb-cli 9138749](https://github.com/HexNocturne/jlc-pcb-cli/commit/91387493ab35662406fdb8fbbf78491cccfefb01) 复验。临时副本中的区外对照孔触发了孔径与孔距检查，原板的 ERC、DRC 均为 0。
+布局由 [jlc-pcb-cli 9138749](https://github.com/HexNocturne/jlc-pcb-cli/commit/91387493ab35662406fdb8fbbf78491cccfefb01) 复验。临时副本中的区外对照孔触发了孔径与孔距检查，原板的 ERC、DRC 均为 0。
+
+双路降压仿真使用 [jlc-pcb-cli 4a2995a](https://github.com/HexNocturne/jlc-pcb-cli/commit/4a2995a244d985790062b8bf1d6a78df65f461fa)。
