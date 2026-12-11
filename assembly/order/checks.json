@@ -1,0 +1,28 @@
+{
+  "format": "JLC SMT BOM and CPL CSV",
+  "pcbUuid": "9839221e0e4b2664",
+  "units": "mm",
+  "angle": "native EDA degrees",
+  "baselineSha256": {
+    "BOM.tsv": "dd0cb3e07a75fd06ae75e27c44e4a9e4af4c4c1ad7ac0a64a6f9d857892de9d9",
+    "CPL.tsv": "5097d1b1ba6d44ec12ddf975536e5b928a6f223ebbe4c184ae9180b94512cd69",
+    "gerber.zip": "540f570f6a542550c9406a784b7db984ec6da1b27be8b9986be1902317cd45ee",
+    "board.356": "de8ab85db742005fb7a49474338bca20aac174db884dfdcb7ae9a8e87b1ccd07"
+  },
+  "outputSha256": {
+    "BOM.csv": "4a4b8241ef362fc3b4f7d5d550e8d7805de83ec9806600ebb009cfce198963be",
+    "CPL.csv": "b695481a1a1951ca90ca4afb9a4f1e4bfe3bb7103d2abf382f55f1430977849c",
+    "separate-process.csv": "138a6742d20dca081fe7d76fa8fcd91b528937d74c072e77035c76ac54b3a0ba"
+  },
+  "bomLines": 44,
+  "placementReferences": 75,
+  "cCodes": 44,
+  "separateReferences": {
+    "J1": "mixedMount",
+    "J2": "throughHole",
+    "J3": "throughHole",
+    "SW1": "throughHole",
+    "TP1": "boardOnly"
+  },
+  "status": "passed"
+}

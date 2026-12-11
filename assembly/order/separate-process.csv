@@ -1,0 +1,6 @@
+﻿Designator,Mount,MPN,嘉立创元件编号,Footprint,Notes
+J1,mixedMount,USB4125-GF-A,C3151650,USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,有贴片信号脚和四个金属化槽壳脚。核对混合装配安排。
+J2,throughHole,TSW-103-07-G-S,C3335811,PinHeader_1x03_P2.54mm_Vertical,
+J3,throughHole,1715747,C5443561,"TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",四位 5.08 mm。排除三位 1715734。
+SW1,throughHole,76SC02T,,Grayhill_76SC02T,双路 SPDT 通孔拨码。CLI 未找到该订货号，按原厂料号采购。
+TP1,boardOnly,,,TestPoint_Pad_D1.5mm,裸露编程焊盘，无独立物料。

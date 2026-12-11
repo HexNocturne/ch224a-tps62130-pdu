@@ -10,6 +10,8 @@
 
 原生 BOM 与 CPL 均覆盖 80 个位号，装配核验无差异。分类为 **75 个 SMT、1 个混合安装、3 个通孔、1 个裸铜焊盘**。J1 有 6 个贴片信号触点和 4 个通孔壳脚槽，需在 SMT 工单中确认壳脚的工序。J2、J3 和 SW1 属于通孔装配。J3 保留 4 位、5.08 mm 的凤凰端子规格。选型表供装配审核，下单前按嘉立创 SMT 选型和实际库存、钢网及代贴工序核实。 [J3 原厂规格](https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-4-508-1715747)
 
+写入商城编号的 Rev B 原生文件、上传格式 BOM/CPL 和本次库存核验见 [SMT 下单文件](order/README.md)。本页的 `native/` 保留装配预览生成时的输入快照。
+
 ## 配准与模型
 
 预览按同一次原生导出的 BOM、CPL、Gerber、钻孔、IPC-D-356A 和 1.62 mm 叠层生成。独立生产 DFM 复查通过。79 个实体件均有模型。U1、U2、U3、U4、L1 和 L2 使用按所选 C 编号关联的 EasyEDA 模型，核对模型首脚与板上方向以及 58 个端子和散热盘编号对应的阻焊开窗。其余封装采用 KiCad 封装模型，SW1 依据原厂机械图按尺寸近似。图中颜色和丝印字符供辨认，实际物料应以供应商交付为准。 [配准记录](registration.json) · [同版导出记录](native/assembly.json) · [生产 DFM](native/production-dfm.json)

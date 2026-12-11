@@ -27,11 +27,11 @@ CH224A 撤销 PG 时，Rev B 的 470 Ω 支路泄放 VPD，并通过 Q5 拉低 e
 
 ![Rev B 已贴件斜视预览](assembly/assembly-oblique.png)
 
-[装配顶视](assembly/assembly-top.png) · [商城选型表](assembly/parts.tsv) · [装配来源与复现](assembly/README.md)
+[装配顶视](assembly/assembly-top.png) · [商城选型表](assembly/parts.tsv) · [SMT 下单文件与缺料清单](assembly/order/README.md)
 
 四层板，70 × 46 mm，标称厚度 1.62 mm，外层 1 oz、内层 0.5 oz。两电感轴向相差 90°。U1、U2、U3 的 4×4 阵列均为 0.20 mm 孔、0.36 mm 盘、0.40 mm 节距，分别绑定局部规则。U2/U3 周边各加 10 个常规接地缝合孔。下单时将盘中热孔明确为树脂填孔、磨平和盖铜。
 
-Rev B 的原生 ERC 和 DRC 均为 0。原理图与 PCB 的 80 个器件、242 个引脚一致。Gerber、Excellon 和 IPC 的独立交叉核验通过。[逐脚比对](verification/pin-compare.json) · [布局核验](verification/buck-layout.json) · [DFM 报告](verification/production-dfm.json)
+原理图和 PCB 已回填 78 个确认的商城编号，另为 SW1 写入制造商订货号。冷启动后电气 ERC 和 PCB DRC 均为 0，原理图有 3 组料号属性匹配告警。原理图与 PCB 的 80 个位号、242 个引脚一致。Gerber、Excellon 和 IPC 的交叉核验通过。 [料号回填报告](assembly/order/backfill.json) · [布局核验](verification/buck-layout.json) · [DFM 报告](assembly/order/production-dfm.json)
 
 ## 复验
 

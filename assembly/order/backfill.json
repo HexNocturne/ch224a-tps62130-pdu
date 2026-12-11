@@ -1,0 +1,900 @@
+{
+  "status": "passed",
+  "targetPcb": "9839221e0e4b2664",
+  "project": "project/PDU.eprj3",
+  "references": 79,
+  "cCodeReferences": 78,
+  "nativePinComparison": {
+    "status": "passed",
+    "schematicRefs": 80,
+    "pcbRefs": 80,
+    "schematicPins": 242,
+    "pcbPins": 242,
+    "errors": [],
+    "differences": []
+  },
+  "baselineErcCount": 0,
+  "ercCount": 3,
+  "otherErcCount": 0,
+  "procurementErcWarnings": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "4af78deec9870c3f",
+          "sheet": "99075b1877b1ef07",
+          "name": "J1($1I1)"
+        },
+        {
+          "primitiveId": "91413b69ce45e267",
+          "sheet": "99075b1877b1ef07",
+          "name": "U1($1I2)"
+        },
+        {
+          "primitiveId": "33beffa612c1a680",
+          "sheet": "99075b1877b1ef07",
+          "name": "C1($1I3)"
+        },
+        {
+          "primitiveId": "b9562f557adbe4ae",
+          "sheet": "99075b1877b1ef07",
+          "name": "R1($1I5)"
+        },
+        {
+          "primitiveId": "146efecda3ff08c5",
+          "sheet": "99075b1877b1ef07",
+          "name": "R2($1I6)"
+        },
+        {
+          "primitiveId": "f96ca726c7ceba68",
+          "sheet": "99075b1877b1ef07",
+          "name": "R3($1I7)"
+        },
+        {
+          "primitiveId": "914b09fce618ec3e",
+          "sheet": "99075b1877b1ef07",
+          "name": "Q1($1I8)"
+        },
+        {
+          "primitiveId": "598394432a7ebc4b",
+          "sheet": "99075b1877b1ef07",
+          "name": "R4($1I9)"
+        },
+        {
+          "primitiveId": "9e60a56d84cb41e6",
+          "sheet": "99075b1877b1ef07",
+          "name": "R5($1I10)"
+        },
+        {
+          "primitiveId": "df88a05dfa5bcdae",
+          "sheet": "99075b1877b1ef07",
+          "name": "R6($1I11)"
+        },
+        {
+          "primitiveId": "9ae2c39c502659a2",
+          "sheet": "99075b1877b1ef07",
+          "name": "R7($1I12)"
+        },
+        {
+          "primitiveId": "0d0717d2eba9c285",
+          "sheet": "99075b1877b1ef07",
+          "name": "J2($1I13)"
+        },
+        {
+          "primitiveId": "d83a7bade5ef4455",
+          "sheet": "99075b1877b1ef07",
+          "name": "J3($1I14)"
+        },
+        {
+          "primitiveId": "204aa91b00880c56",
+          "sheet": "99075b1877b1ef07",
+          "name": "U5($1I15)"
+        },
+        {
+          "primitiveId": "4ca0f9f60bf13024",
+          "sheet": "99075b1877b1ef07",
+          "name": "C40($1I16)"
+        },
+        {
+          "primitiveId": "79502b2a2475bee8",
+          "sheet": "99075b1877b1ef07",
+          "name": "Q2($1I18)"
+        },
+        {
+          "primitiveId": "186af0e56cadf1f3",
+          "sheet": "99075b1877b1ef07",
+          "name": "R40($1I19)"
+        },
+        {
+          "primitiveId": "c37a2078942eb3e6",
+          "sheet": "99075b1877b1ef07",
+          "name": "R42($1I20)"
+        },
+        {
+          "primitiveId": "008f61a5205d3e89",
+          "sheet": "99075b1877b1ef07",
+          "name": "Q3($1I21)"
+        },
+        {
+          "primitiveId": "7168ea37d49ed879",
+          "sheet": "99075b1877b1ef07",
+          "name": "R41($1I22)"
+        },
+        {
+          "primitiveId": "aadd73ce6f68e073",
+          "sheet": "99075b1877b1ef07",
+          "name": "R43($1I23)"
+        },
+        {
+          "primitiveId": "e43244a8cbc0a702",
+          "sheet": "99075b1877b1ef07",
+          "name": "C41($1I25)"
+        },
+        {
+          "primitiveId": "5368dfa2fb6f02d2",
+          "sheet": "99075b1877b1ef07",
+          "name": "C42($1I26)"
+        },
+        {
+          "primitiveId": "7b7306668e22cc29",
+          "sheet": "99075b1877b1ef07",
+          "name": "U4($1I27)"
+        },
+        {
+          "primitiveId": "62e5877f80bab197",
+          "sheet": "99075b1877b1ef07",
+          "name": "R30($1I28)"
+        },
+        {
+          "primitiveId": "1360835c3429098d",
+          "sheet": "99075b1877b1ef07",
+          "name": "R31($1I29)"
+        },
+        {
+          "primitiveId": "82ea7f824e51420d",
+          "sheet": "99075b1877b1ef07",
+          "name": "R32($1I30)"
+        },
+        {
+          "primitiveId": "af1f3f740643c4d2",
+          "sheet": "99075b1877b1ef07",
+          "name": "R33($1I31)"
+        },
+        {
+          "primitiveId": "b8a21fe1494c6464",
+          "sheet": "99075b1877b1ef07",
+          "name": "R34($1I32)"
+        },
+        {
+          "primitiveId": "249b4eedfe19bcc2",
+          "sheet": "99075b1877b1ef07",
+          "name": "R35($1I33)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "f35d7c298f12d5a8",
+          "sheet": "99075b1877b1ef07",
+          "name": "R36($1I34)"
+        },
+        {
+          "primitiveId": "32342ec17f6214f5",
+          "sheet": "99075b1877b1ef07",
+          "name": "R37($1I35)"
+        },
+        {
+          "primitiveId": "b270d8d7acfa4a97",
+          "sheet": "99075b1877b1ef07",
+          "name": "C30($1I36)"
+        },
+        {
+          "primitiveId": "7693397cd0147a97",
+          "sheet": "99075b1877b1ef07",
+          "name": "U2($1I37)"
+        },
+        {
+          "primitiveId": "4fbb38af69e1478d",
+          "sheet": "99075b1877b1ef07",
+          "name": "C11($1I38)"
+        },
+        {
+          "primitiveId": "be583e18af6a918e",
+          "sheet": "99075b1877b1ef07",
+          "name": "C12($1I39)"
+        },
+        {
+          "primitiveId": "1d472edadcd24df1",
+          "sheet": "99075b1877b1ef07",
+          "name": "C13($1I40)"
+        },
+        {
+          "primitiveId": "d08b7fbd926ae7cf",
+          "sheet": "99075b1877b1ef07",
+          "name": "C14($1I41)"
+        },
+        {
+          "primitiveId": "dba1e19f7c9ee074",
+          "sheet": "99075b1877b1ef07",
+          "name": "C15($1I42)"
+        },
+        {
+          "primitiveId": "4e43164be48c2427",
+          "sheet": "99075b1877b1ef07",
+          "name": "C16($1I43)"
+        },
+        {
+          "primitiveId": "5cc16f4c40204e7b",
+          "sheet": "99075b1877b1ef07",
+          "name": "L1($1I44)"
+        },
+        {
+          "primitiveId": "e67b55cd13c67be3",
+          "sheet": "99075b1877b1ef07",
+          "name": "R11($1I45)"
+        },
+        {
+          "primitiveId": "69a5cd69526f45a8",
+          "sheet": "99075b1877b1ef07",
+          "name": "R12($1I46)"
+        },
+        {
+          "primitiveId": "46fa87a4cf0c890e",
+          "sheet": "99075b1877b1ef07",
+          "name": "U3($1I47)"
+        },
+        {
+          "primitiveId": "e21b4f5f95e7e8ec",
+          "sheet": "99075b1877b1ef07",
+          "name": "C21($1I48)"
+        },
+        {
+          "primitiveId": "cfb8ddc826aaaf51",
+          "sheet": "99075b1877b1ef07",
+          "name": "C22($1I49)"
+        },
+        {
+          "primitiveId": "f9bb5cc2b1d54bbf",
+          "sheet": "99075b1877b1ef07",
+          "name": "C23($1I50)"
+        },
+        {
+          "primitiveId": "7e586a354819705f",
+          "sheet": "99075b1877b1ef07",
+          "name": "C24($1I51)"
+        },
+        {
+          "primitiveId": "184b31dd51a26967",
+          "sheet": "99075b1877b1ef07",
+          "name": "C25($1I52)"
+        },
+        {
+          "primitiveId": "6ec51a73f4bb8a40",
+          "sheet": "99075b1877b1ef07",
+          "name": "C26($1I53)"
+        },
+        {
+          "primitiveId": "4f4bc9e7a1414773",
+          "sheet": "99075b1877b1ef07",
+          "name": "L2($1I54)"
+        },
+        {
+          "primitiveId": "e9e4213fdd611bba",
+          "sheet": "99075b1877b1ef07",
+          "name": "R21($1I55)"
+        },
+        {
+          "primitiveId": "f5a14f3b56100439",
+          "sheet": "99075b1877b1ef07",
+          "name": "R22($1I56)"
+        },
+        {
+          "primitiveId": "38bad34488b7f73d",
+          "sheet": "99075b1877b1ef07",
+          "name": "C17($1I57)"
+        },
+        {
+          "primitiveId": "7646f0783bd4637a",
+          "sheet": "99075b1877b1ef07",
+          "name": "C18($1I58)"
+        },
+        {
+          "primitiveId": "b2c1c80c36ce7002",
+          "sheet": "99075b1877b1ef07",
+          "name": "C27($1I59)"
+        },
+        {
+          "primitiveId": "619001bf0a954304",
+          "sheet": "99075b1877b1ef07",
+          "name": "C28($1I60)"
+        },
+        {
+          "primitiveId": "9825cb6029a527fa",
+          "sheet": "99075b1877b1ef07",
+          "name": "U7($1I61)"
+        },
+        {
+          "primitiveId": "0a3688189187ae8f",
+          "sheet": "99075b1877b1ef07",
+          "name": "U8($1I62)"
+        },
+        {
+          "primitiveId": "c3d261f88743500c",
+          "sheet": "99075b1877b1ef07",
+          "name": "U9($1I63)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "5ff1af09c58bf327",
+          "sheet": "99075b1877b1ef07",
+          "name": "Q4($1I64)"
+        },
+        {
+          "primitiveId": "fe06baf965b43879",
+          "sheet": "99075b1877b1ef07",
+          "name": "Q5($1I65)"
+        },
+        {
+          "primitiveId": "3f98d6fad3668162",
+          "sheet": "99075b1877b1ef07",
+          "name": "R50($1I66)"
+        },
+        {
+          "primitiveId": "6f885b5762077781",
+          "sheet": "99075b1877b1ef07",
+          "name": "R51($1I67)"
+        },
+        {
+          "primitiveId": "0342a9f516c36179",
+          "sheet": "99075b1877b1ef07",
+          "name": "R52($1I68)"
+        },
+        {
+          "primitiveId": "2e6d433b3674dec8",
+          "sheet": "99075b1877b1ef07",
+          "name": "R53($1I69)"
+        },
+        {
+          "primitiveId": "3c0024796c5cc596",
+          "sheet": "99075b1877b1ef07",
+          "name": "R54($1I70)"
+        },
+        {
+          "primitiveId": "bc4894884083c442",
+          "sheet": "99075b1877b1ef07",
+          "name": "R55($1I71)"
+        },
+        {
+          "primitiveId": "c0ca030517bae0ee",
+          "sheet": "99075b1877b1ef07",
+          "name": "R56($1I72)"
+        },
+        {
+          "primitiveId": "033f53048d52557c",
+          "sheet": "99075b1877b1ef07",
+          "name": "R57($1I73)"
+        },
+        {
+          "primitiveId": "91b587eb9fa35bda",
+          "sheet": "99075b1877b1ef07",
+          "name": "R58($1I74)"
+        },
+        {
+          "primitiveId": "00349218e33311dd",
+          "sheet": "99075b1877b1ef07",
+          "name": "R59($1I75)"
+        },
+        {
+          "primitiveId": "3d4959e324dca4f0",
+          "sheet": "99075b1877b1ef07",
+          "name": "C50($1I76)"
+        },
+        {
+          "primitiveId": "0eb26eaa02a5f682",
+          "sheet": "99075b1877b1ef07",
+          "name": "C51($1I77)"
+        },
+        {
+          "primitiveId": "86981108b92c0d3b",
+          "sheet": "99075b1877b1ef07",
+          "name": "C52($1I78)"
+        },
+        {
+          "primitiveId": "9e19922f5d5e6260",
+          "sheet": "99075b1877b1ef07",
+          "name": "C53($1I79)"
+        },
+        {
+          "primitiveId": "42a9763426040292",
+          "sheet": "99075b1877b1ef07",
+          "name": "C54($1I80)"
+        }
+      ]
+    }
+  ],
+  "drcCount": 0,
+  "pcbDesignDataUnchanged": true,
+  "parts": {
+    "C1": {
+      "Manufacturer Part": "CL21B105KBFNNNE",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C28323",
+      "Supplier": "LCSC"
+    },
+    "C41": {
+      "Manufacturer Part": "CL21B105KBFNNNE",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C28323",
+      "Supplier": "LCSC"
+    },
+    "C11": {
+      "Manufacturer Part": "CL10B104KB8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1591",
+      "Supplier": "LCSC"
+    },
+    "C13": {
+      "Manufacturer Part": "CL10B104KB8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1591",
+      "Supplier": "LCSC"
+    },
+    "C21": {
+      "Manufacturer Part": "CL10B104KB8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1591",
+      "Supplier": "LCSC"
+    },
+    "C23": {
+      "Manufacturer Part": "CL10B104KB8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1591",
+      "Supplier": "LCSC"
+    },
+    "C12": {
+      "Manufacturer Part": "GRM32ER7YA106KA12L",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C97973",
+      "Supplier": "LCSC"
+    },
+    "C22": {
+      "Manufacturer Part": "GRM32ER7YA106KA12L",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C97973",
+      "Supplier": "LCSC"
+    },
+    "C14": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C15": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C17": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C18": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C24": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C25": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C27": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C28": {
+      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer": "TDK",
+      "Supplier Part": "C2181925",
+      "Supplier": "LCSC"
+    },
+    "C16": {
+      "Manufacturer Part": "GRM1885C1H682JA01D",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C162241",
+      "Supplier": "LCSC"
+    },
+    "C26": {
+      "Manufacturer Part": "GRM1885C1H682JA01D",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C162241",
+      "Supplier": "LCSC"
+    },
+    "C30": {
+      "Manufacturer Part": "GRM1885C1H332JA01D",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C77036",
+      "Supplier": "LCSC"
+    },
+    "C40": {
+      "Manufacturer Part": "CL10B104KA8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1590",
+      "Supplier": "LCSC"
+    },
+    "C50": {
+      "Manufacturer Part": "CL10B104KA8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1590",
+      "Supplier": "LCSC"
+    },
+    "C51": {
+      "Manufacturer Part": "CL10B104KA8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1590",
+      "Supplier": "LCSC"
+    },
+    "C52": {
+      "Manufacturer Part": "CL10B104KA8NNNC",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C1590",
+      "Supplier": "LCSC"
+    },
+    "C42": {
+      "Manufacturer Part": "CL21B225KOFNNNE",
+      "Manufacturer": "SAMSUNG(三星)",
+      "Supplier Part": "C28234",
+      "Supplier": "LCSC"
+    },
+    "C53": {
+      "Manufacturer Part": "GRM31C5C1E104JA01L",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C426117",
+      "Supplier": "LCSC"
+    },
+    "C54": {
+      "Manufacturer Part": "GRM1885C1H102JA01D",
+      "Manufacturer": "muRata(村田)",
+      "Supplier Part": "C77026",
+      "Supplier": "LCSC"
+    },
+    "J1": {
+      "Manufacturer Part": "USB4125-GF-A",
+      "Manufacturer": "GCT",
+      "Supplier Part": "C3151650",
+      "Supplier": "LCSC"
+    },
+    "J2": {
+      "Manufacturer Part": "TSW-103-07-G-S",
+      "Manufacturer": "SAMTEC",
+      "Supplier Part": "C3335811",
+      "Supplier": "LCSC"
+    },
+    "J3": {
+      "Manufacturer Part": "1715747",
+      "Manufacturer": "Phoenix Contact(菲尼克斯)",
+      "Supplier Part": "C5443561",
+      "Supplier": "LCSC"
+    },
+    "L1": {
+      "Manufacturer Part": "XAL5030-222MEC",
+      "Manufacturer": "Coilcraft(线艺)",
+      "Supplier Part": "C920280",
+      "Supplier": "LCSC"
+    },
+    "L2": {
+      "Manufacturer Part": "XAL5030-222MEC",
+      "Manufacturer": "Coilcraft(线艺)",
+      "Supplier Part": "C920280",
+      "Supplier": "LCSC"
+    },
+    "Q1": {
+      "Manufacturer Part": "MMBT3906LT1G",
+      "Manufacturer": "onsemi(安森美)",
+      "Supplier Part": "C53444",
+      "Supplier": "LCSC"
+    },
+    "Q2": {
+      "Manufacturer Part": "BSS138",
+      "Manufacturer": "AnBon(安邦)",
+      "Supplier Part": "C193019",
+      "Supplier": "LCSC"
+    },
+    "Q3": {
+      "Manufacturer Part": "BSS138",
+      "Manufacturer": "AnBon(安邦)",
+      "Supplier Part": "C193019",
+      "Supplier": "LCSC"
+    },
+    "Q4": {
+      "Manufacturer Part": "AO3400A",
+      "Manufacturer": "AOS",
+      "Supplier Part": "C20917",
+      "Supplier": "LCSC"
+    },
+    "Q5": {
+      "Manufacturer Part": "2N7002K",
+      "Manufacturer": "onsemi(安森美)",
+      "Supplier Part": "C114458",
+      "Supplier": "LCSC"
+    },
+    "R1": {
+      "Manufacturer Part": "RT0603BRD076K8L",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C861539",
+      "Supplier": "LCSC"
+    },
+    "R2": {
+      "Manufacturer Part": "RT0603BRD07172KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C861162",
+      "Supplier": "LCSC"
+    },
+    "R3": {
+      "Manufacturer Part": "RT0603BRD0732KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C861325",
+      "Supplier": "LCSC"
+    },
+    "R22": {
+      "Manufacturer Part": "RT0603BRD0732KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C861325",
+      "Supplier": "LCSC"
+    },
+    "R4": {
+      "Manufacturer Part": "0603WAF4702T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25819",
+      "Supplier": "LCSC"
+    },
+    "R5": {
+      "Manufacturer Part": "0603WAF1003T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25803",
+      "Supplier": "LCSC"
+    },
+    "R56": {
+      "Manufacturer Part": "0603WAF1003T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25803",
+      "Supplier": "LCSC"
+    },
+    "R58": {
+      "Manufacturer Part": "0603WAF1003T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25803",
+      "Supplier": "LCSC"
+    },
+    "R37": {
+      "Manufacturer Part": "0603WAF1003T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25803",
+      "Supplier": "LCSC"
+    },
+    "R51": {
+      "Manufacturer Part": "0603WAF1003T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25803",
+      "Supplier": "LCSC"
+    },
+    "R6": {
+      "Manufacturer Part": "0603WAF3302T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C4216",
+      "Supplier": "LCSC"
+    },
+    "R7": {
+      "Manufacturer Part": "0603WAF1002T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25804",
+      "Supplier": "LCSC"
+    },
+    "R31": {
+      "Manufacturer Part": "0603WAF1002T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25804",
+      "Supplier": "LCSC"
+    },
+    "R35": {
+      "Manufacturer Part": "0603WAF1002T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25804",
+      "Supplier": "LCSC"
+    },
+    "R53": {
+      "Manufacturer Part": "0603WAF1002T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25804",
+      "Supplier": "LCSC"
+    },
+    "R11": {
+      "Manufacturer Part": "RT0603BRD07105KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C861072",
+      "Supplier": "LCSC"
+    },
+    "R12": {
+      "Manufacturer Part": "RT0603BRD0720KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C723637",
+      "Supplier": "LCSC"
+    },
+    "R21": {
+      "Manufacturer Part": "RT0603BRD07100KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C122538",
+      "Supplier": "LCSC"
+    },
+    "R30": {
+      "Manufacturer Part": "0603WAF5102T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23196",
+      "Supplier": "LCSC"
+    },
+    "R34": {
+      "Manufacturer Part": "0603WAF5102T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23196",
+      "Supplier": "LCSC"
+    },
+    "R32": {
+      "Manufacturer Part": "RT0603BRD07127KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C705722",
+      "Supplier": "LCSC"
+    },
+    "R33": {
+      "Manufacturer Part": "RT0603BRD0710KL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C95204",
+      "Supplier": "LCSC"
+    },
+    "R36": {
+      "Manufacturer Part": "0603WAF1131T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C22833",
+      "Supplier": "LCSC"
+    },
+    "R40": {
+      "Manufacturer Part": "0603WAF4701T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23162",
+      "Supplier": "LCSC"
+    },
+    "R41": {
+      "Manufacturer Part": "0603WAF4701T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23162",
+      "Supplier": "LCSC"
+    },
+    "R42": {
+      "Manufacturer Part": "0603WAF4701T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23162",
+      "Supplier": "LCSC"
+    },
+    "R43": {
+      "Manufacturer Part": "0603WAF4701T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23162",
+      "Supplier": "LCSC"
+    },
+    "R50": {
+      "Manufacturer Part": "0603WAF1004T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C22935",
+      "Supplier": "LCSC"
+    },
+    "R52": {
+      "Manufacturer Part": "0603WAF8202T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C23254",
+      "Supplier": "LCSC"
+    },
+    "R54": {
+      "Manufacturer Part": "0603WAF1782T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C22821",
+      "Supplier": "LCSC"
+    },
+    "R55": {
+      "Manufacturer Part": "0603WAF1000T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C22775",
+      "Supplier": "LCSC"
+    },
+    "R57": {
+      "Manufacturer Part": "0603WAF1001T5E",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C21190",
+      "Supplier": "LCSC"
+    },
+    "R59": {
+      "Manufacturer Part": "RC2512FK-07470RL",
+      "Manufacturer": "YAGEO(国巨)",
+      "Supplier Part": "C513643",
+      "Supplier": "LCSC"
+    },
+    "SW1": {
+      "Manufacturer Part": "76SC02T",
+      "Manufacturer": "Grayhill"
+    },
+    "U1": {
+      "Manufacturer Part": "CH224A",
+      "Manufacturer": "WCH(沁恒)",
+      "Supplier Part": "C42459160",
+      "Supplier": "LCSC"
+    },
+    "U2": {
+      "Manufacturer Part": "TPS62130ARGTR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C337502",
+      "Supplier": "LCSC"
+    },
+    "U3": {
+      "Manufacturer Part": "TPS62130ARGTR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C337502",
+      "Supplier": "LCSC"
+    },
+    "U4": {
+      "Manufacturer Part": "TPS259474ARPWR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C3662807",
+      "Supplier": "LCSC"
+    },
+    "U5": {
+      "Manufacturer Part": "ATTINY402-SSN",
+      "Manufacturer": "MICROCHIP(美国微芯)",
+      "Supplier Part": "C1339884",
+      "Supplier": "LCSC"
+    },
+    "U6": {
+      "Manufacturer Part": "MCP1799T-3302H/TT",
+      "Manufacturer": "Microchip",
+      "Supplier Part": "C5127748",
+      "Supplier": "LCSC"
+    },
+    "U7": {
+      "Manufacturer Part": "TLV7011DBVR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C702117",
+      "Supplier": "LCSC"
+    },
+    "U8": {
+      "Manufacturer Part": "SN74LVC1G123DCUR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C352969",
+      "Supplier": "LCSC"
+    },
+    "U9": {
+      "Manufacturer Part": "SN74LVC1G32DBVR",
+      "Manufacturer": "TI(德州仪器)",
+      "Supplier Part": "C10096",
+      "Supplier": "LCSC"
+    }
+  }
+}

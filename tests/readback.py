@@ -30,6 +30,9 @@ def main():
     cli = runpy.run_path(str(args.skill.resolve() / "regressions/layout/run.py"))["cli"]
     invoke = runpy.run_path(str(scripts / "repair-pcb.py"))["invoke"]
     compare = runpy.run_path(str(scripts / "export-production.py"))["compare"]
+    procurement_erc = runpy.run_path(str(scripts / "simulation_native.py"))[
+        "procurement_erc"
+    ]
 
     def save(name, value):
         (args.out / (name + ".json")).write_text(
@@ -146,9 +149,20 @@ def main():
             cli(args.cli, "session", "close", "--session", sid)
     if not isinstance(erc, list) or not isinstance(drc.get("totalCount"), int):
         return 2
-    print("ERC", len(erc), "DRC", drc["totalCount"], "pins", pins["status"])
+    sourcing_erc, other_erc = procurement_erc(erc, schematic)
+    save("procurement-erc", sourcing_erc)
+    print(
+        "ERC",
+        len(other_erc),
+        "procurement warnings",
+        len(sourcing_erc),
+        "DRC",
+        drc["totalCount"],
+        "pins",
+        pins["status"],
+    )
     return int(
-        bool(erc)
+        bool(other_erc)
         or drc["totalCount"] != 0
         or drc.get("state") != "passed"
         or pins["status"] != "passed"

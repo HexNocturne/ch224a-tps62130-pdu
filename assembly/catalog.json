@@ -618,14 +618,41 @@
   {
     "references": [
       "R5",
-      "R37",
-      "R51",
       "R56",
       "R58"
     ],
-    "quantity": 5,
+    "quantity": 3,
     "mount": "smd",
     "boardValue": "100k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25803",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1003T5E",
+    "footprint": "R0603",
+    "deviceUuid": "40ff282b3d594c33b798d1707d8406cb",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html",
+    "query": "0603WAF1003T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C25803.html"
+  },
+  {
+    "references": [
+      "R37",
+      "R51"
+    ],
+    "quantity": 2,
+    "mount": "smd",
+    "boardValue": "100k 1%",
     "boardFootprint": "R_0603_1608Metric",
     "code": "C25803",
     "manufacturer": "UNI-ROYAL(厚声)",
@@ -677,14 +704,41 @@
   },
   {
     "references": [
-      "R7",
+      "R7"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "10k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25804",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1002T5E",
+    "footprint": "R0603",
+    "deviceUuid": "b948db94476e4027ac8953235755ec96",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+    "model": "R0603",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+    "query": "0603WAF1002T5E",
+    "method": "search",
+    "specifications": {
+      "Supplier Footprint": "0603",
+      "Tolerance": "±1%",
+      "Power(Watts)": "100mW",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C25804.html"
+  },
+  {
+    "references": [
       "R31",
       "R35",
       "R53"
     ],
-    "quantity": 4,
+    "quantity": 3,
     "mount": "smd",
-    "boardValue": "10k",
+    "boardValue": "10k 1%",
     "boardFootprint": "R_0603_1608Metric",
     "code": "C25804",
     "manufacturer": "UNI-ROYAL(厚声)",
