@@ -1,0 +1,5372 @@
+{
+  "revA": {
+    "9-to-12-hold": {
+      "name": "9-to-12-hold",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 12,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 18.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 18.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 19.98,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0707981307902297,
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.884425397408412,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-12-release": {
+      "name": "9-to-12-release",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 12,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 23.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 23.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 24.98,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 81.004,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 81.004,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 82.622,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 82.624,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 84.242,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0590821714990606,
+        "vbus_v": 11.99950294694289,
+        "vpd_v": 11.99947075201616,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 7.3524034493234085,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        32.604,
+        34.224
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-15-hold": {
+      "name": "9-to-15-hold",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 15,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 18.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 18.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 19.98,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.1052590856294844,
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.884425397408412,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-15-release": {
+      "name": "9-to-15-release",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 15,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 23.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 23.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 24.98,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 86.33,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 86.33,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 87.948,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 87.95,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 89.568,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0590821714990606,
+        "vbus_v": 14.99950294694289,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 7.3465134231624445,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        37.93,
+        39.55
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-9-hold": {
+      "name": "12-to-9-hold",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 9,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 23.754,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 23.756,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 25.374,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.036340906565101,
+        "vbus_v": 12.0,
+        "vpd_v": 11.99947075201616,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.884425397408414,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.91365021097355,
+        "vpd_v": 8.884425397408414,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-9-release": {
+      "name": "12-to-9-release",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 28.754,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 28.756,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 30.374,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_REVERSE_BLOCK",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 150.782,
+          "signal": "EFUSE_REVERSE_RECOVER",
+          "value": true
+        },
+        {
+          "ms": 150.94,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 150.94,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 152.558,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 152.56,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 154.178,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0590821714989611,
+        "vbus_v": 11.99950294694289,
+        "vpd_v": 11.99947075201616,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.88190015786096,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        102.54,
+        104.16
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.913650210973548,
+        "vpd_v": 8.884425397408412,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-15-hold": {
+      "name": "12-to-15-hold",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 15,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 23.754,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 23.756,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 25.374,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.8072521448573754,
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-15-release": {
+      "name": "12-to-15-release",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 15,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 28.754,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 28.756,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 30.374,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 81.086,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 81.086,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 82.704,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 82.706,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 84.324,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.7888413685390704,
+        "vbus_v": 14.99950294694289,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 10.524098034712907,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        32.686,
+        34.306
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-9-hold": {
+      "name": "15-to-9-hold",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 29.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 29.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 30.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.036340906565101,
+        "vbus_v": 15.0,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.884425397408414,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.91365021097355,
+        "vpd_v": 8.884425397408414,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-9-release": {
+      "name": "15-to-9-release",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 34.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 34.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 35.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_REVERSE_BLOCK",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 267.15,
+          "signal": "EFUSE_REVERSE_RECOVER",
+          "value": true
+        },
+        {
+          "ms": 267.308,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 267.308,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 268.926,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 268.928,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 270.546,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.059082171498785,
+        "vbus_v": 14.99950294694289,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.88190015786098,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        218.908,
+        220.528
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.913650210973548,
+        "vpd_v": 8.884425397408412,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-12-hold": {
+      "name": "15-to-12-hold",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 29.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 29.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 30.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.7719927967734361,
+        "vbus_v": 15.0,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-12-release": {
+      "name": "15-to-12-release",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 34.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 34.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 35.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_REVERSE_BLOCK",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 133.854,
+          "signal": "EFUSE_REVERSE_RECOVER",
+          "value": true
+        },
+        {
+          "ms": 134.012,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 134.012,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 135.63,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 135.632,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 137.25,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.7888413685390029,
+        "vbus_v": 14.99950294694289,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 11.895362726585024,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        85.612,
+        87.232
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-9": {
+      "name": "cold-9",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 9,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 24.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 24.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 25.98,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0590821714990606,
+        "vbus_v": 8.99950294694289,
+        "vpd_v": 8.999478717796382,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        24.36,
+        25.98
+      ],
+      "ends": {
+        "vbus_v": 8.913650210973548,
+        "vpd_v": 8.884425397408412,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-12": {
+      "name": "cold-12",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 12,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 28.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 28.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 29.754,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 29.756,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 31.374,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.7888413685390704,
+        "vbus_v": 11.99950294694289,
+        "vpd_v": 11.99947075201616,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        29.754,
+        31.374000000000002
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-15": {
+      "name": "cold-15",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 15,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 33.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 33.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 36.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.6291710089827255,
+        "vbus_v": 14.99950294694289,
+        "vpd_v": 14.999462786235938,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        35.07,
+        36.69
+      ],
+      "ends": {
+        "vbus_v": 14.948491486309996,
+        "vpd_v": 14.93112686292497,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "ovlo-return-15v-then-12v": {
+      "name": "ovlo-return-15v-then-12v",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "ovlo-reset",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 34.07,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 34.072,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 35.69,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.002,
+          "signal": "OVLO_TRIP",
+          "value": 18.439201407026307
+        },
+        {
+          "ms": 50.002,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.2,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.2,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.2,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.202,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.202,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 100.0,
+          "signal": "OVLO_RELEASE",
+          "value": 11.99950294694289
+        },
+        {
+          "ms": 100.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 114.972,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 114.972,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 116.59,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 116.592,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 118.21,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 18.83462762292783,
+        "vbus_v": 19.99950294694289,
+        "vpd_v": 17.908064908059742,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 4.341127365107867,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.93554938365907,
+        "vpd_v": 11.913779186790059,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9v-dual-3a-efuse-breaker": {
+      "name": "9v-dual-3a-efuse-breaker",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 9,
+      "kind": "breaker",
+      "load_a_at_nominal_per_rail": 3,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 24.36,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 24.362,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 25.9,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.95480847506077
+        },
+        {
+          "ms": 25.902,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 25.914,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 25.914,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 25.914,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 25.916,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 135.9,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 146.778,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 146.778,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 148.396,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 148.398,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 149.936,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.9548084750607955
+        },
+        {
+          "ms": 149.938,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 149.95,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 149.95,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 149.95,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 149.952,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 259.936,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 270.814,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 270.814,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 272.432,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 272.434,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 273.972,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.9548084750604677
+        },
+        {
+          "ms": 273.974,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 273.986,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 273.986,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 273.986,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 273.988,
+          "signal": "U3_EN",
+          "value": false
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 2.9518900542703315,
+        "vbus_v": 8.99950294694289,
+        "vpd_v": 8.999478717796382,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.004000000000042
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        24.36,
+        null
+      ],
+      "ends": {
+        "vbus_v": 8.99950294694289,
+        "vpd_v": 4.348333183235109,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "efuse_trips": 3,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "revB": {
+    "9-to-12-hold": {
+      "name": "9-to-12-hold",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 12,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 20.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 20.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 23.304,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823931703,
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-12-release": {
+      "name": "9-to-12-release",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 12,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 21.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 25.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 25.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 28.304,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 92.82,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 92.82,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 96.1,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 96.102,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 99.382,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823931703,
+        "vbus_v": 11.999570362935824,
+        "vpd_v": 11.999541425540981,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.1912354050222453,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        46.058,
+        49.348
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-15-hold": {
+      "name": "9-to-15-hold",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 15,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 16.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 20.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 20.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 23.304,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.1047143327319504,
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9-to-15-release": {
+      "name": "9-to-15-release",
+      "dt_us": 2.0,
+      "from_v": 9,
+      "to_v": 15,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 21.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 21.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 25.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 25.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 28.304,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 98.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 98.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 101.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 101.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 104.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823931703,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.19108453825655222,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        51.374,
+        54.664
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-9-hold": {
+      "name": "12-to-9-hold",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 9,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 25.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 25.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 28.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.035468030338998,
+        "vbus_v": 12.0,
+        "vpd_v": 11.999541425540981,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-9-release": {
+      "name": "12-to-9-release",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 27.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 30.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 30.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 33.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 87.29,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 87.29,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 90.57,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 90.572,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 93.852,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823932467,
+        "vbus_v": 11.999570362935824,
+        "vpd_v": 11.999541425540981,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.27392961301010915,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        40.528,
+        43.818
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-15-hold": {
+      "name": "12-to-15-hold",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 15,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 25.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 25.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 28.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.8085431563775974,
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "12-to-15-release": {
+      "name": "12-to-15-release",
+      "dt_us": 2.0,
+      "from_v": 12,
+      "to_v": 15,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 27.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 30.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 30.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 33.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 98.0,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 98.0,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 101.28,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 101.282,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 104.562,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.8085431563776043,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.27345157729806563,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        51.238,
+        54.528
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-9-hold": {
+      "name": "15-to-9-hold",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 30.734,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 30.736,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 34.018,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.035468030338998,
+        "vbus_v": 15.0,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-9-release": {
+      "name": "15-to-9-release",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.734,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.014,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 87.16,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 87.16,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 90.44,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 90.442,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 93.722,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823930995,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.35276068301596225,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        40.398,
+        43.688
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-12-hold": {
+      "name": "15-to-12-hold",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "switch-hold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 0.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 27.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 30.734,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 30.736,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 34.018,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.7722123118640553,
+        "vbus_v": 15.0,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "15-to-12-release": {
+      "name": "15-to-12-release",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.734,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.014,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 92.554,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 92.554,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 95.834,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 95.836,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 99.116,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.8085431563775541,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.3524231075918176,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        45.792,
+        49.082
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-9": {
+      "name": "cold-9",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 9,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 22.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 26.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 26.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 29.304,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0844491823931703,
+        "vbus_v": 8.999570362935824,
+        "vpd_v": 8.99954858529158,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        26.022000000000002,
+        29.304000000000002
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.89622425704639,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-12": {
+      "name": "cold-12",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 12,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 28.136,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 28.136,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 31.416,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 31.418,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 34.698,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.8085431563776043,
+        "vbus_v": 11.999570362935824,
+        "vpd_v": 11.999541425540981,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        31.416,
+        34.698
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "cold-15": {
+      "name": "cold-15",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 15,
+      "kind": "cold",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 33.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 33.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 36.732,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 36.734,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 40.014,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 0.6451731669477049,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265790384,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        36.732,
+        40.014
+      ],
+      "ends": {
+        "vbus_v": 14.955442715535597,
+        "vpd_v": 14.938064331400064,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "ovlo-return-15v-then-12v": {
+      "name": "ovlo-return-15v-then-12v",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 12,
+      "kind": "ovlo-reset",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.452,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.452,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.734,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.014,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.002,
+          "signal": "OVLO_TRIP",
+          "value": 18.59516816370831
+        },
+        {
+          "ms": 50.002,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.202,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.202,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.202,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.204,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.204,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 100.0,
+          "signal": "OVLO_RELEASE",
+          "value": 11.999570362935824
+        },
+        {
+          "ms": 100.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 114.746,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 114.746,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 118.028,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 118.03,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 121.31,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 19.612863735396065,
+        "vbus_v": 19.999570362935824,
+        "vpd_v": 18.04208540637014,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 4.478739435227423,
+        "out1_v": null,
+        "out2_v": null
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 11.944275191170815,
+        "vpd_v": 11.922498803976248,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "9v-dual-3a-efuse-breaker": {
+      "name": "9v-dual-3a-efuse-breaker",
+      "dt_us": 2.0,
+      "from_v": 5,
+      "to_v": 9,
+      "kind": "breaker",
+      "load_a_at_nominal_per_rail": 3,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 5.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 6.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 22.742,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 22.742,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 26.022,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 26.024,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 29.11,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.9529959090687976
+        },
+        {
+          "ms": 29.112,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 29.124,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 29.124,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 29.124,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 29.126,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 139.11,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 149.9,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 149.9,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 153.18,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 153.182,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 156.268,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.9529959090688562
+        },
+        {
+          "ms": 156.27,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 156.282,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 156.282,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 156.282,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 156.284,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 266.268,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 277.058,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 277.058,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 280.338,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 280.34,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 283.426,
+          "signal": "EFUSE_BREAKER_TRIP",
+          "value": 2.952995909068688
+        },
+        {
+          "ms": 283.428,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 283.44,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 283.44,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 283.44,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 283.442,
+          "signal": "U3_EN",
+          "value": false
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 2.951592154394171,
+        "vbus_v": 8.999570362935824,
+        "vpd_v": 8.99954858529158,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 2.9602941176470607
+      },
+      "minima_after_event": {
+        "vpd_v": 0.0,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        0.0,
+        0.0
+      ],
+      "first_out_95pct_after_event_ms": [
+        26.022000000000002,
+        null
+      ],
+      "ends": {
+        "vbus_v": 8.999570362935824,
+        "vpd_v": 4.506508376044686,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "efuse_trips": 3,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "dischargeTolerance": [
+    {
+      "pgWindowMs": 5.0,
+      "holdMs": 15.0,
+      "name": "15-to-9-pg-5-hold-15",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 56.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 65.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 65.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 74.904,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 74.904,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 78.184,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 78.186,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 81.466,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0688857730582924,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 4.143848279918807,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        28.152,
+        31.438
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "pgWindowMs": 5.0,
+      "holdMs": 22.0,
+      "name": "15-to-9-pg-5-hold-22",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 56.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 72.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 72.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 84.94,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 84.94,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 88.22,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 88.222,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 91.504,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0688857730582924,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 2.303587154175309,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        38.188,
+        41.476
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "pgWindowMs": 20.0,
+      "holdMs": 15.0,
+      "name": "15-to-9-pg-20-hold-15",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 71.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 83.608,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 83.608,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 86.888,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 86.89,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 90.17,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.068885773058309,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 2.5050987699827,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        36.856,
+        40.142
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "pgWindowMs": 20.0,
+      "holdMs": 22.0,
+      "name": "15-to-9-pg-20-hold-22",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 71.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 72.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 72.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 84.94,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 84.94,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 88.22,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 88.222,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 91.504,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0688857730582924,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 2.303587154175309,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        38.188,
+        41.476
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "pgWindowMs": 50.0,
+      "holdMs": 15.0,
+      "name": "15-to-9-pg-50-hold-15",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 101.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 101.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 101.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 117.406,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 117.406,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 120.686,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 120.688,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 123.968,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0688857730583572,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.20240381007256814,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        70.654,
+        73.94
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "pgWindowMs": 50.0,
+      "holdMs": 22.0,
+      "name": "15-to-9-pg-50-hold-22",
+      "dt_us": 2.0,
+      "from_v": 15,
+      "to_v": 9,
+      "kind": "switch-release",
+      "load_a_at_nominal_per_rail": 1.0,
+      "raw_a_at_target_v": 0.0,
+      "source_limit_a": 3.0,
+      "source_event_ms": 50.0,
+      "breaker_threshold_a": 2.950442477876106,
+      "events": [
+        {
+          "ms": 0.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 5.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 32.45,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 32.45,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 35.73,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 35.732,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 39.012,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "EFUSE_DISABLE",
+          "value": true
+        },
+        {
+          "ms": 50.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": false
+        },
+        {
+          "ms": 50.0,
+          "signal": "VPD_DISCHARGE",
+          "value": true
+        },
+        {
+          "ms": 50.012,
+          "signal": "U4_PG",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_EN",
+          "value": false
+        },
+        {
+          "ms": 50.012,
+          "signal": "U2_PG",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_EN",
+          "value": false
+        },
+        {
+          "ms": 50.014,
+          "signal": "U3_PG_MODEL",
+          "value": false
+        },
+        {
+          "ms": 101.0,
+          "signal": "EFUSE_ENABLE",
+          "value": true
+        },
+        {
+          "ms": 101.0,
+          "signal": "CH224_PG_ASSERTED",
+          "value": true
+        },
+        {
+          "ms": 101.0,
+          "signal": "VPD_DISCHARGE",
+          "value": false
+        },
+        {
+          "ms": 117.406,
+          "signal": "U4_PG",
+          "value": true
+        },
+        {
+          "ms": 117.406,
+          "signal": "U2_EN",
+          "value": true
+        },
+        {
+          "ms": 120.686,
+          "signal": "U2_PG",
+          "value": true
+        },
+        {
+          "ms": 120.688,
+          "signal": "U3_EN",
+          "value": true
+        },
+        {
+          "ms": 123.968,
+          "signal": "U3_PG_MODEL",
+          "value": true
+        }
+      ],
+      "maxima": {
+        "eFuse_a": 1.0688857730583572,
+        "vbus_v": 14.999570362935824,
+        "vpd_v": 14.999534265709187,
+        "u3_en_minus_vin_v": 0.0,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "minima_after_event": {
+        "vpd_v": 0.20240381007256814,
+        "out1_v": 0.0,
+        "out2_v": 0.0
+      },
+      "under_95_pct_ms_after_transition": [
+        70.654,
+        73.94
+      ],
+      "first_out_95pct_after_event_ms": [
+        50.0,
+        50.0
+      ],
+      "ends": {
+        "vbus_v": 8.925424455501949,
+        "vpd_v": 8.896224257046388,
+        "out1_v": 5.0,
+        "out2_v": 3.3000000000000003
+      },
+      "efuse_trips": 0,
+      "source_fallback": false,
+      "unpowered_en_overdrive_ms": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "netlistParameters": {
+    "revA": {
+      "uv_ratio": 0.16393442622950818,
+      "ov_ratio": 0.072992700729927,
+      "pgth_ratio": 0.16393442622950818,
+      "en5_ratio": 0.24812030075187969,
+      "en5_bleed_on_ohm": 133000.0,
+      "en5_bleed_off_ohm": 100000.0,
+      "vpd_bleed_ohm": 61000.0,
+      "ilim_a": 2.950442477876106,
+      "rise_v_ms": 0.6060606060606061,
+      "vout": [
+        5.0,
+        3.3000000000000003
+      ],
+      "tss_ms": [
+        1.65,
+        1.65
+      ],
+      "divider_ohm": [
+        125000.0,
+        132000.0
+      ],
+      "enable3_pullup_ohm": 10000.0,
+      "cin_uF": 20.400000000000002,
+      "cout_uF": [
+        44.0,
+        44.0
+      ],
+      "rc_common": 0.03284217618495365,
+      "rc_input": [
+        0.04366232225086348,
+        0.05208974286963138
+      ],
+      "rc_output": [
+        0.0291944056446939,
+        0.009637810072640132
+      ],
+      "bleed_ohm": 0.0,
+      "bleed_hold_ms": 0.0
+    },
+    "revB": {
+      "uv_ratio": 0.16393442622950818,
+      "ov_ratio": 0.072992700729927,
+      "pgth_ratio": 0.16393442622950818,
+      "en5_ratio": 0.24812030075187969,
+      "en5_bleed_on_ohm": 133000.0,
+      "en5_bleed_off_ohm": 100000.0,
+      "vpd_bleed_ohm": 61000.0,
+      "ilim_a": 2.950442477876106,
+      "rise_v_ms": 0.6060606060606061,
+      "vout": [
+        5.0,
+        3.3000000000000003
+      ],
+      "tss_ms": [
+        3.4,
+        3.4
+      ],
+      "divider_ohm": [
+        125000.0,
+        132000.0
+      ],
+      "enable3_pullup_ohm": 10000.0,
+      "cin_uF": 20.400000000000002,
+      "cout_uF": [
+        188.0,
+        188.0
+      ],
+      "rc_common": 0.02160617736271413,
+      "rc_input": [
+        0.02547467296735828,
+        0.02909868350820559
+      ],
+      "rc_output": [
+        0.017543669026039863,
+        0.007294041083485078
+      ],
+      "bleed_ohm": 470.0,
+      "bleed_hold_ms": 18.156000000000002
+    }
+  }
+}

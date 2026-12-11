@@ -1,0 +1,100 @@
+[
+  {
+    "references": [
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C24",
+      "C25",
+      "C27",
+      "C28"
+    ],
+    "quantity": 8,
+    "mount": "smd",
+    "boardValue": "47u 16V X7R",
+    "boardFootprint": "C_2220_5750Metric",
+    "code": "C342293",
+    "manufacturer": "TDK",
+    "mpn": "CGA9N3X7R1C476MT0Y0N",
+    "footprint": "2220",
+    "deviceUuid": "0e9085980be04ddd8643edc4ff6971a2",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "aef37b34bd544401b4dd4383b253a5d0",
+    "model": "C2220_L5.6-W5.0-H3.0",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/CGA9N3X7R1C476MT0Y0N/319143.html",
+    "query": "C342293",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "2220",
+      "Tolerance": "±20%",
+      "Voltage Rating": "16V",
+      "Temperature Coefficient": "X7R"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C342293.html",
+    "note": "47 µF、16 V、X7R、±20%、2220。四颗并联按工作偏压复测 ≥120 µF、≤6 mΩ。",
+    "expectedSupplierPart": "C2181925"
+  },
+  {
+    "references": [
+      "C53"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "100n 25V C0G",
+    "boardFootprint": "C_1206_3216Metric",
+    "code": "C405303",
+    "manufacturer": "muRata(村田)",
+    "mpn": "GRM31C5C2A104JA01L",
+    "footprint": "1206",
+    "deviceUuid": "f4551e78d1cd4a28a6c8f6840102235e",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "e4be705b945545a48e666415e3682bd8",
+    "model": "C1206_L3.2-W1.6-H1.3",
+    "smtClass": "Extended Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/GRM31C5C2A104JA01L/392926.html",
+    "query": "C405303",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "1206",
+      "Tolerance": "±5%",
+      "Voltage Rating": "100V",
+      "Temperature Coefficient": "C0G"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C405303.html",
+    "note": "100 nF、100 V、C0G、±5%、1206。核对 U8 保持时间。",
+    "expectedSupplierPart": "C426117",
+    "replacementValue": "100n 100V C0G"
+  },
+  {
+    "references": [
+      "Q5"
+    ],
+    "quantity": 1,
+    "mount": "smd",
+    "boardValue": "2N7002K",
+    "boardFootprint": "SOT-23",
+    "code": "C20917",
+    "manufacturer": "AOS",
+    "mpn": "AO3400A",
+    "footprint": "SOT-23",
+    "deviceUuid": "2b6cc05daeb34c16b9e00706a375fc9f",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "modelUuid": "c62791f0466c4ae2a892c056b845b0ca",
+    "model": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+    "smtClass": "Basic Part",
+    "datasheet": "https://item.szlcsc.com/datasheet/AO3400A/21629.html",
+    "query": "C20917",
+    "method": "getByLcscIds",
+    "specifications": {
+      "Supplier Footprint": "SOT-23",
+      "Drain to Source Voltage": "30V",
+      "Current - Continuous Drain(Id)": "5.7A"
+    },
+    "productPage": "https://www.lcsc.com/product-detail/C20917.html",
+    "note": "与 Q4 同批 AOS。SOT-23 1=G、2=S、3=D。核对 9 V 档 EF_EN 拉低和释放。",
+    "expectedSupplierPart": "C114458",
+    "replacementValue": "AO3400A"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "parts": [
+    {
+      "references": [
+        "C14",
+        "C15",
+        "C17",
+        "C18",
+        "C24",
+        "C25",
+        "C27",
+        "C28"
+      ],
+      "code": "C342293",
+      "mpn": "CGA9N3X7R1C476MT0Y0N",
+      "value": "47u 16V X7R",
+      "footprint": "C_2220_5750Metric"
+    },
+    {
+      "references": [
+        "C53"
+      ],
+      "code": "C405303",
+      "mpn": "GRM31C5C2A104JA01L",
+      "value": "100n 100V C0G",
+      "footprint": "C_1206_3216Metric"
+    },
+    {
+      "references": [
+        "Q5"
+      ],
+      "code": "C20917",
+      "mpn": "AO3400A",
+      "value": "AO3400A",
+      "footprint": "SOT-23"
+    }
+  ],
+  "inhibitRef": "Q5",
+  "equivalentEsrMilliOhm": 6,
+  "capacitanceCorners": [
+    {
+      "name": "room-selected-estimate",
+      "operatingCondition": "room",
+      "effectiveMicrofarads": [
+        126,
+        137
+      ]
+    },
+    {
+      "name": "hot-selected-estimate",
+      "operatingCondition": "hot",
+      "effectiveMicrofarads": [
+        126,
+        137
+      ]
+    },
+    {
+      "name": "hot-conservative-capacitance",
+      "operatingCondition": "hot",
+      "effectiveMicrofarads": [
+        109,
+        120
+      ]
+    }
+  ],
+  "sequenceEffectiveMicrofarads": [
+    [
+      126,
+      137
+    ],
+    [
+      173,
+      188
+    ]
+  ],
+  "timingPartScales": [
+    0.9405,
+    1,
+    1.0605
+  ],
+  "bench": {
+    "VOUT5": {
+      "testBias_V": [
+        5,
+        5.25
+      ],
+      "minimumEffectiveMicrofarads": 120,
+      "maximumEquivalentEsrMilliOhm": 6
+    },
+    "VOUT3V3": {
+      "testBias_V": [
+        3.3,
+        3.465
+      ],
+      "minimumEffectiveMicrofarads": 120,
+      "maximumEquivalentEsrMilliOhm": 6
+    },
+    "temperatures_C": [
+      25,
+      50
+    ],
+    "Q5": {
+      "maximumEfuseEnableWhileInhibited_V": 0.45,
+      "minimumEfuseEnableReleasedAt9V_V": 1.223
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {
   "status": "passed",
+  "baselineCommit": "1273cf634dd489c3b7928138856915ce82aefeef",
   "symmetricDifferenceSquareMm": {
     "Gerber_BoardOutlineLayer.GKO": 0.0,
     "Gerber_BottomLayer.GBL": 0.0,
@@ -18,10 +19,13 @@
     "Drill_PTH_Through_Via.DRL"
   ],
   "ipcEqualExceptDateTime": true,
-  "sha256": {
-    "native/gerber.zip": "2ddb345d32b77ed91749e90b5b0e4ccb69c90ecb2b0182e81ef7232a4910a7a4",
-    "native/board.356": "8ea05358146ba3ed33e2a831cd4489ef6ab832459c8add4629351a365b7dbbf5",
-    "order/native/gerber.zip": "540f570f6a542550c9406a784b7db984ec6da1b27be8b9986be1902317cd45ee",
-    "order/native/board.356": "de8ab85db742005fb7a49474338bca20aac174db884dfdcb7ae9a8e87b1ccd07"
+  "smtPlacementEqual": true,
+  "previousSha256": {
+    "gerber.zip": "540f570f6a542550c9406a784b7db984ec6da1b27be8b9986be1902317cd45ee",
+    "board.356": "de8ab85db742005fb7a49474338bca20aac174db884dfdcb7ae9a8e87b1ccd07"
+  },
+  "trialSha256": {
+    "gerber.zip": "bf6bd99e3506d714513771773f083d025b55dab0fd9674bab21c1ae4b0a628df",
+    "board.356": "7a749da900cb6e9545276a1cdd5917d7400e861e510738b947845cb68af3e19c"
   }
 }

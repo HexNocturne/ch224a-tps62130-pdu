@@ -2,8 +2,8 @@
   "status": "passed",
   "targetPcb": "9839221e0e4b2664",
   "project": "project/PDU.eprj3",
-  "references": 79,
-  "cCodeReferences": 78,
+  "references": 10,
+  "cCodeReferences": 10,
   "nativePinComparison": {
     "status": "passed",
     "schematicRefs": 80,
@@ -13,7 +13,7 @@
     "errors": [],
     "differences": []
   },
-  "baselineErcCount": 0,
+  "baselineErcCount": 3,
   "ercCount": 3,
   "otherErcCount": 0,
   "procurementErcWarnings": [
@@ -423,477 +423,75 @@
   ],
   "drcCount": 0,
   "pcbDesignDataUnchanged": true,
+  "approvedDisplayChanges": {
+    "C53": {
+      "before": "100n 25V C0G",
+      "after": "100n 100V C0G"
+    },
+    "Q5": {
+      "before": "2N7002K",
+      "after": "AO3400A"
+    }
+  },
   "parts": {
-    "C1": {
-      "Manufacturer Part": "CL21B105KBFNNNE",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C28323",
-      "Supplier": "LCSC"
-    },
-    "C41": {
-      "Manufacturer Part": "CL21B105KBFNNNE",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C28323",
-      "Supplier": "LCSC"
-    },
-    "C11": {
-      "Manufacturer Part": "CL10B104KB8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1591",
-      "Supplier": "LCSC"
-    },
-    "C13": {
-      "Manufacturer Part": "CL10B104KB8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1591",
-      "Supplier": "LCSC"
-    },
-    "C21": {
-      "Manufacturer Part": "CL10B104KB8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1591",
-      "Supplier": "LCSC"
-    },
-    "C23": {
-      "Manufacturer Part": "CL10B104KB8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1591",
-      "Supplier": "LCSC"
-    },
-    "C12": {
-      "Manufacturer Part": "GRM32ER7YA106KA12L",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C97973",
-      "Supplier": "LCSC"
-    },
-    "C22": {
-      "Manufacturer Part": "GRM32ER7YA106KA12L",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C97973",
-      "Supplier": "LCSC"
-    },
     "C14": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C15": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C17": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C18": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C24": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C25": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C27": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C28": {
-      "Manufacturer Part": "C5750X7R1C476M230KB",
+      "Manufacturer Part": "CGA9N3X7R1C476MT0Y0N",
       "Manufacturer": "TDK",
-      "Supplier Part": "C2181925",
-      "Supplier": "LCSC"
-    },
-    "C16": {
-      "Manufacturer Part": "GRM1885C1H682JA01D",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C162241",
-      "Supplier": "LCSC"
-    },
-    "C26": {
-      "Manufacturer Part": "GRM1885C1H682JA01D",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C162241",
-      "Supplier": "LCSC"
-    },
-    "C30": {
-      "Manufacturer Part": "GRM1885C1H332JA01D",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C77036",
-      "Supplier": "LCSC"
-    },
-    "C40": {
-      "Manufacturer Part": "CL10B104KA8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1590",
-      "Supplier": "LCSC"
-    },
-    "C50": {
-      "Manufacturer Part": "CL10B104KA8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1590",
-      "Supplier": "LCSC"
-    },
-    "C51": {
-      "Manufacturer Part": "CL10B104KA8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1590",
-      "Supplier": "LCSC"
-    },
-    "C52": {
-      "Manufacturer Part": "CL10B104KA8NNNC",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C1590",
-      "Supplier": "LCSC"
-    },
-    "C42": {
-      "Manufacturer Part": "CL21B225KOFNNNE",
-      "Manufacturer": "SAMSUNG(三星)",
-      "Supplier Part": "C28234",
+      "Supplier Part": "C342293",
       "Supplier": "LCSC"
     },
     "C53": {
-      "Manufacturer Part": "GRM31C5C1E104JA01L",
+      "Manufacturer Part": "GRM31C5C2A104JA01L",
       "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C426117",
-      "Supplier": "LCSC"
-    },
-    "C54": {
-      "Manufacturer Part": "GRM1885C1H102JA01D",
-      "Manufacturer": "muRata(村田)",
-      "Supplier Part": "C77026",
-      "Supplier": "LCSC"
-    },
-    "J1": {
-      "Manufacturer Part": "USB4125-GF-A",
-      "Manufacturer": "GCT",
-      "Supplier Part": "C3151650",
-      "Supplier": "LCSC"
-    },
-    "J2": {
-      "Manufacturer Part": "TSW-103-07-G-S",
-      "Manufacturer": "SAMTEC",
-      "Supplier Part": "C3335811",
-      "Supplier": "LCSC"
-    },
-    "J3": {
-      "Manufacturer Part": "1715747",
-      "Manufacturer": "Phoenix Contact(菲尼克斯)",
-      "Supplier Part": "C5443561",
-      "Supplier": "LCSC"
-    },
-    "L1": {
-      "Manufacturer Part": "XAL5030-222MEC",
-      "Manufacturer": "Coilcraft(线艺)",
-      "Supplier Part": "C920280",
-      "Supplier": "LCSC"
-    },
-    "L2": {
-      "Manufacturer Part": "XAL5030-222MEC",
-      "Manufacturer": "Coilcraft(线艺)",
-      "Supplier Part": "C920280",
-      "Supplier": "LCSC"
-    },
-    "Q1": {
-      "Manufacturer Part": "MMBT3906LT1G",
-      "Manufacturer": "onsemi(安森美)",
-      "Supplier Part": "C53444",
-      "Supplier": "LCSC"
-    },
-    "Q2": {
-      "Manufacturer Part": "BSS138",
-      "Manufacturer": "AnBon(安邦)",
-      "Supplier Part": "C193019",
-      "Supplier": "LCSC"
-    },
-    "Q3": {
-      "Manufacturer Part": "BSS138",
-      "Manufacturer": "AnBon(安邦)",
-      "Supplier Part": "C193019",
-      "Supplier": "LCSC"
-    },
-    "Q4": {
-      "Manufacturer Part": "AO3400A",
-      "Manufacturer": "AOS",
-      "Supplier Part": "C20917",
+      "Supplier Part": "C405303",
       "Supplier": "LCSC"
     },
     "Q5": {
-      "Manufacturer Part": "2N7002K",
-      "Manufacturer": "onsemi(安森美)",
-      "Supplier Part": "C114458",
-      "Supplier": "LCSC"
-    },
-    "R1": {
-      "Manufacturer Part": "RT0603BRD076K8L",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C861539",
-      "Supplier": "LCSC"
-    },
-    "R2": {
-      "Manufacturer Part": "RT0603BRD07172KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C861162",
-      "Supplier": "LCSC"
-    },
-    "R3": {
-      "Manufacturer Part": "RT0603BRD0732KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C861325",
-      "Supplier": "LCSC"
-    },
-    "R22": {
-      "Manufacturer Part": "RT0603BRD0732KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C861325",
-      "Supplier": "LCSC"
-    },
-    "R4": {
-      "Manufacturer Part": "0603WAF4702T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25819",
-      "Supplier": "LCSC"
-    },
-    "R5": {
-      "Manufacturer Part": "0603WAF1003T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25803",
-      "Supplier": "LCSC"
-    },
-    "R56": {
-      "Manufacturer Part": "0603WAF1003T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25803",
-      "Supplier": "LCSC"
-    },
-    "R58": {
-      "Manufacturer Part": "0603WAF1003T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25803",
-      "Supplier": "LCSC"
-    },
-    "R37": {
-      "Manufacturer Part": "0603WAF1003T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25803",
-      "Supplier": "LCSC"
-    },
-    "R51": {
-      "Manufacturer Part": "0603WAF1003T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25803",
-      "Supplier": "LCSC"
-    },
-    "R6": {
-      "Manufacturer Part": "0603WAF3302T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C4216",
-      "Supplier": "LCSC"
-    },
-    "R7": {
-      "Manufacturer Part": "0603WAF1002T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25804",
-      "Supplier": "LCSC"
-    },
-    "R31": {
-      "Manufacturer Part": "0603WAF1002T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25804",
-      "Supplier": "LCSC"
-    },
-    "R35": {
-      "Manufacturer Part": "0603WAF1002T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25804",
-      "Supplier": "LCSC"
-    },
-    "R53": {
-      "Manufacturer Part": "0603WAF1002T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C25804",
-      "Supplier": "LCSC"
-    },
-    "R11": {
-      "Manufacturer Part": "RT0603BRD07105KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C861072",
-      "Supplier": "LCSC"
-    },
-    "R12": {
-      "Manufacturer Part": "RT0603BRD0720KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C723637",
-      "Supplier": "LCSC"
-    },
-    "R21": {
-      "Manufacturer Part": "RT0603BRD07100KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C122538",
-      "Supplier": "LCSC"
-    },
-    "R30": {
-      "Manufacturer Part": "0603WAF5102T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23196",
-      "Supplier": "LCSC"
-    },
-    "R34": {
-      "Manufacturer Part": "0603WAF5102T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23196",
-      "Supplier": "LCSC"
-    },
-    "R32": {
-      "Manufacturer Part": "RT0603BRD07127KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C705722",
-      "Supplier": "LCSC"
-    },
-    "R33": {
-      "Manufacturer Part": "RT0603BRD0710KL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C95204",
-      "Supplier": "LCSC"
-    },
-    "R36": {
-      "Manufacturer Part": "0603WAF1131T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C22833",
-      "Supplier": "LCSC"
-    },
-    "R40": {
-      "Manufacturer Part": "0603WAF4701T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23162",
-      "Supplier": "LCSC"
-    },
-    "R41": {
-      "Manufacturer Part": "0603WAF4701T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23162",
-      "Supplier": "LCSC"
-    },
-    "R42": {
-      "Manufacturer Part": "0603WAF4701T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23162",
-      "Supplier": "LCSC"
-    },
-    "R43": {
-      "Manufacturer Part": "0603WAF4701T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23162",
-      "Supplier": "LCSC"
-    },
-    "R50": {
-      "Manufacturer Part": "0603WAF1004T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C22935",
-      "Supplier": "LCSC"
-    },
-    "R52": {
-      "Manufacturer Part": "0603WAF8202T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C23254",
-      "Supplier": "LCSC"
-    },
-    "R54": {
-      "Manufacturer Part": "0603WAF1782T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C22821",
-      "Supplier": "LCSC"
-    },
-    "R55": {
-      "Manufacturer Part": "0603WAF1000T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C22775",
-      "Supplier": "LCSC"
-    },
-    "R57": {
-      "Manufacturer Part": "0603WAF1001T5E",
-      "Manufacturer": "UNI-ROYAL(厚声)",
-      "Supplier Part": "C21190",
-      "Supplier": "LCSC"
-    },
-    "R59": {
-      "Manufacturer Part": "RC2512FK-07470RL",
-      "Manufacturer": "YAGEO(国巨)",
-      "Supplier Part": "C513643",
-      "Supplier": "LCSC"
-    },
-    "SW1": {
-      "Manufacturer Part": "76SC02T",
-      "Manufacturer": "Grayhill"
-    },
-    "U1": {
-      "Manufacturer Part": "CH224A",
-      "Manufacturer": "WCH(沁恒)",
-      "Supplier Part": "C42459160",
-      "Supplier": "LCSC"
-    },
-    "U2": {
-      "Manufacturer Part": "TPS62130ARGTR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C337502",
-      "Supplier": "LCSC"
-    },
-    "U3": {
-      "Manufacturer Part": "TPS62130ARGTR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C337502",
-      "Supplier": "LCSC"
-    },
-    "U4": {
-      "Manufacturer Part": "TPS259474ARPWR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C3662807",
-      "Supplier": "LCSC"
-    },
-    "U5": {
-      "Manufacturer Part": "ATTINY402-SSN",
-      "Manufacturer": "MICROCHIP(美国微芯)",
-      "Supplier Part": "C1339884",
-      "Supplier": "LCSC"
-    },
-    "U6": {
-      "Manufacturer Part": "MCP1799T-3302H/TT",
-      "Manufacturer": "Microchip",
-      "Supplier Part": "C5127748",
-      "Supplier": "LCSC"
-    },
-    "U7": {
-      "Manufacturer Part": "TLV7011DBVR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C702117",
-      "Supplier": "LCSC"
-    },
-    "U8": {
-      "Manufacturer Part": "SN74LVC1G123DCUR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C352969",
-      "Supplier": "LCSC"
-    },
-    "U9": {
-      "Manufacturer Part": "SN74LVC1G32DBVR",
-      "Manufacturer": "TI(德州仪器)",
-      "Supplier Part": "C10096",
+      "Manufacturer Part": "AO3400A",
+      "Manufacturer": "AOS",
+      "Supplier Part": "C20917",
       "Supplier": "LCSC"
     }
   }

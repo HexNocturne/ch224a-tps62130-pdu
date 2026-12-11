@@ -1,0 +1,715 @@
+{
+  "status": "passed",
+  "checks": {
+    "revA220msDownshiftBaseline": true,
+    "revB45msNominalDownshift": true,
+    "revBShortGapHold": true,
+    "revBHoldPGKeepsOutputs": true,
+    "revBColdStartSequence": true,
+    "revBEFuseOverloadStillTrips": true,
+    "revBJointSteps": true,
+    "revBCapacitanceGuardBand": true,
+    "revBNineVoltOverloadStillDetected": true,
+    "revBHotDeratingUnderThermalTarget": true,
+    "trialSteps": true,
+    "trialDownshift": true
+  },
+  "nominalDownshiftOutage_ms": {
+    "revA": [
+      218.908,
+      220.528
+    ],
+    "revB": [
+      40.398,
+      43.688
+    ]
+  },
+  "nativeA": {
+    "documentUuid": "9839221e0e4b2664",
+    "availablePcbs": [
+      {
+        "pcbUuid": "9839221e0e4b2664",
+        "pcbName": "PDU",
+        "projectUuid": "229f5c8ee86f182f7bbaee53849cb419b5f95eb387edc7a3d5c7d4ad6e86f2b0",
+        "boardUuid": "6b177c40e0f83276",
+        "boardName": "PDU",
+        "schematicUuid": "509ff608e3feeec9",
+        "schematicName": "Control",
+        "pages": [
+          {
+            "uuid": "99075b1877b1ef07",
+            "name": "Control"
+          }
+        ]
+      }
+    ],
+    "schematicNetlistPageUuid": "99075b1877b1ef07",
+    "schematicPageReferences": {
+      "99075b1877b1ef07": [
+        "C1",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C30",
+        "C40",
+        "C41",
+        "C42",
+        "J1",
+        "J2",
+        "J3",
+        "L1",
+        "L2",
+        "Q1",
+        "Q2",
+        "Q3",
+        "R1",
+        "R11",
+        "R12",
+        "R2",
+        "R21",
+        "R22",
+        "R3",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R4",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R5",
+        "R6",
+        "R7",
+        "SW1",
+        "TP1",
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6"
+      ]
+    },
+    "nativeCopper": {
+      "layers": [
+        {
+          "layerId": 1,
+          "name": "Top Layer"
+        },
+        {
+          "layerId": 15,
+          "name": "Inner1"
+        },
+        {
+          "layerId": 16,
+          "name": "Inner2"
+        },
+        {
+          "layerId": 2,
+          "name": "Bottom Layer"
+        }
+      ],
+      "pads": 99,
+      "vias": 114,
+      "segments": 329
+    },
+    "pcbSourceRenormalizedBeforeAcquisition": true,
+    "nativePinComparison": {
+      "status": "passed",
+      "schematicRefs": 56,
+      "pcbRefs": 56,
+      "schematicPins": 180,
+      "pcbPins": 180,
+      "errors": [],
+      "differences": []
+    },
+    "ercCount": 0,
+    "procurementErcWarnings": [],
+    "drcCount": 0,
+    "sha256": {
+      "board.356": "699356fadf27e2e94473766000083a1f95365e2480e69a0a10c42d9b8eba2527",
+      "board.zip": "9b0857bd846d5113e6af0af0cb32ea2c846ef48dcf725b3248d12e7f006ea152",
+      "pcb-netlist.json": "f3f99753b8f3f361fd08d8a64542c95d3e4b49716a80838201dda6d69c668321",
+      "pcb.json": "115684ed50cfc9d16efa4ed2eda2ffba2e6bc8fe827b61c0f82d6138dbfceaef",
+      "schematic-netlist.json": "e59649ae5e35f1b897fb2051fe377539ece46c4ae5005646bfd4798488dca4f6"
+    }
+  },
+  "nativeB": {
+    "documentUuid": "9839221e0e4b2664",
+    "availablePcbs": [
+      {
+        "pcbUuid": "9839221e0e4b2664",
+        "pcbName": "PDU",
+        "projectUuid": "7d0e8fe85c013ab6b5df1b983b0ce18cadbb82a03afbe7969eaf09bb3810f4c1",
+        "boardUuid": "6b177c40e0f83276",
+        "boardName": "PDU",
+        "schematicUuid": "509ff608e3feeec9",
+        "schematicName": "Control",
+        "pages": [
+          {
+            "uuid": "99075b1877b1ef07",
+            "name": "Control"
+          }
+        ]
+      }
+    ],
+    "schematicNetlistPageUuid": "99075b1877b1ef07",
+    "schematicPageReferences": {
+      "99075b1877b1ef07": [
+        "C1",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C30",
+        "C40",
+        "C41",
+        "C42",
+        "C50",
+        "C51",
+        "C52",
+        "C53",
+        "C54",
+        "J1",
+        "J2",
+        "J3",
+        "L1",
+        "L2",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "R1",
+        "R11",
+        "R12",
+        "R2",
+        "R21",
+        "R22",
+        "R3",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R4",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R5",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R58",
+        "R59",
+        "R6",
+        "R7",
+        "SW1",
+        "TP1",
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6",
+        "U7",
+        "U8",
+        "U9"
+      ]
+    },
+    "nativeCopper": {
+      "layers": [
+        {
+          "layerId": 1,
+          "name": "Top Layer"
+        },
+        {
+          "layerId": 15,
+          "name": "Inner1"
+        },
+        {
+          "layerId": 16,
+          "name": "Inner2"
+        },
+        {
+          "layerId": 2,
+          "name": "Bottom Layer"
+        }
+      ],
+      "pads": 122,
+      "vias": 152,
+      "segments": 504
+    },
+    "pcbSourceRenormalizedBeforeAcquisition": true,
+    "nativePinComparison": {
+      "status": "passed",
+      "schematicRefs": 80,
+      "pcbRefs": 80,
+      "schematicPins": 242,
+      "pcbPins": 242,
+      "errors": [],
+      "differences": []
+    },
+    "ercCount": 3,
+    "procurementErcWarnings": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "4af78deec9870c3f",
+            "sheet": "99075b1877b1ef07",
+            "name": "J1($1I1)"
+          },
+          {
+            "primitiveId": "91413b69ce45e267",
+            "sheet": "99075b1877b1ef07",
+            "name": "U1($1I2)"
+          },
+          {
+            "primitiveId": "33beffa612c1a680",
+            "sheet": "99075b1877b1ef07",
+            "name": "C1($1I3)"
+          },
+          {
+            "primitiveId": "b9562f557adbe4ae",
+            "sheet": "99075b1877b1ef07",
+            "name": "R1($1I5)"
+          },
+          {
+            "primitiveId": "146efecda3ff08c5",
+            "sheet": "99075b1877b1ef07",
+            "name": "R2($1I6)"
+          },
+          {
+            "primitiveId": "f96ca726c7ceba68",
+            "sheet": "99075b1877b1ef07",
+            "name": "R3($1I7)"
+          },
+          {
+            "primitiveId": "914b09fce618ec3e",
+            "sheet": "99075b1877b1ef07",
+            "name": "Q1($1I8)"
+          },
+          {
+            "primitiveId": "598394432a7ebc4b",
+            "sheet": "99075b1877b1ef07",
+            "name": "R4($1I9)"
+          },
+          {
+            "primitiveId": "9e60a56d84cb41e6",
+            "sheet": "99075b1877b1ef07",
+            "name": "R5($1I10)"
+          },
+          {
+            "primitiveId": "df88a05dfa5bcdae",
+            "sheet": "99075b1877b1ef07",
+            "name": "R6($1I11)"
+          },
+          {
+            "primitiveId": "9ae2c39c502659a2",
+            "sheet": "99075b1877b1ef07",
+            "name": "R7($1I12)"
+          },
+          {
+            "primitiveId": "0d0717d2eba9c285",
+            "sheet": "99075b1877b1ef07",
+            "name": "J2($1I13)"
+          },
+          {
+            "primitiveId": "d83a7bade5ef4455",
+            "sheet": "99075b1877b1ef07",
+            "name": "J3($1I14)"
+          },
+          {
+            "primitiveId": "204aa91b00880c56",
+            "sheet": "99075b1877b1ef07",
+            "name": "U5($1I15)"
+          },
+          {
+            "primitiveId": "4ca0f9f60bf13024",
+            "sheet": "99075b1877b1ef07",
+            "name": "C40($1I16)"
+          },
+          {
+            "primitiveId": "79502b2a2475bee8",
+            "sheet": "99075b1877b1ef07",
+            "name": "Q2($1I18)"
+          },
+          {
+            "primitiveId": "186af0e56cadf1f3",
+            "sheet": "99075b1877b1ef07",
+            "name": "R40($1I19)"
+          },
+          {
+            "primitiveId": "c37a2078942eb3e6",
+            "sheet": "99075b1877b1ef07",
+            "name": "R42($1I20)"
+          },
+          {
+            "primitiveId": "008f61a5205d3e89",
+            "sheet": "99075b1877b1ef07",
+            "name": "Q3($1I21)"
+          },
+          {
+            "primitiveId": "7168ea37d49ed879",
+            "sheet": "99075b1877b1ef07",
+            "name": "R41($1I22)"
+          },
+          {
+            "primitiveId": "aadd73ce6f68e073",
+            "sheet": "99075b1877b1ef07",
+            "name": "R43($1I23)"
+          },
+          {
+            "primitiveId": "e43244a8cbc0a702",
+            "sheet": "99075b1877b1ef07",
+            "name": "C41($1I25)"
+          },
+          {
+            "primitiveId": "5368dfa2fb6f02d2",
+            "sheet": "99075b1877b1ef07",
+            "name": "C42($1I26)"
+          },
+          {
+            "primitiveId": "7b7306668e22cc29",
+            "sheet": "99075b1877b1ef07",
+            "name": "U4($1I27)"
+          },
+          {
+            "primitiveId": "62e5877f80bab197",
+            "sheet": "99075b1877b1ef07",
+            "name": "R30($1I28)"
+          },
+          {
+            "primitiveId": "1360835c3429098d",
+            "sheet": "99075b1877b1ef07",
+            "name": "R31($1I29)"
+          },
+          {
+            "primitiveId": "82ea7f824e51420d",
+            "sheet": "99075b1877b1ef07",
+            "name": "R32($1I30)"
+          },
+          {
+            "primitiveId": "af1f3f740643c4d2",
+            "sheet": "99075b1877b1ef07",
+            "name": "R33($1I31)"
+          },
+          {
+            "primitiveId": "b8a21fe1494c6464",
+            "sheet": "99075b1877b1ef07",
+            "name": "R34($1I32)"
+          },
+          {
+            "primitiveId": "249b4eedfe19bcc2",
+            "sheet": "99075b1877b1ef07",
+            "name": "R35($1I33)"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "f35d7c298f12d5a8",
+            "sheet": "99075b1877b1ef07",
+            "name": "R36($1I34)"
+          },
+          {
+            "primitiveId": "32342ec17f6214f5",
+            "sheet": "99075b1877b1ef07",
+            "name": "R37($1I35)"
+          },
+          {
+            "primitiveId": "b270d8d7acfa4a97",
+            "sheet": "99075b1877b1ef07",
+            "name": "C30($1I36)"
+          },
+          {
+            "primitiveId": "7693397cd0147a97",
+            "sheet": "99075b1877b1ef07",
+            "name": "U2($1I37)"
+          },
+          {
+            "primitiveId": "4fbb38af69e1478d",
+            "sheet": "99075b1877b1ef07",
+            "name": "C11($1I38)"
+          },
+          {
+            "primitiveId": "be583e18af6a918e",
+            "sheet": "99075b1877b1ef07",
+            "name": "C12($1I39)"
+          },
+          {
+            "primitiveId": "1d472edadcd24df1",
+            "sheet": "99075b1877b1ef07",
+            "name": "C13($1I40)"
+          },
+          {
+            "primitiveId": "d08b7fbd926ae7cf",
+            "sheet": "99075b1877b1ef07",
+            "name": "C14($1I41)"
+          },
+          {
+            "primitiveId": "dba1e19f7c9ee074",
+            "sheet": "99075b1877b1ef07",
+            "name": "C15($1I42)"
+          },
+          {
+            "primitiveId": "4e43164be48c2427",
+            "sheet": "99075b1877b1ef07",
+            "name": "C16($1I43)"
+          },
+          {
+            "primitiveId": "5cc16f4c40204e7b",
+            "sheet": "99075b1877b1ef07",
+            "name": "L1($1I44)"
+          },
+          {
+            "primitiveId": "e67b55cd13c67be3",
+            "sheet": "99075b1877b1ef07",
+            "name": "R11($1I45)"
+          },
+          {
+            "primitiveId": "69a5cd69526f45a8",
+            "sheet": "99075b1877b1ef07",
+            "name": "R12($1I46)"
+          },
+          {
+            "primitiveId": "46fa87a4cf0c890e",
+            "sheet": "99075b1877b1ef07",
+            "name": "U3($1I47)"
+          },
+          {
+            "primitiveId": "e21b4f5f95e7e8ec",
+            "sheet": "99075b1877b1ef07",
+            "name": "C21($1I48)"
+          },
+          {
+            "primitiveId": "cfb8ddc826aaaf51",
+            "sheet": "99075b1877b1ef07",
+            "name": "C22($1I49)"
+          },
+          {
+            "primitiveId": "f9bb5cc2b1d54bbf",
+            "sheet": "99075b1877b1ef07",
+            "name": "C23($1I50)"
+          },
+          {
+            "primitiveId": "7e586a354819705f",
+            "sheet": "99075b1877b1ef07",
+            "name": "C24($1I51)"
+          },
+          {
+            "primitiveId": "184b31dd51a26967",
+            "sheet": "99075b1877b1ef07",
+            "name": "C25($1I52)"
+          },
+          {
+            "primitiveId": "6ec51a73f4bb8a40",
+            "sheet": "99075b1877b1ef07",
+            "name": "C26($1I53)"
+          },
+          {
+            "primitiveId": "4f4bc9e7a1414773",
+            "sheet": "99075b1877b1ef07",
+            "name": "L2($1I54)"
+          },
+          {
+            "primitiveId": "e9e4213fdd611bba",
+            "sheet": "99075b1877b1ef07",
+            "name": "R21($1I55)"
+          },
+          {
+            "primitiveId": "f5a14f3b56100439",
+            "sheet": "99075b1877b1ef07",
+            "name": "R22($1I56)"
+          },
+          {
+            "primitiveId": "38bad34488b7f73d",
+            "sheet": "99075b1877b1ef07",
+            "name": "C17($1I57)"
+          },
+          {
+            "primitiveId": "7646f0783bd4637a",
+            "sheet": "99075b1877b1ef07",
+            "name": "C18($1I58)"
+          },
+          {
+            "primitiveId": "b2c1c80c36ce7002",
+            "sheet": "99075b1877b1ef07",
+            "name": "C27($1I59)"
+          },
+          {
+            "primitiveId": "619001bf0a954304",
+            "sheet": "99075b1877b1ef07",
+            "name": "C28($1I60)"
+          },
+          {
+            "primitiveId": "9825cb6029a527fa",
+            "sheet": "99075b1877b1ef07",
+            "name": "U7($1I61)"
+          },
+          {
+            "primitiveId": "0a3688189187ae8f",
+            "sheet": "99075b1877b1ef07",
+            "name": "U8($1I62)"
+          },
+          {
+            "primitiveId": "c3d261f88743500c",
+            "sheet": "99075b1877b1ef07",
+            "name": "U9($1I63)"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "5ff1af09c58bf327",
+            "sheet": "99075b1877b1ef07",
+            "name": "Q4($1I64)"
+          },
+          {
+            "primitiveId": "fe06baf965b43879",
+            "sheet": "99075b1877b1ef07",
+            "name": "Q5($1I65)"
+          },
+          {
+            "primitiveId": "3f98d6fad3668162",
+            "sheet": "99075b1877b1ef07",
+            "name": "R50($1I66)"
+          },
+          {
+            "primitiveId": "6f885b5762077781",
+            "sheet": "99075b1877b1ef07",
+            "name": "R51($1I67)"
+          },
+          {
+            "primitiveId": "0342a9f516c36179",
+            "sheet": "99075b1877b1ef07",
+            "name": "R52($1I68)"
+          },
+          {
+            "primitiveId": "2e6d433b3674dec8",
+            "sheet": "99075b1877b1ef07",
+            "name": "R53($1I69)"
+          },
+          {
+            "primitiveId": "3c0024796c5cc596",
+            "sheet": "99075b1877b1ef07",
+            "name": "R54($1I70)"
+          },
+          {
+            "primitiveId": "bc4894884083c442",
+            "sheet": "99075b1877b1ef07",
+            "name": "R55($1I71)"
+          },
+          {
+            "primitiveId": "c0ca030517bae0ee",
+            "sheet": "99075b1877b1ef07",
+            "name": "R56($1I72)"
+          },
+          {
+            "primitiveId": "033f53048d52557c",
+            "sheet": "99075b1877b1ef07",
+            "name": "R57($1I73)"
+          },
+          {
+            "primitiveId": "91b587eb9fa35bda",
+            "sheet": "99075b1877b1ef07",
+            "name": "R58($1I74)"
+          },
+          {
+            "primitiveId": "00349218e33311dd",
+            "sheet": "99075b1877b1ef07",
+            "name": "R59($1I75)"
+          },
+          {
+            "primitiveId": "3d4959e324dca4f0",
+            "sheet": "99075b1877b1ef07",
+            "name": "C50($1I76)"
+          },
+          {
+            "primitiveId": "0eb26eaa02a5f682",
+            "sheet": "99075b1877b1ef07",
+            "name": "C51($1I77)"
+          },
+          {
+            "primitiveId": "86981108b92c0d3b",
+            "sheet": "99075b1877b1ef07",
+            "name": "C52($1I78)"
+          },
+          {
+            "primitiveId": "9e19922f5d5e6260",
+            "sheet": "99075b1877b1ef07",
+            "name": "C53($1I79)"
+          },
+          {
+            "primitiveId": "42a9763426040292",
+            "sheet": "99075b1877b1ef07",
+            "name": "C54($1I80)"
+          }
+        ]
+      }
+    ],
+    "drcCount": 0,
+    "sha256": {
+      "board.356": "de8fd181766bd4c37493060d859a44cfc243c88b3a1d66a963293e576fb284f1",
+      "board.zip": "1402c5a5bab9b587d3ad377100d21a0c5376cb1fa1e32e578125458c6fe9a554",
+      "pcb-netlist.json": "df34b90aa3061564d0f5f6af421ff7c7c56d45e429714ca2de9561d4a449e4e9",
+      "pcb.json": "875f350100a71fd2e4776b73a98fba15e8f963b78ea55498fca1f9ee4d385c4a",
+      "schematic-netlist.json": "e4b9d0fb7c0723d5126519740061e270f5eb9aeb4b9453ffb447561b15f99098"
+    }
+  },
+  "resultsSha256": {
+    "sequence.json": "118565b4fe3c6a290d47e5f82466143daf2f32989b9a036bc164e8aa83ed032d",
+    "transient.json": "459d5ef34f756546e6cf13ba6b290f059ae2e64a70ccde9cf7ae110bc01efe9a",
+    "thermal.json": "c204191e002470835ff3b5551730d3aa683f4c6d8d0854aab999fcf27c903b29",
+    "material-trial.json": "76aa2b25249a711b39bcef3e5d9d700da109729cc6560d92d114b2bf7a7e202e"
+  },
+  "modelNotes": [
+    "A/B netlists, copper resistance and connectivity are tied to each CLI capture.",
+    "The CH224A PD waveform, hold time coefficient, reference errors and switching control loop are modeled.",
+    "Rev B thermal targets are assumed board-level thermal resistances, pending measurement.",
+    "The 5% acceptance band is measured at J3. The raw PD terminal is unloaded."
+  ]
+}

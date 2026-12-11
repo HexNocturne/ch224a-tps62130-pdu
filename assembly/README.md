@@ -12,6 +12,8 @@
 
 写入商城编号的 Rev B 原生文件、上传格式 BOM/CPL 和本次库存核验见 [SMT 下单文件](order/README.md)。本页的 `native/` 保留装配预览生成时的输入快照。
 
+本次试样替代覆盖 10 个位号，三个订货号均从 EDA 原生商城库读取。上一版装配图使用的通用 2220、1206 和 SOT-23 模型可继续用于几何配准；器件规格和回填后的 BOM 以本次订单文件为准。 [替代料输入](trial-replacements.json) · [试样验证](../simulation/rev-b/smt-trial/README.md)
+
 ## 配准与模型
 
 预览按同一次原生导出的 BOM、CPL、Gerber、钻孔、IPC-D-356A 和 1.62 mm 叠层生成。独立生产 DFM 复查通过。79 个实体件均有模型。U1、U2、U3、U4、L1 和 L2 使用按所选 C 编号关联的 EasyEDA 模型，核对模型首脚与板上方向以及 58 个端子和散热盘编号对应的阻焊开窗。其余封装采用 KiCad 封装模型，SW1 依据原厂机械图按尺寸近似。图中颜色和丝印字符供辨认，实际物料应以供应商交付为准。 [配准记录](registration.json) · [同版导出记录](native/assembly.json) · [生产 DFM](native/production-dfm.json)
